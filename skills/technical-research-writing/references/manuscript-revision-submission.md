@@ -16,7 +16,7 @@ After editing, compare these invariants. Use [result-change-and-construct-audit.
 
 ## Reviewer Response
 
-Treat the response document as the reviewer's roadmap. Repeat every comment, answer directly and respectfully, describe the scientific diagnosis and action, identify the location, and state any unresolved evidence need.
+Treat the response document as the reviewer's roadmap. Repeat every comment, answer directly and respectfully, describe the scientific diagnosis and action, identify the location, and state any unresolved evidence need. Apply the reviewer-response practices in [reader-first-technical-style.md](reader-first-technical-style.md#responses-to-reviewers).
 
 Before drafting the response, convert unstructured comments into a private revision roadmap. For every comment, record the severity, the scientific or editorial diagnosis, the required action, needed evidence, manuscript location, response wording, owner, and verification condition. This prevents a long response letter from becoming a collection of polite but cosmetic acknowledgments.
 

@@ -1,10 +1,10 @@
 ---
-description: Develop, revise, or review a thermal-fluid mechanical-engineering proposal using solicitation alignment, reviewer logic, preliminary results, proposal figures, milestones, and risk mitigation.
+description: Develop, revise, or review a technical research proposal using solicitation alignment, reviewer logic, preliminary results, proposal figures, milestones, and risk mitigation.
 ---
 
-# Thermal-Fluid Proposal Development
+# Proposal Development
 
-Use `technical-research-writing` to develop, revise, or review a proposal for thermal-fluid or mechanical-engineering research.
+Use `technical-research-writing` to develop, revise, or review a research proposal.
 
 Workflow:
 

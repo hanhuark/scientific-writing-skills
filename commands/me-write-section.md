@@ -1,8 +1,8 @@
 ---
-description: Draft or revise thermal-fluid manuscript, proposal, report, or thesis sections with clear paragraph logic, methods detail, assumptions, and figure-led discussion.
+description: Draft or revise manuscript, proposal, report, or thesis sections with clear paragraph logic, methods detail, assumptions, and figure-led discussion.
 ---
 
-# Thermal-Fluid Technical Writing
+# Technical Section Writing
 
 Use `technical-research-writing` to draft or revise a manuscript, proposal, report, or thesis section.
 

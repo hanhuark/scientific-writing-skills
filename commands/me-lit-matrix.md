@@ -1,15 +1,15 @@
 ---
-description: Build a thermal-fluid literature matrix organized by mechanism, method, metric, validity range, benchmark value, and unresolved gap.
+description: Build a literature matrix organized by mechanism, method, metric, validity range, benchmark value, and unresolved gap.
 ---
 
-# Thermal-Fluid Literature Matrix
+# Literature Matrix
 
 Use `technical-research-writing` to transform a pile of papers into a mechanism-based literature matrix.
 
 Workflow:
 
 1. Define the review question and the decision the review must support.
-2. Group papers by mechanism, geometry, regime, method, working fluid, diagnostic, or performance metric.
+2. Group papers by mechanism, geometry, regime, method, material or fluid, diagnostic, or performance metric.
 3. Extract operating ranges, assumptions, measured or simulated quantities, correlations, and uncertainty.
 4. Record each paper's contribution, limitation, and transferability to the user's system.
 5. Identify benchmark tables, comparison plots, mechanism maps, and unresolved gaps.

@@ -106,7 +106,7 @@ Use hyphen-minus (`-`) for standard compound modifiers only where grammar requir
 
 ## Final Editorial Check
 
-Before delivery, perform a targeted search for `conversely`, forms of `enable` and `establish`, `unusually`, `together`, dash characters, repeated hyphenated compounds, catalog-like headings, and modifier-heavy sentences. Review each occurrence in context. The objective is not a zero count; it is precise, varied, readable writing whose claims match the evidence.
+Before delivery, perform a targeted search for `conversely`, forms of `enable` and `establish`, `unusually`, `together`, a vague `such`, dash characters, repeated hyphenated compounds, catalog-like headings, and modifier-heavy sentences. Review each occurrence in context. The objective is not a zero count; it is precise, varied, readable writing whose claims match the evidence.
 
 For UTF-8 plain-text, Markdown, or LaTeX drafts, the coordinator can produce an inventory with:
 

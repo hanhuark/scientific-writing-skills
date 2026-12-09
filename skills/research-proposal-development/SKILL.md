@@ -25,7 +25,7 @@ Read `references/budget-and-justification.md` before building a budget, writing 
 
 ## Writing Rules
 
-Each paragraph should answer one reviewer question. Avoid generic impact claims, unexplained work packages, and a list of tasks that does not produce knowledge. Explain why the team, methodology, and timeline make the proposed advance credible.
+Each paragraph should answer one reviewer question. Avoid generic impact claims, unexplained work packages, and a list of tasks that does not produce knowledge. Explain why the team, methodology, and timeline make the proposed advance credible. Apply the default style in [reader-first-technical-style.md](../technical-research-writing/references/reader-first-technical-style.md), including its proposal conventions.
 
 ## Final Review
 
