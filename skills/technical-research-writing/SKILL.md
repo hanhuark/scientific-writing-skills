@@ -9,6 +9,8 @@ description: Apply reader-first, claim-preserving technical writing judgment to 
 
 For a plain request to improve a research document, first read
 [manuscript-intake-and-defaults.md](references/manuscript-intake-and-defaults.md).
+Apply [reader-first-technical-style.md](references/reader-first-technical-style.md)
+to every writing task before selecting any additional route.
 Audit the artifact, directly revise safe editorial issues, and ask focused
 questions only when a story, evidence, claim, or structural decision requires
 author judgment.
@@ -30,8 +32,9 @@ author judgment.
 | Proposal or budget | [proposal-development.md](references/proposal-development.md) and [budget-and-justification.md](references/budget-and-justification.md) |
 | Progress report | [progress-reports.md](references/progress-reports.md) |
 | Submission or reviewer response | [manuscript-revision-submission.md](references/manuscript-revision-submission.md) |
+| Default technical style | [reader-first-technical-style.md](references/reader-first-technical-style.md) |
 | Final clarity edit | [anti-formulaic-writing.md](references/anti-formulaic-writing.md) |
-| Author-specific private-corpus calibration | [han-hu-style-calibration-protocol.md](references/han-hu-style-calibration-protocol.md) |
+| Author-specific private-corpus calibration | [author-style-calibration-protocol.md](references/author-style-calibration-protocol.md) |
 
 ## Standard
 
