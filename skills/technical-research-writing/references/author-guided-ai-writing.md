@@ -85,9 +85,9 @@ Useful drafting instructions include:
 - Use ordinary technical language before introducing a specialized term. Keep a modifier only when it changes the regime, evidence, mechanism, or system.
 - Draft from figures and evidence outward. Do not make a method, dataset, or AI model the contribution by itself.
 
-State each limitation once, beside the claim it bounds, and name what the evidence does not separate. Check the limitation against the data before writing it; a default hedge can contradict the evidence, as when a sentence denies an effect that a controlled series in the same paper shows. Keep the claim verb alone, as in "is consistent with", without a trailing clause such as "but is not independent proof of". Follow the defensive-qualification rules in `han-hu-research-style.md`.
+State each limitation once, beside the claim it bounds, and name what the evidence does not separate. Check the limitation against the data before writing it; a default hedge can contradict the evidence, as when a sentence denies an effect that a controlled series in the same paper shows. Keep the claim verb alone, as in "is consistent with", without a trailing clause such as "but is not independent proof of". Follow the defensive-qualification rules in `reader-first-technical-style.md`.
 
-Run the prose metrics on every unit draft before showing it, with `scripts/audit_technical_writing.py` on the prose exported as plain text. Compare the mean sentence length and the construction rates with the measured prose targets in `han-hu-research-style.md`, revise until they are close, and report the numbers with the draft.
+Run the prose metrics on every unit draft before showing it, with `scripts/audit_technical_writing.py` on the prose exported as plain text. Use the results to identify unusually dense, repetitive, or AI-like constructions; do not treat a numeric target as a substitute for reader clarity. Report the relevant findings with the draft.
 
 After the last unit, run a separate consistency pass against the record: terms and symbols, repeated numbers, claim verbs, cross-references, and limitations stated twice. This pass checks; it does not redraft.
 
