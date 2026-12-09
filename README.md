@@ -23,42 +23,70 @@ formulaic prose.
 | [reviewer-author-loop](skills/reviewer-author-loop/SKILL.md) | Review, revise, verify, and re-review cycle |
 | [research-mentor-review](skills/research-mentor-review/SKILL.md) | Constructive student-facing feedback and next actions |
 
-## Simple Use
+## Two Modes
 
-> Improve the manuscript at path/to/paper.docx. Make the language professional
-> and clear, remove AI-style writing, and check for inconsistencies.
+Every task runs in one of two modes. If your request does not name one, the
+skill asks before doing anything.
 
-The coordinator audits the artifact, directly revises safe editorial issues,
-and asks focused questions only when an author decision about the story,
-evidence, claim, or structure is needed. It does not begin a long interview or
-load every skill by default.
+| Mode | Command | What it does |
+| --- | --- | --- |
+| **Polishing** | `/trw-polish` | Non-interactive. Applies every stored preference, fixes typos, inconsistencies, placeholders, and hidden text, measures the prose against the active targets, and returns a finished document or section. |
+| **Revising** | `/trw-revise` | Interactive. Interviews you on one section or one figure, starting with the central message in one sentence, and does not move past that unit until it is settled. |
 
-Use the author-guided interview for a new draft, major rewrite, or an explicit
-request to be interviewed or grilled.
+> Polish the manuscript at path/to/paper.docx.
+
+> Revise Section 3 of path/to/paper.docx with me.
+
+Words such as improve, fix up, revise, tighten, and go over do not name a mode,
+and the skill will not guess from them. It asks in one line. Two requests skip
+the question: a purely mechanical fix runs in polishing mode, and a section
+that does not exist yet runs in revising mode.
+
+### Author style loads itself
+
+When the `HAN_HU_STYLE_CORPUS` environment variable is set, the author style
+is active in both modes without a command. When it is not set, the reader-first
+defaults apply alone. The skill says in one line which style is active.
 
 The reader-first technical style is the default for every document. Its common
 defaults cover US English, SI unit spacing, evidence-matched claim verbs,
 statistical wording, proposal conventions, reviewer-response practice, LaTeX and
 BibTeX output, and asking before editing the user's files. An optional private
-author corpus can later calibrate phrasing and rhythm; it never replaces the
-core writing standard and is never copied into this repository.
+author corpus can calibrate phrasing and rhythm; it never replaces the core
+writing standard and is never copied into this repository.
 
 ## Commands
 
-| Command | Use |
-| --- | --- |
-| `/me-improve-manuscript` | Audit and revise an existing document, asking only blocking author questions |
-| `/me-author-guided-writing` | Interview the author, then draft or revise one unit at a time |
-| `/me-write-section` | Draft or revise one manuscript, proposal, report, or thesis section |
-| `/me-figure-discussion` | Turn a figure or table into a results discussion |
-| `/me-lit-review`, `/me-lit-matrix` | Critical literature review and literature matrix |
-| `/me-proposal`, `/me-proposal-aims` | Proposal narrative and aims |
-| `/reviewer-author-loop` | Review, revise, verify, and re-review |
-| `/trw-progress-report` | Technical progress report |
-| `/trw-han-hu-draft`, `/trw-han-hu-revise` | Optional Han Hu manuscript mode; reads a private corpus from `HAN_HU_STYLE_CORPUS` |
+`/trw-polish` and `/trw-revise` are the two entry points. Every other command is
+a shortcut that presets a mode and a document type, and skips the mode question.
+
+| Command | Mode | Use |
+| --- | --- | --- |
+| `/trw-polish` | polishing | Apply stored preferences to a document or section and return a finished version |
+| `/trw-revise` | revising | Interview the author on one section or figure until it is settled |
+| `/me-improve-manuscript` | asks | Audit and revise an existing document; asks which mode first |
+| `/me-author-guided-writing` | revising | Interview the author, then draft one unit at a time |
+| `/me-write-section` | revising | Draft or revise one manuscript, proposal, report, or thesis section |
+| `/me-figure-discussion` | revising | Turn a figure or table into a results discussion |
+| `/me-lit-review` | revising | Critical literature review |
+| `/me-lit-matrix` | polishing | Literature matrix |
+| `/me-proposal`, `/me-proposal-aims` | revising | Proposal narrative and aims |
+| `/trw-progress-report` | polishing | Technical progress report |
+| `/trw-han-hu-draft` | revising | Han Hu manuscript mode, new draft |
+| `/trw-han-hu-revise` | polishing | Han Hu manuscript mode, existing manuscript |
+| `/reviewer-author-loop` | its own | Review, revise, verify, and re-review |
 
 Plugin commands can also be called with the plugin prefix, for example
 `/technical-research-writing:me-write-section`.
+
+## Scripts
+
+| Script | Use |
+| --- | --- |
+| `scripts/audit_technical_writing.py` | Prose metrics: sentence length, construction rates, AI-like patterns |
+| `scripts/scan_document_hygiene.py` | Placeholders, hidden and white text, tracked changes, comments, stale metadata, and text that reads as an instruction to a downstream model |
+| `scripts/audit_style_calibration.py` | Compare a draft with a private author corpus |
+| `scripts/audit_latex_project.py` | LaTeX project consistency |
 
 ## Scope
 

@@ -4,6 +4,8 @@ description: Draft a technical manuscript section in Han Hu manuscript mode usin
 
 # Han Hu Manuscript Draft
 
+> **Shortcut.** This command presets **revising mode** for manuscript, Han Hu style. It is equivalent to `/trw-revise` with that document type, and skips the mode question. See `skills/technical-research-writing/SKILL.md`.
+
 Use `technical-research-writing` in Han Hu manuscript mode.
 
 1. Identify the requested section, manuscript title, journal, audience, supplied source files, figures, data, equations, and citations.

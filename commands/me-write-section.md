@@ -4,6 +4,8 @@ description: Draft or revise manuscript, proposal, report, or thesis sections wi
 
 # Technical Section Writing
 
+> **Shortcut.** This command presets **revising mode** for a new section. It is equivalent to `/trw-revise` with that document type, and skips the mode question. See `skills/technical-research-writing/SKILL.md`.
+
 Use `technical-research-writing` to draft or revise a manuscript, proposal, report, or thesis section.
 
 Workflow:

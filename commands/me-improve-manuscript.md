@@ -1,8 +1,10 @@
 ---
-description: Improve an existing manuscript, proposal, report, or review through an adaptive audit-and-revision workflow. Directly revise safe language and consistency issues, and ask focused questions only when a scientific story, evidence, claim, or structural decision requires author input.
+description: Improve an existing manuscript, proposal, report, or review. Names no mode, because "improve" does not name one: asks whether to polish or revise, then follows that mode.
 ---
 
 # Improve A Research Document
+
+> **Shortcut.** This command names no mode, because "improve" does not name one. Ask the mode question first: polishing returns a finished draft, revising opens an interview on one section or figure. Then follow `/trw-polish` or `/trw-revise`. See `skills/technical-research-writing/SKILL.md`.
 
 Use the technical-research-writing skill and the manuscript-intake-and-defaults reference to improve the supplied document.
 

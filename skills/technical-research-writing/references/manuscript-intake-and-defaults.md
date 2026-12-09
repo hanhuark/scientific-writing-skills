@@ -55,7 +55,7 @@ the artifact.
 Run the full author interview and decision record only when one or more of the
 following is true:
 
-- the user explicitly asks to be interviewed, grilled, or author-guided;
+- the mode is revising, which the user chose, a command preset, or the mode question established;
 - the user requests a full manuscript or proposal rewrite, a new draft, or a
   major structural revision;
 - the audit finds that the central problem, gap, contribution, mechanism,

@@ -2,12 +2,17 @@
 
 Use this workflow when an author wants AI assistance for a manuscript, proposal, report, review, or response without surrendering the scientific narrative to generic drafting. It standardizes the author decisions that matter most before and after AI generation. It is appropriate for authors who know their work well but have limited formal writing training.
 
-This is the full interactive route, not the default for every request to
-improve an existing document. First use manuscript-intake-and-defaults.md for a
-plain request. Activate this route when the author explicitly asks to be
-interviewed or grilled, requests a new draft or major structural revision, or
-when the initial audit shows that the story, contribution, evidence, or claim
-boundary cannot be recovered from the supplied material.
+This is the interview that **revising mode** runs. Reach it through
+`/trw-revise`, through a command that presets revising mode, or by answering
+the mode question with revising. See
+[revising-mode.md](revising-mode.md), which bounds the session to one section
+or one figure and governs when that unit is settled.
+
+Do not treat a plain request to improve a document as a reason to skip this
+route. Earlier versions of this file did, and the result was that an author
+asking to "improve" their own draft received a non-interactive pass they had
+not chosen. The mode question in `SKILL.md` replaces that inference: when the
+request does not name a mode, ask, and do not decide from the verb.
 
 When activated, the workflow starts with an author interview. The quality of
 the result therefore depends on the author's understanding of the work: an

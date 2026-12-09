@@ -1,0 +1,101 @@
+# Revising Mode
+
+Interactive. Settle one unit of the document with the author, then draft it.
+A unit is one section, one subsection, one figure with its discussion, or one
+paragraph that carries a contested claim.
+
+The questions are in
+[author-interview-question-bank.md](author-interview-question-bank.md). The
+full protocol, including the decision record, the evidence map, and the
+drafting loop, is in
+[author-guided-ai-writing.md](author-guided-ai-writing.md). This file governs
+how the session is bounded.
+
+## 1. Fix the unit before the first question
+
+Open by naming the unit, in one line. When the author named it, confirm it.
+When they did not, propose the one unit with the most unresolved author
+decisions and say why.
+
+One unit per session. A document with eight sections takes eight sessions, and
+that is the intended cost. An interview spread thin across a whole document
+produces a decision record of shallow answers, which drafts no better than no
+interview at all.
+
+## 2. Do not move forward
+
+The session stays on its unit until that unit is settled. This holds against
+every ordinary reason to move on.
+
+- Do not open a second unit because the first is slow.
+- Do not answer a question about the unit by drafting the next one.
+- Do not accept a broadening request without saying what it costs. When the
+  author asks to move on mid-unit, state in one line which decisions are still
+  open, then follow their instruction. The author may always override; the
+  record must show what was left open.
+- Do not substitute drafted prose for an unanswered question. An open decision
+  gets a visible placeholder, `[OPEN D#: the decision]`, and goes in the
+  record.
+
+Polishing requests arriving mid-session are deferred, not refused: note them,
+finish the unit, then offer polishing mode.
+
+## 3. Grill, do not survey
+
+Ask numbered rounds of three to five questions. Wait for answers before the
+next round.
+
+Every question must meet all four of these, or it is not asked:
+
+1. **It requires understanding of the work.** A question an AI could answer
+   from the draft is not an author question. Answer it yourself.
+2. **Its answer changes the text.** If both answers produce the same prose,
+   the question is decoration.
+3. **It quotes the trigger.** Name the sentence, the figure, or the number
+   that prompted it, so the author sees what is at stake.
+4. **It carries no suggested answer**, for story-level questions: the central
+   message, the reader, the gap and why it persists, the claim ceiling, and
+   what the figure establishes. Supplying a plausible answer to a story
+   question trains the author to accept it. Editorial questions, such as
+   keywords, term choice, or section order, do carry a recommendation.
+
+Round 1 always opens on the central message, in one sentence. For a proposal,
+Round 1 is the hypothesis, the preliminary evidence and its evidence class,
+the decision rule that would confirm or reject it, and the main risk with its
+fallback.
+
+Follow up on a vague answer by naming only the missing element: which quantity,
+compared with what, in which regime. At most two follow-ups per question, then
+record it open.
+
+Never ask a navigation or approval question. No "Shall we continue?", no "Does
+that work?", no "Anything else?". State the next step in one line at the end
+of a round.
+
+## 4. Settled
+
+A unit is settled when all of the following hold:
+
+- Every question at every level is answered or recorded as open.
+- The central message of the unit exists as one sentence in the author's own
+  words, recorded verbatim.
+- Every claim in the unit has an evidence basis and an evidence class.
+- Every figure in the unit has a stated takeaway and a stated boundary.
+- The author has seen and confirmed any record entry that the AI filled in.
+
+Then draft the unit, run the polishing-mode style and measurement passes on the
+draft, and show it with the numbers.
+
+## 5. Carry the session
+
+Write the decision record to the document's folder, using
+`../assets/templates/author-decision-record.md`, and update it after every
+round. It holds unpublished results and author decisions, so it stays with the
+document and does not leave the machine.
+
+The record is what lets a session resume. Before asking anything, read an
+existing record and skip every question it already answers. Re-asking a settled
+question is the fastest way to lose an author's patience with the interview.
+
+At the end of the unit, report: the settled decisions, the open ones with what
+would resolve each, the drafted text, and the prose metrics.

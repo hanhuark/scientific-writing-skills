@@ -4,6 +4,8 @@ description: Interview the author, then draft or revise technical writing with A
 
 # Author-Guided Technical Writing
 
+> **Shortcut.** This command presets **revising mode** for any document. It is equivalent to `/trw-revise` with that document type, and skips the mode question. See `skills/technical-research-writing/SKILL.md`.
+
 Use `technical-research-writing` with `author-guided-ai-writing.md` and `author-interview-question-bank.md` for a manuscript, proposal, report, review, or response that will be drafted or revised with AI assistance.
 
 1. **Read everything first.** Treat the manuscript, figures, notes, and comments as reference. Extract the facts they contain; do not draft yet. Read any earlier version the author approved, such as a conference paper, and quote it in round 1. Load the author's style references before proposing any wording.
