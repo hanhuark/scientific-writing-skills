@@ -31,6 +31,7 @@ author judgment.
 | Progress report | [progress-reports.md](references/progress-reports.md) |
 | Submission or reviewer response | [manuscript-revision-submission.md](references/manuscript-revision-submission.md) |
 | Final clarity edit | [anti-formulaic-writing.md](references/anti-formulaic-writing.md) |
+| Author-specific private-corpus calibration | [han-hu-style-calibration-protocol.md](references/han-hu-style-calibration-protocol.md) |
 
 ## Standard
 

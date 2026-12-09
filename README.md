@@ -36,6 +36,11 @@ load every skill by default.
 Use the author-guided interview for a new draft, major rewrite, or an explicit
 request to be interviewed or grilled.
 
+For Han Hu manuscripts, the suite also carries documented reader-first style
+preferences, a private-corpus calibration protocol, and dedicated draft and
+revision commands. The corpus remains local and is never copied into this
+repository.
+
 ## Scope
 
 - Journal and conference manuscripts
