@@ -1,10 +1,10 @@
 ---
-description: Develop a critical thermal-fluid or mechanical-engineering literature review with mechanism-based synthesis, citation grouping, and gap identification.
+description: Develop a critical technical literature review with mechanism-based synthesis, citation grouping, and gap identification.
 ---
 
-# Thermal-Fluid Literature Review
+# Literature Review
 
-Use `technical-research-writing` to produce a critical literature review for a thermal-fluid or mechanical engineering topic.
+Use `technical-research-writing` to produce a critical literature review for a technical research topic.
 
 Workflow:
 

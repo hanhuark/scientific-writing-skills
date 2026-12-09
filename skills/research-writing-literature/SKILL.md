@@ -20,7 +20,7 @@ Before a substantial draft or structural revision, identify the reader, the deci
 - For section-specific technical writing, concise revisions, conclusions, methods, DOE, and figure discussion, read `references/technical-writing-analysis.md`.
 - For equation explanations, claim-evidence checks, methods completeness, and figure or equation narratives, read `references/technical-argument-audit.md` before a final prose-only pass.
 - For a clarity pass focused on reader understanding rather than formulaic compression, read `references/technical-prose-clarity.md`.
-- Apply the default reader-first technical style in [reader-first-technical-style.md](../technical-research-writing/references/reader-first-technical-style.md). Use the optional Han Hu reference only when the user explicitly requests that calibration.
+- Apply the default reader-first technical style in [reader-first-technical-style.md](../technical-research-writing/references/reader-first-technical-style.md). Use the optional Han Hu manuscript mode, [han-hu-research-style.md](references/han-hu-research-style.md) with the corpus protocol it names, only when the user invokes `/trw-han-hu-draft` or `/trw-han-hu-revise` or asks for that mode.
 - For a final claim-preserving pass against formulaic AI-like drafting habits, read `references/anti-formulaic-writing.md`.
 
 ## Introduction And Background

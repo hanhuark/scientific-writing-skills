@@ -1,17 +1,17 @@
 ---
-description: Rewrite thermal-fluid proposal aims around technical barrier, hypothesis, approach, metrics, risk, and expected impact.
+description: Rewrite research proposal aims around technical barrier, hypothesis, approach, metrics, risk, and expected impact.
 ---
 
-# Thermal-Fluid Proposal Aims
+# Proposal Aims
 
-Use `technical-research-writing` to sharpen proposal aims, objectives, or thrusts for thermal-fluid mechanical-engineering research.
+Use `technical-research-writing` to sharpen proposal aims, objectives, or thrusts for technical research.
 
 Workflow:
 
 1. Identify the sponsor mission, review criteria, central barrier, and proposed capability.
 2. Convert vague tasks into aims with testable hypotheses or decision-driving objectives.
 3. For each aim, connect methods, preliminary evidence, validation, metrics, risks, alternatives, and expected outcomes.
-4. Make integration explicit when experiments, CFD, theory, AI/ML, or hardware development are combined.
+4. Make integration explicit when experiments, simulation, theory, AI/ML, or hardware development are combined.
 5. Replace inflated adjectives with measurable advances.
 6. Check whether the aims support a coherent first-page story.
 

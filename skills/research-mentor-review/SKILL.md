@@ -36,4 +36,6 @@ When reviewing a manuscript or proposal, flag prose that reads as automatically 
 Use research-writing-literature for narrative and citation work,
 research-proposal-development for proposals, and reviewer-author-loop when the
 user wants repeated review, revision, and verification. Add an appropriate
-domain skill when feedback requires field-specific scientific judgment.
+domain skill when feedback requires field-specific scientific judgment. Judge
+prose against the default style in
+[reader-first-technical-style.md](../technical-research-writing/references/reader-first-technical-style.md).

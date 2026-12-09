@@ -11,7 +11,8 @@ Use the technical-research-writing skill and the manuscript-intake-and-defaults 
    protected technical content.
 2. Run a compact audit of reader path, technical claims, evidence,
    terminology/symbols, citations, figures/equations, and formulaic
-   AI-like writing. Apply thermal-fluid validity checks when applicable.
+   AI-like writing. Add a domain skill's validity checks when the document
+   depends on field-specific physics or methods.
 3. Directly revise language, paragraph logic, redundancy, definitions, and
    consistency issues that do not change the scientific story.
 4. Do not decide a missing contribution, mechanism, claim ceiling, evidence

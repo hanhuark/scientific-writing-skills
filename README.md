@@ -36,9 +36,29 @@ load every skill by default.
 Use the author-guided interview for a new draft, major rewrite, or an explicit
 request to be interviewed or grilled.
 
-The reader-first technical style is the default for every document. An optional
-private author corpus can later calibrate phrasing and rhythm; it never replaces
-the core writing standard and is never copied into this repository.
+The reader-first technical style is the default for every document. Its common
+defaults cover US English, SI unit spacing, evidence-matched claim verbs,
+statistical wording, proposal conventions, reviewer-response practice, LaTeX and
+BibTeX output, and asking before editing the user's files. An optional private
+author corpus can later calibrate phrasing and rhythm; it never replaces the
+core writing standard and is never copied into this repository.
+
+## Commands
+
+| Command | Use |
+| --- | --- |
+| `/me-improve-manuscript` | Audit and revise an existing document, asking only blocking author questions |
+| `/me-author-guided-writing` | Interview the author, then draft or revise one unit at a time |
+| `/me-write-section` | Draft or revise one manuscript, proposal, report, or thesis section |
+| `/me-figure-discussion` | Turn a figure or table into a results discussion |
+| `/me-lit-review`, `/me-lit-matrix` | Critical literature review and literature matrix |
+| `/me-proposal`, `/me-proposal-aims` | Proposal narrative and aims |
+| `/reviewer-author-loop` | Review, revise, verify, and re-review |
+| `/trw-progress-report` | Technical progress report |
+| `/trw-han-hu-draft`, `/trw-han-hu-revise` | Optional Han Hu manuscript mode; reads a private corpus from `HAN_HU_STYLE_CORPUS` |
+
+Plugin commands can also be called with the plugin prefix, for example
+`/technical-research-writing:me-write-section`.
 
 ## Scope
 
@@ -67,6 +87,20 @@ provides domain judgment for thermal-fluid systems, CFD, experiments,
 correlations, uncertainty, and engineering data analysis. Use this repository
 as the general writing workflow, then add the engineering suite when technical
 validity depends on domain-specific knowledge.
+
+The two plugins are designed to be installed together. This repository owns the
+writing skills (`research-writing-literature`, `research-proposal-development`,
+`reviewer-author-loop`, `research-mentor-review`) and the writing commands; the
+engineering suite keeps the domain, data-analysis, slide, and schematic skills.
+The two share no skill or command names. For a persistent Claude Code install
+without `--plugin-dir`, clone each repository into the user skills folder,
+where Claude Code loads a folder that contains `.claude-plugin/plugin.json` as
+a plugin:
+
+    git clone https://github.com/hanhuark/technical-research-writing-skills.git ~/.claude/skills/technical-research-writing-skills
+    git clone https://github.com/hanhuark/mechanical-engineering-research-skill.git ~/.claude/skills/mechanical-engineering-research
+
+Update each with `git pull --ff-only` and restart Claude Code.
 
 ## Contributing
 
