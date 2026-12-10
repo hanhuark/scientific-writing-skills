@@ -55,17 +55,18 @@ repository.
 
 ### Worked case
 
-> **Before:** The illuminated channel spans image rows 287 to 550.
+> **Before:** The specimen spans detector columns 112 to 389.
 
-A reviewer asks: what is an image row, counted from where, and what do I do
-with 287 and 550? The numbers are pipeline provenance. What the reader needs
-is the physical fact the numbers encode, which is that the 5.0 mm channel
-height fills a known part of the frame and therefore sets the length scale.
+A reviewer asks: what is a detector column, counted from where, and what do I
+do with 112 and 389? The numbers are pipeline provenance, carried into the
+prose because the analysis script prints them. What the reader needs is the
+physical fact they encode, which is that the specimen width fills a known part
+of the frame and therefore sets the length scale.
 
-> **After:** The channel height fills the central part of each frame and sets
-> the length scale, at 19.01 µm per pixel.
+> **After:** The specimen width fills the central part of each frame and sets
+> the length scale, at 4.2 µm per pixel.
 
-The calibration survives, the internal row indices go to the data release.
+The calibration survives, the internal column indices go to the data release.
 
 ---
 
@@ -97,15 +98,17 @@ A high-level passage earns its opening in three beats, in this order:
 3. **This work addresses that obstacle,** stated as what the work makes
    possible.
 
-Beat 1 names recognizable things. Power generation, refrigeration, electronics
-cooling, and spacecraft thermal control are recognizable. "Compact two-phase
-heat sinks" is not, to this reader.
+Beat 1 names recognizable things. Aircraft components, medical implants, and
+spare parts made on demand are recognizable. "Conformal tooling" is not, to
+this reader. The test is whether the reader has seen the thing, not whether
+the term is standard in the field.
 
 ### Checks
 
 - **An opening that starts inside the mechanism.** A first sentence built on
-  nucleation density, coalescence, or a vapor blanket has already lost this
-  reader. Mechanism is beat 3's business, not beat 1's.
+  a mechanism term, whether melt pool stability, nucleation density, or
+  boundary-layer separation, has already lost this reader. Mechanism is beat
+  3's business, not beat 1's.
 - **Significance asserted but not shown.** "Central to" and "critical for" are
   assertions. The applications themselves are the evidence.
 - **An abstract that is a methods summary.** A list of what was measured, with
@@ -118,24 +121,24 @@ heat sinks" is not, to this reader.
 
 ### Worked case
 
-> **Before:** Flow boiling removes high heat fluxes at a nearly constant wall
-> temperature. That combination is central to electronics cooling and compact
-> two-phase heat sinks. Its performance rests on nucleation density, bubble
-> growth rate, and coalescence into a vapor blanket. Measurement of those
-> bubbles during operation remains the difficulty.
+> **Before:** Laser powder bed fusion consolidates feedstock to near-full
+> density with low residual distortion. That combination is central to
+> aerospace brackets and conformal tooling. Its performance rests on melt pool
+> stability, keyhole formation, and lack-of-fusion porosity. Detection of those
+> defects during a build remains the difficulty.
 
-Four sentences, and this reader has met `heat flux`, `wall temperature`,
-`two-phase heat sinks`, `nucleation density`, and `coalescence` before learning
-why any of it matters. Beat 1 is compressed into half of sentence 2; beat 3 is
-absent.
+Four sentences, and this reader has met `feedstock`, `residual distortion`,
+`conformal tooling`, `melt pool`, `keyhole formation`, and `lack-of-fusion
+porosity` before learning why any of it matters. Beat 1 is compressed into half
+of sentence 2; beat 3 is absent.
 
-> **After:** Flow boiling carries heat away by turning liquid into vapor, which
-> makes it central to power generation, refrigeration, advanced electronics
-> cooling, and spacecraft thermal control. Its limit is set by the bubbles at
-> the heated surface, which are difficult to measure while the system runs.
-> This work measures those bubbles ...
+> **After:** Metal 3D printing builds a part layer by layer from powder, which
+> makes it central to aircraft components, medical implants, and spare parts
+> made on demand. Its limit is set by small voids that form inside the part
+> while it is being built, and those are hard to find until the part is
+> finished. This work detects those voids during the build ...
 
-Beat 1 names four recognizable applications. Beat 2 states the specific
+Beat 1 names three recognizable applications. Beat 2 states the specific
 obstacle. Beat 3 opens the contribution. The mechanism detail moves later,
 where the technical reader needs it and this reader has stopped reading.
 
