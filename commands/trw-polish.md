@@ -31,12 +31,22 @@ polish the whole document.
    says what the work is for, why it is hard, and what difference it makes.
 5. Run the claim and evidence pass. Preserve every evidence class and claim
    verb. Do not strengthen a claim while editing. Invent nothing.
-6. Run `scripts/audit_technical_writing.py` and compare with the active
+6. Run the quantitative reporting pass. Counts of what the analysis processed
+   belong in the methods as a sample size. A value fixed by an analysis window
+   is stated once, where it is measured. Every correlation coefficient sits
+   behind a statement of what it means, and per-case lists compress to a range
+   plus the reading. Do not re-list a correlation matrix the figure prints.
+7. Run the closing pass. The final sentence is not a requirement, a validation
+   step, or a limitation. The closing names what the work is, what it offers,
+   and where it goes next, in sentences that stand without the paragraphs
+   above them. Leave the scope qualifier on the evidence sentence so the
+   impact sentence can be direct.
+8. Run `scripts/audit_technical_writing.py` and compare with the active
    Measured Prose Targets, measuring prose with marked enumerations excluded.
    Revise and re-measure until the numbers are inside the targets.
-7. Verify the rendered output, not the source, for page limits, figure
+9. Verify the rendered output, not the source, for page limits, figure
    placement, and flagged-text colour.
-8. Write a new version or a marked copy. Never overwrite the original.
+10. Write a new version or a marked copy. Never overwrite the original.
 
 Finish the whole document or the named section before reporting. Do not stop
 at the first author decision; flag it and continue.
