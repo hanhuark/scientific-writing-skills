@@ -84,7 +84,26 @@ Do not fix a long sentence by splitting it into short ones. Breaking a draft
 into 10- to 14-word sentences is a different failure, not an improvement.
 Rebuild the sentence so its main clause carries the claim.
 
-## 4. Claim and evidence pass
+## 4. Reader-perspective pass
+
+Run both seats in
+[reader-perspective-review.md](reader-perspective-review.md) before the claim
+and evidence pass, so that a sentence rewritten for clarity is still checked
+for its evidence class.
+
+- **Professional reviewer.** Technical background, no knowledge of how this
+  manuscript was developed. Catches internal quantities left in the prose,
+  terms the paper runs on but never defines, inputs reported but never used,
+  counts that do not reconcile, and claims whose scope is invisible.
+- **Layman reviewer.** No technical background. Reads the title, the opening of
+  the abstract, and the close of the conclusion. Must be able to say what the
+  work is for, why it is hard, and what difference it makes.
+
+An author cannot run either seat by intention alone, because the development
+history that makes a sentence readable is invisible from inside it. Work the
+checklists.
+
+## 5. Claim and evidence pass
 
 Never relax this pass to make the prose flow.
 
@@ -97,7 +116,7 @@ Never relax this pass to make the prose flow.
   style edit is a defect, not a polish.
 - No number, citation, result, validation, or approval state is invented.
 
-## 5. Measure, then revise again
+## 6. Measure, then revise again
 
 Run `scripts/audit_technical_writing.py` on the prose as plain text. When an
 author style is active, compare mean sentence length, the 90th percentile, and
@@ -111,14 +130,14 @@ Revise until the numbers are inside the targets, then measure again. A draft
 below the target mean is as wrong as one above it: under-length signals the
 sentences were chopped rather than rebuilt.
 
-## 6. Verify the rendered output
+## 7. Verify the rendered output
 
 Check the artifact the author will actually open. Page counts, figure
 placement, caption position, table fit, and flagged-text colour come from the
 rendered PDF or document, not from the source. A length limit is verified by
 rendering, never by character count.
 
-## 7. Report
+## 8. Report
 
 Return the updated document and a report containing:
 
