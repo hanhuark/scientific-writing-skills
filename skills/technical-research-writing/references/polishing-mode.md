@@ -116,7 +116,39 @@ Never relax this pass to make the prose flow.
   style edit is a defect, not a polish.
 - No number, citation, result, validation, or approval state is invented.
 
-## 6. Measure, then revise again
+## 6. Quantitative reporting pass
+
+Reported values are classified before they are kept. See
+[han-hu-research-style.md](han-hu-research-style.md), "Which Numbers Earn
+Their Place".
+
+- Counts of what the analysis processed stay in the methods as a sample size.
+  They do not appear in a results summary or a conclusion.
+- A value fixed by an analysis window is stated once, at the figure where it is
+  measured. The conclusion carries the physical finding, not the value.
+- Every correlation coefficient sits behind a statement of what it means. A
+  bare list of coefficients is a defect. Per-case lists compress to a range
+  plus the reading, unless the spread between cases is itself the finding.
+- Prose does not re-list the entries of a correlation matrix the figure prints.
+- Removing a value from the prose is checked against the data verifier: confirm
+  that each newly absent value is one that was deliberately replaced, by
+  running the same check against the pre-pass copy.
+
+## 7. Closing pass
+
+The conclusion is read last and on its own. See
+[han-hu-research-style.md](han-hu-research-style.md), "Closing On
+Significance".
+
+- The final sentence is not a requirement, a validation step, or a limitation.
+- The closing names what the work is, what it offers, and where it goes next.
+- An impact sentence that refers back to earlier paragraphs is rewritten to
+  stand alone.
+- A scope qualifier the evidence needs stays on the evidence sentence, so the
+  impact sentence can be direct. Check that the qualifier is still there after
+  any later edit to that paragraph.
+
+## 8. Measure, then revise again
 
 Run `scripts/audit_technical_writing.py` on the prose as plain text. When an
 author style is active, compare mean sentence length, the 90th percentile, and
@@ -130,14 +162,14 @@ Revise until the numbers are inside the targets, then measure again. A draft
 below the target mean is as wrong as one above it: under-length signals the
 sentences were chopped rather than rebuilt.
 
-## 7. Verify the rendered output
+## 9. Verify the rendered output
 
 Check the artifact the author will actually open. Page counts, figure
 placement, caption position, table fit, and flagged-text colour come from the
 rendered PDF or document, not from the source. A length limit is verified by
 rendering, never by character count.
 
-## 8. Report
+## 10. Report
 
 Return the updated document and a report containing:
 
