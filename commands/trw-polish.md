@@ -25,14 +25,18 @@ polish the whole document.
    pronoun subjects. Absorb short sentences that only generalize. Give
    enumerations explicit connectives. Never fix a long sentence by chopping it
    into short ones.
-4. Run the claim and evidence pass. Preserve every evidence class and claim
+4. Run the reader-perspective pass, both seats, per
+   `references/reader-perspective-review.md`. The professional seat catches
+   what only the authors can read; the layman seat checks that the opening
+   says what the work is for, why it is hard, and what difference it makes.
+5. Run the claim and evidence pass. Preserve every evidence class and claim
    verb. Do not strengthen a claim while editing. Invent nothing.
-5. Run `scripts/audit_technical_writing.py` and compare with the active
+6. Run `scripts/audit_technical_writing.py` and compare with the active
    Measured Prose Targets, measuring prose with marked enumerations excluded.
    Revise and re-measure until the numbers are inside the targets.
-6. Verify the rendered output, not the source, for page limits, figure
+7. Verify the rendered output, not the source, for page limits, figure
    placement, and flagged-text colour.
-7. Write a new version or a marked copy. Never overwrite the original.
+8. Write a new version or a marked copy. Never overwrite the original.
 
 Finish the whole document or the named section before reporting. Do not stop
 at the first author decision; flag it and continue.

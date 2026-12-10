@@ -68,6 +68,8 @@ Both modes read, in this order:
 2. [reader-first-technical-style.md](references/reader-first-technical-style.md)
 3. The author style, when active.
 4. The document-type reference from the router below.
+5. [reader-perspective-review.md](references/reader-perspective-review.md),
+   the professional-reviewer and layman-reviewer clarity gates.
 
 ## Router
 
