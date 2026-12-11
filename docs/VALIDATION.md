@@ -26,6 +26,10 @@ public-directory approval.
 
 - The new marketplace plugin installed successfully into a separate
   `CLAUDE_CONFIG_DIR`; its details showed version 0.4.0 and the current inventory.
+- After the migration was pushed, a fresh GitHub marketplace installation also
+  reported version 0.4.0 enabled. A separate temporary GitHub installation of
+  0.3.0 was migrated using the guide's uninstall, marketplace-update, and install
+  sequence; the final listing contained the new plugin and no former plugin.
 - Skills CLI 1.10.1 copied all five skills into an isolated Codex project.
   Installed files were compared with their package sources, including renamed
   cross-skill references and coordinator metadata.
@@ -39,6 +43,9 @@ public-directory approval.
 
 ## Scientific fixture and helper preservation
 
+- Sixty-five existing instruction, reference, and skill-metadata files were
+  compared with the pre-migration commit. Only the intended identifier, command,
+  coordinator-title, and coordinator-description substitutions differed.
 - Twenty-three scientific fixture, template, and helper files match their
   pre-migration content after normalizing Git text line endings. No example
   values, reference answers, helper logic, or templates changed.
