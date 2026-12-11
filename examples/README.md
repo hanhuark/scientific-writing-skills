@@ -5,7 +5,7 @@ Start with [paragraph revision](01-paragraph-revision/README.md), then try
 [a reviewer response](03-reviewer-response/README.md).
 
 All scientific inputs here are **synthetic teaching fixtures**, created for this
-repository in Codex on 2026-12-10. They contain no unpublished research, reviewer
+repository in Codex on 2026-12-10 and revised on 2026-12-11. They contain no unpublished research, reviewer
 correspondence, or student material. All example material is covered by the
 repository's [MIT license](../LICENSE).
 

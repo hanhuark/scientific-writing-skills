@@ -1,23 +1,29 @@
 # Illustrative reference answer
 
-**Provenance:** Codex-authored editorial example; not a captured plugin run.
-Scientific values and context are synthetic.
+**Provenance:** independently constructed synthetic writing example, revised
+in Codex on 2026-12-11. This is an editorial reference answer, not a captured
+run of the installed plugin.
 
 ## Revised paragraph
 
-For single-phase flow through the heated channel, the area-averaged heat
-transfer coefficient increased by 50%, from 1200 to 1800 W m^-2 K^-1, as the
-Reynolds number increased from 2000 to 4000. This comparison establishes the
-coefficient increase between the two supplied operating points; identifying
-the responsible mechanism or a preferred operating condition requires
-flow-regime evidence and a pressure-drop or pumping-power comparison.
+For single-phase flow in the heated channel, the area-averaged heat transfer
+coefficient increased by 50%, from 1200 to 1800 W m⁻² K⁻¹, as the Reynolds
+number rose from 2000 to 4000.
 
-## Changes and evidence needs
+## Changes
 
-- Removed the generic opening and combined the values with their relative change:
-  `(1800 - 1200) / 1200 = 0.50`.
-- Removed the unsupported attribution to turbulent mixing and universal optimum.
-- Retained the area-averaged definition and single-phase scope.
-- Uncertainty and repeatability are unavailable; statistical significance is unresolved.
-- Flow-regime diagnostics and an energy-cost comparison are needed before
-  making mechanism or operating-point recommendations.
+- Put the coefficient increase in the main clause and retained the operating points.
+- Replaced invented labels with the physical quantity and its change.
+- Removed three parallel descriptions of the same increase.
+- Removed the contrast with an alternative that the paragraph never needed to discuss.
+- Used a direct scientific statement without a colon, semicolon, or a broad claim verb.
+- Calculated the relative increase as `(1800 - 1200) / 1200 = 0.50`.
+
+## Review notes
+
+The supplied context contains no uncertainty or repeatability estimates.
+A significance statement would require that evidence. A mechanism explanation
+would require flow diagnostics, and an operating-point recommendation would
+require a stated objective and a pressure-drop or pumping-power comparison.
+These checks belong in the review notes for this exercise. The results passage
+reports the supported coefficient increase.

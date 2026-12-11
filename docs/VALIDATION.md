@@ -1,5 +1,30 @@
 # Packaging, migration, and example checks
 
+## 0.5.0 harness and demonstration checks
+
+Checks performed on Windows on 2026-12-11.
+
+- Six adapter tests passed, including link resolution, drift detection,
+  obsolete-entry reporting, and rejection of invalid skill names.
+- All five generated workspace adapters match the canonical names and
+  descriptions. Their links point to the maintained skill packages.
+- A clean Skills CLI installation selected the complete canonical packages.
+  All 59 installed files matched their sources, with Git line endings normalized.
+- The README's revised paragraph matches the example reference answer. It
+  preserves the five numerical values and contains no colon, semicolon,
+  broad "establish" verb, or unnecessary contrast construction.
+- The new demonstration is independently constructed. A local comparison
+  found no shared sequence of twelve words with the private drafts inspected
+  for writing patterns. No private source files or excerpts are included.
+- Relative links were checked and the README and integration guide were
+  rendered locally and visually inspected.
+- The MorphMind profile has no local file dependencies. Its upload route
+  remains subject to account availability and has not been tested in MorphMind.
+- Native Antigravity, Cursor, and MorphMind model runs and writing-quality
+  benchmarks were not performed. The profile and adapters are prepared assets.
+
+## 0.4.0 migration record
+
 Checks performed on Windows on 2026-12-11 for package version 0.4.0.
 These checks establish naming, packaging, migration, and fixture consistency.
 They do not establish writing effectiveness, scientific validation, or official

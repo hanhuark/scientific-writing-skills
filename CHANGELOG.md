@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.5.0 - 2026-12-11
+
+### Added
+
+- Shared workspace discovery adapters for Antigravity and Cursor, linked to
+  the five canonical skill packages.
+- A compact MorphMind specialist profile and host integration instructions.
+- Adapter synchronization checks, regression tests, GitHub Actions validation,
+  and an installation/discovery issue form.
+
+### Changed
+
+- Replaced the paragraph demonstration with an independently constructed
+  example of tangled prose, coined labels, repetitive clauses, and an
+  unnecessary contrast. The revision reports the physical finding directly.
+- Kept the evidence checks in review notes and preserved all numerical inputs.
+
 ## 0.4.0 - 2026-12-11
 
 ### Breaking changes

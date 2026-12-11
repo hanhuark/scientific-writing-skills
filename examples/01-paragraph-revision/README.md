@@ -1,7 +1,8 @@
 # 1. Revise a results paragraph
 
-**Purpose:** improve a paragraph while preserving numerical facts and identifying
-an unsupported mechanism claim. All scientific content is synthetic.
+**Purpose:** recover a clear scientific finding from a convoluted paragraph.
+The independently constructed input combines invented labels, repetitive
+parallel claims, and an unnecessary contrast. All scientific content is synthetic.
 
 - [Input paragraph and author context](input.md)
 - [Copyable prompt](prompt.md)
@@ -20,3 +21,5 @@ context explicitly limits the claim.
 - Do not claim an optimum when pressure-drop and pumping-power comparisons
   were not supplied for this paragraph.
 - Return the revision and unresolved evidence needs separately.
+- Keep the revised passage free of colon and semicolon constructions and broad
+  verbs such as "establish." Put the physical finding in its main clause.

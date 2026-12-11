@@ -18,6 +18,10 @@ scientific interpretation and final text.
 [Installation and updates](docs/INSTALLATION.md) · [Migration guide](docs/MIGRATION.md) ·
 [Changelog](CHANGELOG.md)
 
+Use the suite in **Codex, Claude Code, Antigravity, or Cursor**, or add the
+compact specialist profile to **MorphMind**.
+[Choose an integration](docs/HARNESS_COMPATIBILITY.md).
+
 ## Try a paragraph
 
 **Claude Code:** add this repository's marketplace and install the plugin:
@@ -43,34 +47,34 @@ npx skills add hanhuark/scientific-writing-skills
 ```
 
 Select your host, then ask: “Use scientific-writing in polishing mode
-on the paragraph below.” This installs skills; Claude slash commands require
+on the paragraph below.” This installs skills. Claude slash commands require
 the plugin installation above. See [requirements, local development, updates,
 and migration](docs/INSTALLATION.md).
 
 ## See the intended revision
 
-The following is an **illustrative editorial example using synthetic inputs**,
-not experimental evidence or a captured run of the installed plugin.
+The following demonstration uses **synthetic inputs and an illustrative editorial
+reference answer**. Model-driven runs of the installed plugin remain unevaluated.
 
 **Before**
 
-> It is important to note that the area-averaged heat transfer coefficient
-> increased from 1200 to 1800 W m^-2 K^-1 when the Reynolds number increased from
-> 2000 to 4000. This is a 50% increase. This remarkable improvement proves that
-> turbulent mixing is the dominant mechanism and that the higher flow rate is
-> universally optimal for cooling.
+> The Reynolds-number-mediated coefficient-advancement pattern, which is
+> reflected in the area-averaged heat transfer coefficient increasing from 1200
+> to 1800 W m⁻² K⁻¹ as the Reynolds number changes from 2000 to 4000, establishes
+> an enhancement-led thermal-response trajectory in which the coefficient rises,
+> the enhancement becomes larger, and the heat transfer response improves. This
+> is a coefficient-enhancement signature, not simply a comparison of two
+> operating points.
 
 **After**
 
-> For single-phase flow through the heated channel, the area-averaged heat
-> transfer coefficient increased by 50%, from 1200 to 1800 W m^-2 K^-1, as the
-> Reynolds number increased from 2000 to 4000. This comparison establishes the
-> coefficient increase between the two supplied operating points; identifying
-> the responsible mechanism or a preferred operating condition requires
-> flow-regime evidence and a pressure-drop or pumping-power comparison.
+> For single-phase flow in the heated channel, the area-averaged heat transfer
+> coefficient increased by 50%, from 1200 to 1800 W m⁻² K⁻¹, as the Reynolds
+> number rose from 2000 to 4000.
 
-The numerical comparison is preserved. Unsupported mechanism and optimization
-claims are removed, and the evidence needed for those claims is identified.
+The revision retains the numerical finding and removes the invented labels,
+repetitive clauses, and unnecessary contrast. Evidence checks remain in the
+review notes.
 [Inspect the input, prompt, reference answer, and review criteria](examples/01-paragraph-revision/README.md).
 
 ## Three workflows to start with
@@ -88,7 +92,7 @@ A missing analysis or citation cannot be repaired by better wording alone.
 
 | Example | What it demonstrates |
 | --- | --- |
-| [1. Paragraph revision](examples/01-paragraph-revision/README.md) | Preserve numerical meaning and identify unsupported claims |
+| [1. Paragraph revision](examples/01-paragraph-revision/README.md) | Replace tangled prose with a precise physical finding |
 | [2. Figure discussion](examples/02-figure-discussion/README.md) | Connect coefficient and pressure-drop trends without inventing a mechanism or optimum |
 | [3. Reviewer response](examples/03-reviewer-response/README.md) | Calculate uncertainty and draft a matching methods passage and response |
 
@@ -107,7 +111,7 @@ runs. [Provenance and instructions for recording your own run](examples/README.m
 | **Revising** | `/scientific-writing:revise` | Interview the author about one section or figure, settle its message and evidence boundary, then draft that unit |
 
 When a request does not choose a mode, the coordinator asks once. Explicit
-commands avoid that question. Purely mechanical fixes use polishing; first
+commands avoid that question. Purely mechanical fixes use polishing. First
 drafts use revising. Supplied documents are preserved through a new version or
 marked copy.
 
@@ -133,7 +137,7 @@ identifier and command names; existing users should follow the
 | --- | --- |
 | `/scientific-writing:polish` | Polish a document or section |
 | `/scientific-writing:revise` | Work through a section or figure with the author |
-| `/scientific-writing:improve-manuscript` | Improve an existing document; asks for the mode |
+| `/scientific-writing:improve-manuscript` | Improve an existing document after choosing the mode |
 | `/scientific-writing:author-guided-writing` | Interview the author, then draft one unit |
 | `/scientific-writing:write-section` | Draft or revise one manuscript, proposal, report, or thesis section |
 | `/scientific-writing:figure-discussion` | Develop a figure or table discussion |
@@ -160,7 +164,7 @@ The audit scripts accept `--help`; the hygiene scanner accepts file paths direct
 python scripts/scan_document_hygiene.py examples/01-paragraph-revision/output.md
 ```
 
-Python 3.10+ is required; document production and rendering depend on the host's
+Python 3.10+ is required. Document production and rendering depend on the host's
 tools and dependencies. See the [packaging and example checks](docs/VALIDATION.md).
 
 ## Optional author style
@@ -176,11 +180,11 @@ Private exemplar text must stay outside this public repository.
 
 - Intended for journal and conference papers, literature reviews, proposals,
   progress reports, and responses to reviewers.
-- Source checking requires access to actual sources. Unavailable evidence must
-  remain unresolved; a citation's existence does not establish claim support.
+- Source checking requires access to actual sources. Check the cited passage
+  against the claim and report evidence that remains unavailable.
 - Numerical values, uncertainty, equations, and conclusions require author review.
   A skill cannot supply absent experiments, validation, or domain expertise.
-- DOCX, PDF, and LaTeX output requires appropriate tools in the selected host;
+- DOCX, PDF, and LaTeX output requires appropriate tools in the selected host.
   installing these skills alone does not install document-processing software.
 - This is an MIT-licensed instruction and helper package. Model access and fees
   are separate. This repository's marketplace is not an official directory listing.

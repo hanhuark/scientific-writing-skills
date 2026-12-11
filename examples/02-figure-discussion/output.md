@@ -13,8 +13,8 @@ three points. The mechanism and preferred operating point remain unresolved.
 **Figure 1. Synthetic single-phase channel-flow example.** Area-averaged heat
 transfer coefficient (left) and channel pressure drop (right) versus Reynolds
 number for three illustrative operating points at fixed fluid and geometry.
-Lines connect supplied points as visual guides. No uncertainty estimates are
-available; the points are not experimental or simulation evidence.
+Lines connect supplied points as visual guides. The points are synthetic teaching
+inputs without uncertainty estimates.
 
 ## Discussion
 

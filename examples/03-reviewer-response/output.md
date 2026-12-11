@@ -37,7 +37,7 @@ and 0.20 K are assigned to `Q = 12.0 W`, `A = 0.00100 m^2`, and
 `Tw_mean - Tb_mean = 10.0 K`, respectively. First-order propagation gives
 `h = 1200 W m^-2 K^-1` with combined standard uncertainty
 `u_c(h) = 44.9 W m^-2 K^-1` (3.74%). Expanded uncertainty is
-`U(h) = 89.8 W m^-2 K^-1` using `k = 2`; no coverage probability is assigned.
+`U(h) = 89.8 W m^-2 K^-1` using `k = 2`. No coverage probability is assigned.
 This budget excludes model-form error in the temperature-averaging approximation.
 
 ## Proposed response
