@@ -15,9 +15,10 @@ This command does not ask the mode question. Reporting runs by default. Apply
 the fixes when the author asks for them, or when the command is invoked as part
 of polishing mode.
 
-1. Load the author style when `HAN_HU_STYLE_CORPUS` is set, so that a clarity
-   fix is written in the author's voice rather than in a generic one. Say in
-   one line which style is active.
+1. Select and load the author style through
+   `references/writing-preferences-and-checks.md`. Han Hu's public rules apply
+   to his authored or supervised work even without a private corpus. Say which
+   style is active and verify any proposed wording against it.
 2. **Professional seat.** Read the whole document as a journal reviewer or
    panelist who has the technical background but has never seen the dataset,
    the scripts, the internal file names, or an earlier draft. List every

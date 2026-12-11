@@ -11,6 +11,9 @@ went unapplied. Work the checklist, not an impression.
 
 ## 1. Load every preference before reading the document
 
+First complete the profile selection and preflight in
+[writing-preferences-and-checks.md](writing-preferences-and-checks.md).
+
 Read, in order: `manuscript-intake-and-defaults.md`,
 `reader-first-technical-style.md`, the author style when active, the
 document-type reference from the router, and `anti-formulaic-writing.md`.
@@ -63,6 +66,8 @@ because each has produced a rejected draft.
   and leaving the other is a half-applied rule. A colon survives only where it
   introduces a genuine enumeration or sits inside a flag, label, equation,
   table, or citation.
+  The active author's stricter body-prose rule takes precedence, including
+  Han Hu's restriction to required notation, labels, tables, and citations.
 - **Embedded questions after a verb.** `sets how fast X improves` becomes
   `sets the pace at which X improves`. Search for `how`, `whether`, `which`,
   and `what` following a verb and convert each to a noun phrase unless the
@@ -73,9 +78,10 @@ because each has produced a rejected draft.
   carries a number, a mechanism, or a named object, and is a defect when it
   only points, as in `Fig. 1 shows the loop.` Absorb it into the sentence
   that supplies the detail.
-- **Enumerations without connectives.** A bare string of parallel sentences
-  gets explicit markers, such as `First`, `Moreover`, `In addition`, or an
-  `i), ii), iii)` list introduced by a complete sentence.
+- **Enumerations and parallel claims.** Mark a genuine enumeration clearly.
+  For repeated parallel claims, put the dominant finding in the main clause
+  and connect its supporting evidence. Do not add generic transitions merely
+  to disguise a string of equally weighted sentences.
 - **Acronyms.** Spelled out at first use in the body.
 - **Defensive qualification and promotional language.** As the loaded
   references define them.
@@ -158,9 +164,11 @@ Measure on prose with marked enumerations excluded, and say so. An `i), ii),
 iii)` list is chunked by its markers and does not read as one long sentence,
 so counting it as one distorts both the mean and the tail.
 
-Revise until the numbers are inside the targets, then measure again. A draft
-below the target mean is as wrong as one above it: under-length signals the
-sentences were chopped rather than rebuilt.
+Use the targets to diagnose the prose and remeasure after revision. Check a
+low mean for choppy sentences as carefully as a high mean for tangled ones.
+Do not pad a short passage, add a connective to reach its rate, or remove
+scientific content to force a metric. Report a justified departure from a
+target. A short paragraph cannot reproduce whole-manuscript frequencies.
 
 ## 9. Verify the rendered output
 
@@ -173,6 +181,9 @@ rendering, never by character count.
 
 Return the updated document and a report containing:
 
+- **Preference verification:** the compact evidence note required by
+  [writing-preferences-and-checks.md](writing-preferences-and-checks.md),
+  completed on the final saved revision.
 - **Fixed:** mechanical defects corrected, grouped by kind, with counts.
 - **Measured:** before-and-after prose metrics against the active targets.
 - **Flagged, not fixed:** placeholders, inconsistencies between files,

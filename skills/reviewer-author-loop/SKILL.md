@@ -36,6 +36,12 @@ If the manuscript is in a specific technical field and a domain skill is availab
 
 Apply the default style and the reviewer-response practices in [reader-first-technical-style.md](../scientific-writing/references/reader-first-technical-style.md) to every revision and response letter.
 
+Read [writing-preferences-and-checks.md](../scientific-writing/references/writing-preferences-and-checks.md)
+before replacement wording. Carry the active author profile and task-local
+checklist into each author and verifier round. Run the final checks on the
+latest saved revision before accepting a round, including when this skill is
+invoked directly.
+
 ## Inputs To Identify
 
 Before starting, identify what is available:

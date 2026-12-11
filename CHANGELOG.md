@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.5.1 - 2026-12-11
+
+### Fixed
+
+- Apply public Han Hu preferences to authored or supervised work independently
+  of private-corpus availability, including direct specialist entry points.
+- Require a shared preference preflight and final verification note with actual
+  reference reads, completed checks, exceptions, and unavailable checks.
+- Make mode-reference reads explicit and align older intake instructions with
+  the selected mode. Preserve explicit language-only and no-question requests.
+- Review repeated parallel claims through sentence emphasis and use prose
+  metrics diagnostically without adding constructions to meet a frequency.
+
+### Added
+
+- A writing-workflow map explaining required and conditional references and
+  the limits of installation checks and model compliance claims.
+
 ## 0.5.0 - 2026-12-11
 
 ### Added

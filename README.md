@@ -115,6 +115,13 @@ commands avoid that question. Purely mechanical fixes use polishing. First
 drafts use revising. Supplied documents are preserved through a new version or
 marked copy.
 
+Author preferences and reference files are loaded through the coordinator.
+Han Hu's public style applies to work he authors or supervises even without a
+private exemplar corpus. Every writing entry point now requires a preflight
+and a final verification note. See [which files are read and how to check a
+run](docs/WRITING_WORKFLOW.md). These instructions improve traceability but do
+not guarantee that a model follows every rule.
+
 ## Skills
 
 | Skill | Primary use |
@@ -172,9 +179,11 @@ tools and dependencies. See the [packaging and example checks](docs/VALIDATION.m
 The default is reader-first research prose. An authorized private corpus can
 support author-specific calibration using the
 [generic protocol](skills/scientific-writing/references/author-style-calibration-protocol.md).
-The existing `HAN_HU_STYLE_CORPUS` configuration activates Han Hu manuscript
-mode when set; it is optional and is not needed for the examples or general use.
-Private exemplar text must stay outside this public repository.
+Han Hu's public preferences apply to work he authors or supervises and to
+explicit style-matching requests. `HAN_HU_STYLE_CORPUS` configures optional
+private exemplars and supplies a default profile only when the author is
+unspecified. It is not needed to apply the public rules. Private exemplar text
+must stay outside this public repository.
 
 ## Scope and limits
 

@@ -9,11 +9,19 @@ or:
 > Improve this proposal for professional language, consistency, and fewer
 > AI-style writing patterns.
 
-The user does not need to identify a mode or specialist skill. Select the
-smallest workflow that can improve the requested artifact without silently
-changing its scientific position.
+First follow mode selection in [the coordinator](../SKILL.md). An ambiguous
+"improve" request gets its one-line mode question unless the mode is already
+settled. Explicit no-question or language-only instructions select polishing.
+Do not let this older intake route bypass the selected mode. Read
+[writing-preferences-and-checks.md](writing-preferences-and-checks.md) before
+proposing wording, then select only the checks relevant to the artifact.
 
-## Default: Adaptive Manuscript Improvement
+## Intake Within The Selected Mode
+
+In polishing mode, perform steps 1–6 below and report author decisions without
+opening an interview. In revising mode, use steps 1–3 for the intake audit,
+then select one unit and follow [revising-mode.md](revising-mode.md). Draft
+only after that unit is settled. Preserve the chosen mode through the session.
 
 1. **Inspect before editing.** Identify the file type, document genre, target
    venue or sponsor if supplied, comments or tracked changes, equations,
@@ -39,9 +47,10 @@ changing its scientific position.
    never overwrite the supplied manuscript unless the user explicitly asks.
    Preserve numbers, units, equations, citations, symbols, figure/table
    references, sample sizes, uncertainty, and claim boundaries.
-5. **Ask only the smallest useful question set.** If author decisions remain,
-   ask up to three questions that name the affected location, the decision, and
-   why the answer changes the revision. Continue direct editing elsewhere.
+5. **Respect the mode's author-decision boundary.** In polishing mode, leave
+   unresolved scientific decisions explicit and continue safe edits elsewhere.
+   In revising mode, ask focused questions about the chosen unit according to
+   its interview protocol. Do not change the scientific story by default.
 6. **Verify and report.** Recheck technical invariants and changed claims,
    compile/render the actual deliverable when feasible, and report direct
    edits, unresolved decisions, verification performed, and residual risks.
@@ -52,22 +61,11 @@ the artifact.
 
 ## When To Use The Interactive Author-Guided Mode
 
-Run the full author interview and decision record only when one or more of the
-following is true:
-
-- the mode is revising, which the user chose, a command preset, or the mode question established;
-- the user requests a full manuscript or proposal rewrite, a new draft, or a
-  major structural revision;
-- the audit finds that the central problem, gap, contribution, mechanism,
-  claim ceiling, or figure takeaways are unclear or internally inconsistent;
-- the revision would otherwise require the AI to choose between materially
-  different interpretations of the evidence; or
-- the document is consequential enough that the author wants a durable
-  decision record.
-
-For a local paragraph, response letter, abstract, or language-only request,
-do not initiate a multi-round interview. Use the short form only if the
-takeaway, evidence, or claim ceiling cannot be recovered from the text.
+Run the interview and decision record when revising mode is selected. A new
+draft selects revising under the coordinator's rules. An evidence or story
+conflict discovered during polishing is reported as an author decision. It
+does not silently switch the task into an interview. A language-only request
+uses polishing unless the author explicitly chooses otherwise.
 
 ## Specialist Checks Selected By The Default Route
 
@@ -87,8 +85,8 @@ checks based on what is in the artifact:
 
 | User request | Default behavior |
 | --- | --- |
-| "Improve this paper at X." | Adaptive manuscript improvement: inspect, audit, directly revise safe issues, then ask only questions that block a responsible revision. |
-| "Make this proposal more professional and less AI-written." | Preserve technical claims, apply reader-first and anti-formulaic passes, inspect proposal logic, and flag any feasibility or evidence issue for the author. |
+| "Improve this paper at X." | Ask the mode question once, then audit and follow the selected mode. |
+| "Polish this proposal for professional language." | Preserve technical claims, apply the active author style, inspect proposal logic, and report unresolved feasibility or evidence issues. |
 | "Grill me before rewriting the introduction." | Full author-guided interview, then decision record, narrative map, and unit-by-unit revision. |
 | "Fix this abstract; do not ask questions." | Direct clarity and claim-preservation pass; retain an explicit open item if the evidence cannot support a needed change. |
 
@@ -97,9 +95,8 @@ checks based on what is in the artifact:
 At the start of a plain-language request, state the selected route in one
 sentence:
 
-> I will first audit the manuscript, revise language and consistency issues that
-> do not change the scientific story, and ask focused questions only where an
-> author decision or new evidence is needed.
+> I will use polishing mode and your active writing preferences, revise safe
+> language and consistency issues, and report unresolved author decisions.
 
-Do not expose a long list of skills or ask the user to choose a workflow unless
-two materially different routes remain viable after inspecting the artifact.
+Use the matching note for revising mode. Keep the intake note short. Include
+the actual files read and completed checks in the final verification note.

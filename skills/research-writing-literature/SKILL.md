@@ -15,12 +15,15 @@ Before a substantial draft or structural revision, identify the reader, the deci
 
 ## Route To References
 
+- Before proposing wording, read and complete
+  [writing-preferences-and-checks.md](../scientific-writing/references/writing-preferences-and-checks.md).
+  This applies to direct specialist invocations as well as coordinator routes.
 - For critical literature synthesis, read `references/literature-review.md`.
 - For journal-paper structure and results-led storytelling, read `references/paper-writing-style.md`.
 - For section-specific technical writing, concise revisions, conclusions, methods, DOE, and figure discussion, read `references/technical-writing-analysis.md`.
 - For equation explanations, claim-evidence checks, methods completeness, and figure or equation narratives, read `references/technical-argument-audit.md` before a final prose-only pass.
 - For a clarity pass focused on reader understanding rather than formulaic compression, read `references/technical-prose-clarity.md`.
-- Apply the default reader-first technical style in [reader-first-technical-style.md](../scientific-writing/references/reader-first-technical-style.md). Han Hu manuscript mode, [han-hu-research-style.md](references/han-hu-research-style.md) with the corpus protocol it names, is active in both modes whenever the `HAN_HU_STYLE_CORPUS` environment variable is set. It needs no command.
+- Apply the default reader-first technical style in [reader-first-technical-style.md](../scientific-writing/references/reader-first-technical-style.md). Select the author profile through the shared preflight above. For Han Hu's authored or supervised work, load the public style even without a private corpus.
 - For a final claim-preserving pass against formulaic AI-like drafting habits, read `references/anti-formulaic-writing.md`.
 
 ## Introduction And Background

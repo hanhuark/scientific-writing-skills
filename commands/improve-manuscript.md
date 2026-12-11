@@ -8,6 +8,11 @@ description: Improve an existing manuscript, proposal, report, or review. Names 
 
 Use the scientific-writing skill and the manuscript-intake-and-defaults reference to improve the supplied document.
 
+Complete `references/writing-preferences-and-checks.md` for the selected
+author profile. The steps below describe polishing. If revising is selected,
+follow `references/revising-mode.md` on one unit and complete the same final
+style checks after drafting it.
+
 1. Inspect the document and related files before editing. Identify genre,
    target reader, equations, figures, tables, citations, comments, and
    protected technical content.
@@ -18,8 +23,8 @@ Use the scientific-writing skill and the manuscript-intake-and-defaults referenc
 3. Directly revise language, paragraph logic, redundancy, definitions, and
    consistency issues that do not change the scientific story.
 4. Do not decide a missing contribution, mechanism, claim ceiling, evidence
-   boundary, or major reorganization from prose alone. Ask up to three focused
-   author questions only for items that block a responsible revision.
+   boundary, or major reorganization from prose alone. Report unresolved author
+   decisions without opening an interview during polishing.
 5. Create a revised copy or marked version without overwriting the original
    unless explicitly instructed otherwise. Verify the actual rendered output
    when feasible.

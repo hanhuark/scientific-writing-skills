@@ -11,6 +11,11 @@ Give the kind of feedback that helps a researcher improve independently: specifi
 
 ## Review Workflow
 
+Read [writing-preferences-and-checks.md](../scientific-writing/references/writing-preferences-and-checks.md)
+when reviewing manuscript or proposal prose. Judge it against the applicable
+author profile. Complete the final checks for any replacement wording you
+propose, including a short example inside feedback.
+
 1. Identify the deliverable, audience, decision it must support, available evidence, and the research stage.
 2. Start with what the work currently establishes and what remains unsupported.
 3. Review the highest-risk issues first: research question, novelty/gap logic, methods, assumptions, evidence quality, analysis, physical interpretation, and claim strength.

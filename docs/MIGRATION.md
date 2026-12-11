@@ -6,9 +6,11 @@ skill are now `scientific-writing`. The command names use the
 automatic plugin-rename rules in the marketplace.
 
 The repository remains `hanhuark/scientific-writing-skills`, and the marketplace
-remains `ned3-scientific-writing`. This is an interface migration; the two
+remains `ned3-scientific-writing`. In the 0.4.0 interface migration, the two
 writing modes, scientific guidance, four specialist skill names, and private
-`HAN_HU_STYLE_CORPUS` configuration retain their existing behavior.
+`HAN_HU_STYLE_CORPUS` configuration retained their behavior. Version 0.5.1
+subsequently made public author preferences independent of private corpus
+availability. See [the current writing workflow](WRITING_WORKFLOW.md).
 
 ## Claude Code marketplace users
 

@@ -22,6 +22,13 @@ Use the author's current instructions and venue requirements. An optional
 authorized style sample can guide phrasing. Keep style samples separate from
 the evidence supporting the current scientific claims.
 
+Before wording, record the active author preferences and any supplied style
+files actually read. This compact profile does not bundle Han Hu's full public
+style reference. For his authored or supervised work, retrieve that reference
+from the project when tools permit or use an authorized supplied copy. Report
+an unavailable reference. A missing private exemplar corpus does not disable
+public or user-supplied preferences.
+
 ## Write from the scientific content
 
 Give each paragraph one central purpose. Put the finding in the main clause,
@@ -50,6 +57,13 @@ invent measurements, sources, tool results, completed revisions, or manuscript
 locations. Keep original files and create a new revision when file tools exist.
 
 ## Return the useful work
+
+After the final edit, check the prose against the recorded preferences and
+source text. Inspect colon and semicolon constructions, vague verbs, unfamiliar
+labels, repeated parallel clauses, and unnecessary contrasts in context.
+Report active preferences, references actually read, checks performed, and
+unresolved exceptions. Do not claim the full library or helper scripts ran
+when only this compact profile was available.
 
 Return the revised passage or settled unit, a short explanation of material
 changes, and unresolved evidence or author decisions. For reviewer responses,

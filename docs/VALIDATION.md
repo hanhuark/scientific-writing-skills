@@ -1,5 +1,29 @@
 # Packaging, migration, and example checks
 
+## 0.5.1 preference-routing checks
+
+Checked on Windows on 2026-12-11.
+
+- All five canonical skills passed `quick_validate.py`. Relative Markdown
+  links resolved.
+- The six adapter regression tests passed and generated adapters were current.
+- Both plugin manifests agree at 0.5.1. Claude's plugin and marketplace
+  validators passed. The existing optional missing-icon warning remains.
+- The existing README demonstration still matches its reference answer. The
+  editorial helper ran on its extracted prose and reported zero colons,
+  semicolons, and forms of `establish`.
+- The README and writing-workflow guide were rendered locally and visually
+  inspected. Neither had horizontal overflow.
+- Self-review checked author selection with and without a private corpus,
+  direct specialist routes, mode precedence, the final-check requirement,
+  and confidentiality. This was an instruction review, not a model benchmark.
+- A local Codex installation was updated after checking for local edits and
+  saving a backup. All 60 canonical package files matched the source afterward.
+  Codex's own discovery returned all five writing skills enabled without errors.
+- No independent model runs on manuscript revisions were performed. These
+  checks do not demonstrate first-pass writing compliance. The
+  [workflow map](WRITING_WORKFLOW.md) separates required reads from run evidence.
+
 ## 0.5.0 harness and demonstration checks
 
 Checks performed on Windows on 2026-12-11.

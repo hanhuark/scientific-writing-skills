@@ -12,7 +12,8 @@ Argument: the document, or the section of it, to polish. With no argument,
 polish the whole document.
 
 1. Load every preference before opening the document: intake and defaults,
-   reader-first style, the author style when `HAN_HU_STYLE_CORPUS` is set, the
+   reader-first style, the author style selected by
+   `references/writing-preferences-and-checks.md` even without a private corpus, the
    document-type reference, and the anti-formulaic reference. Read them in
    full and write out the rules that constrain this document, numeric targets
    included. Say in one line which author style is active.

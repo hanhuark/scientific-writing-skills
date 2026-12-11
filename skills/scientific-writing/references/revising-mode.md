@@ -84,7 +84,9 @@ A unit is settled when all of the following hold:
 - The author has seen and confirmed any record entry that the AI filled in.
 
 Then draft the unit, run the polishing-mode style and measurement passes on the
-draft, and show it with the numbers.
+draft, and show it with the numbers. Complete
+[writing-preferences-and-checks.md](writing-preferences-and-checks.md) on the
+final saved wording. The author interview does not replace style verification.
 
 ## 5. Carry the session
 

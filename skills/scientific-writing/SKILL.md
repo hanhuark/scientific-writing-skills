@@ -33,11 +33,12 @@ by the same author in the same week. Asking costs one line. Guessing wrong
 costs a full pass in the wrong register, which is the failure this routing
 exists to prevent.
 
-Two exceptions, where the mode is unambiguous and the question is skipped:
+Exceptions where the mode is unambiguous and the question is skipped:
 
 - A request confined to mechanics with no judgment in it, such as a typo, a
   unit, a cross-reference, a citation key, or a formatting rule, runs in
   polishing mode without asking.
+- An explicit language-only or no-question editing request uses polishing.
 - A request for something that does not exist yet, such as a new section or a
   first draft, runs in revising mode without asking, because there is nothing
   to polish.
@@ -46,19 +47,16 @@ A mode holds until the author changes it. Do not re-ask inside a session.
 
 ## Author Style
 
-Load the author's style automatically; never require a command for it.
+Read [writing-preferences-and-checks.md](references/writing-preferences-and-checks.md)
+before proposing wording. It governs author-profile selection, the preflight,
+and verification across this suite, including direct specialist invocations.
 
-Before either mode begins, check the `HAN_HU_STYLE_CORPUS` environment
-variable. When it is set, Han Hu manuscript mode is **on by default** for every
-task in that session: read
-[han-hu-research-style.md](references/han-hu-research-style.md) and follow
-[han-hu-style-calibration-protocol.md](references/han-hu-style-calibration-protocol.md).
-When it is not set, use the reader-first defaults alone and do not apply an
-author-specific style.
-
-Say in one line which style is active, so the author can override it. Do not
-make the author invoke `/scientific-writing:han-hu-draft` or `/scientific-writing:han-hu-revise` to reach
-their own style; those commands remain as shortcuts, not as the only door.
+For manuscripts authored or supervised by Han Hu, or an explicit request for
+his style, read [han-hu-research-style.md](references/han-hu-research-style.md)
+in full. The public rules apply even without a private corpus. The
+`HAN_HU_STYLE_CORPUS` variable configures optional exemplar retrieval and may
+also supply a default profile when the author is otherwise unspecified.
+It never overrides an identified different author or current instructions.
 
 ## Common Ground
 
@@ -70,6 +68,9 @@ Both modes read, in this order:
 4. The document-type reference from the router below.
 5. [reader-perspective-review.md](references/reader-perspective-review.md),
    the professional-reviewer and layman-reviewer clarity gates.
+6. [anti-formulaic-writing.md](references/anti-formulaic-writing.md).
+7. The selected mode reference below. These are required reads, including
+   when the skill is invoked without a slash command.
 
 ## Router
 
@@ -104,6 +105,11 @@ replace the author style.
 - [research-mentor-review](../research-mentor-review/SKILL.md)
 
 ## Standard
+
+Complete the preflight and final checks in
+[writing-preferences-and-checks.md](references/writing-preferences-and-checks.md).
+Report files actually read and checks actually run. A link or an installed
+file does not demonstrate that its instructions were applied.
 
 Write for understanding. Each paragraph has one central purpose, normally in
 its first sentence, and later sentences develop it with evidence, mechanism,

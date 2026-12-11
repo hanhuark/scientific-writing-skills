@@ -11,6 +11,11 @@ Turn an important research question into a reviewer-decision-ready proposal. Pre
 
 ## Route To Reference
 
+Before drafting, polishing, or proposing replacement wording, read and complete
+[writing-preferences-and-checks.md](../scientific-writing/references/writing-preferences-and-checks.md).
+Use its author-profile selection and final verification even when this skill
+is invoked directly. Budget calculations alone retain their narrower scope.
+
 Read `references/proposal-development.md` before drafting a full narrative, responding to review criteria, planning proposal figures, integrating preliminary results, or polishing a submission.
 
 Read `references/budget-and-justification.md` before building a budget, writing a budget justification, preparing a subaward budget, or reconciling the budget with the narrative.
