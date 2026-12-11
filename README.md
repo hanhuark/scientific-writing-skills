@@ -1,137 +1,199 @@
-# Technical Research Writing Skills
+# Scientific Writing Skills
 
-**A reader-first skill suite for technical manuscripts, conference papers,
-research proposals, literature reviews, progress reports, and AI-assisted
-revision.**
+**AI-assisted writing and revision for research papers, proposals, and reviewer responses.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
-[![Codex Plugin](https://img.shields.io/badge/Codex-Plugin-blue?style=for-the-badge)](.codex-plugin/plugin.json)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-Plugin-purple?style=for-the-badge)](.claude-plugin/plugin.json)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/han-hu-6a0b1630/)
+Developed by [Han Hu](https://github.com/hanhuark) and the
+[NED³ Laboratory](https://ned3.uark.edu/) at the University of Arkansas.
 
-Technical writing succeeds when a reader can understand the problem, evidence,
-mechanism, conclusion, and boundary of the conclusion without decoding
-formulaic prose.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+[![Claude Code plugin](https://img.shields.io/badge/Claude_Code-Plugin-6f42c1)](.claude-plugin/plugin.json)
+[![Agent Skills](https://img.shields.io/badge/Agent_Skills-5_skills-176b9c)](skills)
+
+Polish an existing draft or develop a section through an author interview.
+The workflows emphasize clear arguments, evidence-matched claims, and preservation
+of equations, numbers, units, and citations. You remain responsible for the
+scientific interpretation and final text.
+
+[Try a paragraph](#try-a-paragraph) · [Worked examples](examples/README.md) ·
+[Installation and updates](docs/INSTALLATION.md) · [Changelog](CHANGELOG.md)
+
+## Try a paragraph
+
+**Claude Code:** add this repository's marketplace and install the plugin:
+
+```text
+/plugin marketplace add hanhuark/scientific-writing-skills
+/plugin install technical-research-writing@ned3-scientific-writing
+```
+
+Start a new session or run `/reload-plugins`, then enter:
+
+```text
+/technical-research-writing:trw-polish Polish the paragraph below. Preserve numbers, units, citations, and evidence limits. Return a revised paragraph and unresolved author decisions.
+```
+
+Paste your paragraph after the instruction. Start with public or synthetic
+material while learning your host's behavior.
+
+**Codex and other Agent Skills clients:** with Node.js/npm installed, run:
+
+```sh
+npx skills add hanhuark/scientific-writing-skills
+```
+
+Select your host, then ask: “Use technical-research-writing in polishing mode
+on the paragraph below.” This installs skills; Claude slash commands require
+the plugin installation above. See [requirements, local development, updates,
+and migration](docs/INSTALLATION.md).
+
+## See the intended revision
+
+The following is an **illustrative editorial example using synthetic inputs**,
+not experimental evidence or a captured run of the installed plugin.
+
+**Before**
+
+> It is important to note that the area-averaged heat transfer coefficient
+> increased from 1200 to 1800 W m^-2 K^-1 when the Reynolds number increased from
+> 2000 to 4000. This is a 50% increase. This remarkable improvement proves that
+> turbulent mixing is the dominant mechanism and that the higher flow rate is
+> universally optimal for cooling.
+
+**After**
+
+> For single-phase flow through the heated channel, the area-averaged heat
+> transfer coefficient increased by 50%, from 1200 to 1800 W m^-2 K^-1, as the
+> Reynolds number increased from 2000 to 4000. This comparison establishes the
+> coefficient increase between the two supplied operating points; identifying
+> the responsible mechanism or a preferred operating condition requires
+> flow-regime evidence and a pressure-drop or pumping-power comparison.
+
+The numerical comparison is preserved. Unsupported mechanism and optimization
+claims are removed, and the evidence needed for those claims is identified.
+[Inspect the input, prompt, reference answer, and review criteria](examples/01-paragraph-revision/README.md).
+
+## Three workflows to start with
+
+| Task | Supply | Intended output |
+| --- | --- | --- |
+| Polish a paragraph or section | Draft, context, protected terminology, and sources where relevant | Revised text, change explanation, and unresolved author decisions |
+| Discuss a figure or table | Figure/data, definitions, uncertainty, and intended takeaway | Author-guided caption and discussion with bounded interpretation |
+| Address a reviewer comment | Comment, manuscript passage, and supporting analysis | Revision plan, proposed text, response, and verification needs |
+
+These workflows also support literature synthesis, proposals, and progress reports.
+A missing analysis or citation cannot be repaired by better wording alone.
+
+## Worked examples
+
+| Example | What it demonstrates |
+| --- | --- |
+| [1. Paragraph revision](examples/01-paragraph-revision/README.md) | Preserve numerical meaning and identify unsupported claims |
+| [2. Figure discussion](examples/02-figure-discussion/README.md) | Connect coefficient and pressure-drop trends without inventing a mechanism or optimum |
+| [3. Reviewer response](examples/03-reviewer-response/README.md) | Calculate uncertainty and draft a matching methods passage and response |
+
+![Synthetic heat-transfer and pressure-drop example](examples/02-figure-discussion/figure.svg)
+
+All three examples provide inputs, copyable prompts, illustrative reference
+answers, and review criteria. Scientific inputs are synthetic; outputs were
+authored in Codex and have not been independently evaluated as installed-plugin
+runs. [Provenance and instructions for recording your own run](examples/README.md).
+
+## Two modes
+
+| Mode | Entry point | Behavior |
+| --- | --- | --- |
+| **Polishing** | `/trw-polish` | Apply writing preferences, revise safe editorial issues, and report unresolved scientific or author decisions |
+| **Revising** | `/trw-revise` | Interview the author about one section or figure, settle its message and evidence boundary, then draft that unit |
+
+When a request does not choose a mode, the coordinator asks once. Explicit
+commands avoid that question. Purely mechanical fixes use polishing; first
+drafts use revising. Supplied documents are preserved through a new version or
+marked copy.
 
 ## Skills
 
 | Skill | Primary use |
 | --- | --- |
-| [technical-research-writing](skills/technical-research-writing/SKILL.md) | Coordinator for manuscript, proposal, report, and revision requests |
-| [research-writing-literature](skills/research-writing-literature/SKILL.md) | Literature synthesis, citations, manuscript sections, and figure discussion |
-| [research-proposal-development](skills/research-proposal-development/SKILL.md) | NSF, DOE, NASA, foundation, and internal-proposal narratives |
-| [reviewer-author-loop](skills/reviewer-author-loop/SKILL.md) | Review, revise, verify, and re-review cycle |
-| [research-mentor-review](skills/research-mentor-review/SKILL.md) | Constructive student-facing feedback and next actions |
+| [technical-research-writing](skills/technical-research-writing/SKILL.md) | Coordinate manuscripts, proposals, reports, and revision |
+| [research-writing-literature](skills/research-writing-literature/SKILL.md) | Literature synthesis, citations, sections, and figure discussion |
+| [research-proposal-development](skills/research-proposal-development/SKILL.md) | NSF, DOE, NASA, foundation, and internal proposals |
+| [reviewer-author-loop](skills/reviewer-author-loop/SKILL.md) | Review, revise, verify, and re-review |
+| [research-mentor-review](skills/research-mentor-review/SKILL.md) | Constructive feedback and next steps for student work |
 
-## Two Modes
+## Command reference
 
-Every task runs in one of two modes. If your request does not name one, the
-skill asks before doing anything.
+The public name is Scientific Writing Skills. The plugin identifier remains
+`technical-research-writing` for compatibility. In Claude Code, prefix commands
+with that identifier, for example `/technical-research-writing:me-write-section`.
 
-| Mode | Command | What it does |
-| --- | --- | --- |
-| **Polishing** | `/trw-polish` | Non-interactive. Applies every stored preference, fixes typos, inconsistencies, placeholders, and hidden text, measures the prose against the active targets, and returns a finished document or section. |
-| **Revising** | `/trw-revise` | Interactive. Interviews you on one section or one figure, starting with the central message in one sentence, and does not move past that unit until it is settled. |
-
-> Polish the manuscript at path/to/paper.docx.
-
-> Revise Section 3 of path/to/paper.docx with me.
-
-Words such as improve, fix up, revise, tighten, and go over do not name a mode,
-and the skill will not guess from them. It asks in one line. Two requests skip
-the question: a purely mechanical fix runs in polishing mode, and a section
-that does not exist yet runs in revising mode.
-
-### Author style loads itself
-
-When the `HAN_HU_STYLE_CORPUS` environment variable is set, the author style
-is active in both modes without a command. When it is not set, the reader-first
-defaults apply alone. The skill says in one line which style is active.
-
-The reader-first technical style is the default for every document. Its common
-defaults cover US English, SI unit spacing, evidence-matched claim verbs,
-statistical wording, proposal conventions, reviewer-response practice, LaTeX and
-BibTeX output, and asking before editing the user's files. An optional private
-author corpus can calibrate phrasing and rhythm; it never replaces the core
-writing standard and is never copied into this repository.
-
-## Commands
-
-`/trw-polish` and `/trw-revise` are the two entry points. Every other command is
-a shortcut that presets a mode and a document type, and skips the mode question.
-
-| Command | Mode | Use |
-| --- | --- | --- |
-| `/trw-polish` | polishing | Apply stored preferences to a document or section and return a finished version |
-| `/trw-revise` | revising | Interview the author on one section or figure until it is settled |
-| `/me-improve-manuscript` | asks | Audit and revise an existing document; asks which mode first |
-| `/me-author-guided-writing` | revising | Interview the author, then draft one unit at a time |
-| `/me-write-section` | revising | Draft or revise one manuscript, proposal, report, or thesis section |
-| `/me-figure-discussion` | revising | Turn a figure or table into a results discussion |
-| `/me-lit-review` | revising | Critical literature review |
-| `/me-lit-matrix` | polishing | Literature matrix |
-| `/me-proposal`, `/me-proposal-aims` | revising | Proposal narrative and aims |
-| `/trw-progress-report` | polishing | Technical progress report |
-| `/trw-han-hu-draft` | revising | Han Hu manuscript mode, new draft |
-| `/trw-han-hu-revise` | polishing | Han Hu manuscript mode, existing manuscript |
-| `/reviewer-author-loop` | its own | Review, revise, verify, and re-review |
-
-Plugin commands can also be called with the plugin prefix, for example
-`/technical-research-writing:me-write-section`.
-
-## Scripts
-
-| Script | Use |
+| Command | Use |
 | --- | --- |
-| `scripts/audit_technical_writing.py` | Prose metrics: sentence length, construction rates, AI-like patterns |
-| `scripts/scan_document_hygiene.py` | Placeholders, hidden and white text, tracked changes, comments, stale metadata, and text that reads as an instruction to a downstream model |
-| `scripts/audit_style_calibration.py` | Compare a draft with a private author corpus |
-| `scripts/audit_latex_project.py` | LaTeX project consistency |
+| `/trw-polish` | Polish a document or section |
+| `/trw-revise` | Work through a section or figure with the author |
+| `/me-improve-manuscript` | Improve an existing document; asks for the mode |
+| `/me-author-guided-writing` | Interview the author, then draft one unit |
+| `/me-write-section` | Draft or revise one manuscript, proposal, report, or thesis section |
+| `/me-figure-discussion` | Develop a figure or table discussion |
+| `/me-lit-review`, `/me-lit-matrix` | Literature synthesis or a literature matrix |
+| `/me-proposal`, `/me-proposal-aims` | Proposal narrative or aims |
+| `/trw-progress-report` | Technical progress report |
+| `/trw-reader-review` | Professional-reader and non-specialist clarity review |
+| `/reviewer-author-loop` | Review, revise, verify, and re-review |
+| `/trw-han-hu-draft`, `/trw-han-hu-revise` | Optional Han Hu manuscript shortcuts |
 
-## Scope
+## Verification helpers
 
-- Journal and conference manuscripts
-- NSF, DOE, NASA, foundation, and internal proposals
-- Technical progress reports and project reports
-- Review articles, literature reviews, and responses to reviewers
-- Abstracts, introductions, methods, results, conclusions, captions, and
-  code/data availability statements
+| Script | Purpose |
+| --- | --- |
+| [audit_technical_writing.py](scripts/audit_technical_writing.py) | Prose metrics and selected writing-pattern checks |
+| [scan_document_hygiene.py](scripts/scan_document_hygiene.py) | Placeholders, hidden text, tracked changes, comments, and selected instruction-like content |
+| [audit_style_calibration.py](scripts/audit_style_calibration.py) | Private author-corpus configuration audit |
+| [audit_latex_project.py](scripts/audit_latex_project.py) | LaTeX project consistency checks |
 
-## Installation
+Helpers are screening tools, not proof of scientific correctness or AI authorship.
+The audit scripts accept `--help`; the hygiene scanner accepts file paths directly:
 
-For Codex, install from:
+```sh
+python scripts/scan_document_hygiene.py examples/01-paragraph-revision/output.md
+```
 
-https://github.com/hanhuark/technical-research-writing-skills
+Python 3.10+ is required; document production and rendering depend on the host's
+tools and dependencies. See the [packaging and example checks](docs/VALIDATION.md).
 
-For Claude Code:
+## Optional author style
 
-    git clone https://github.com/hanhuark/technical-research-writing-skills.git
-    claude --plugin-dir ./technical-research-writing-skills
+The default is reader-first research prose. An authorized private corpus can
+support author-specific calibration using the
+[generic protocol](skills/technical-research-writing/references/author-style-calibration-protocol.md).
+The existing `HAN_HU_STYLE_CORPUS` configuration activates Han Hu manuscript
+mode when set; it is optional and is not needed for the examples or general use.
+Private exemplar text must stay outside this public repository.
 
-## Relationship To Engineering Skills
+## Scope and limits
 
+- Intended for journal and conference papers, literature reviews, proposals,
+  progress reports, and responses to reviewers.
+- Source checking requires access to actual sources. Unavailable evidence must
+  remain unresolved; a citation's existence does not establish claim support.
+- Numerical values, uncertainty, equations, and conclusions require author review.
+  A skill cannot supply absent experiments, validation, or domain expertise.
+- DOCX, PDF, and LaTeX output requires appropriate tools in the selected host;
+  installing these skills alone does not install document-processing software.
+- This is an MIT-licensed instruction and helper package. Model access and fees
+  are separate. This repository's marketplace is not an official directory listing.
+
+For thermal-fluid validity, CFD, experiments, and uncertainty, add
 [Mechanical Engineering Research Skills](https://github.com/hanhuark/mechanical-engineering-research-skill)
-provides domain judgment for thermal-fluid systems, CFD, experiments,
-correlations, uncertainty, and engineering data analysis. Use this repository
-as the general writing workflow, then add the engineering suite when technical
-validity depends on domain-specific knowledge.
-
-The two plugins are designed to be installed together. This repository owns the
-writing skills (`research-writing-literature`, `research-proposal-development`,
-`reviewer-author-loop`, `research-mentor-review`) and the writing commands; the
-engineering suite keeps the domain, data-analysis, slide, and schematic skills.
-The two share no skill or command names. For a persistent Claude Code install
-without `--plugin-dir`, clone each repository into the user skills folder,
-where Claude Code loads a folder that contains `.claude-plugin/plugin.json` as
-a plugin:
-
-    git clone https://github.com/hanhuark/technical-research-writing-skills.git ~/.claude/skills/technical-research-writing-skills
-    git clone https://github.com/hanhuark/mechanical-engineering-research-skill.git ~/.claude/skills/mechanical-engineering-research
-
-Update each with `git pull --ff-only` and restart Claude Code.
+as the domain layer. The writing suite and engineering suite have distinct
+skill and command names.
 
 ## Contributing
 
-Do not add unpublished manuscripts, proposals, reviewer reports, student
-records, sponsor-restricted material, or identifiable derivatives. Contributions
-should improve reusable writing or verification workflows.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Useful contributions include installation
+fixes, reproducible examples, clearer verification workflows, and reviewed
+translations. Share only material you have permission to redistribute. Do not
+commit unpublished manuscripts, proposals, reviewer reports, student records,
+private style corpora, or sponsor-restricted material.
+
+If the project helps your work, a star makes it easier for others to discover.
+For a problem or suggestion, open an issue with a minimal public or synthetic example.
