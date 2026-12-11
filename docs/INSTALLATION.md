@@ -82,6 +82,10 @@ marketplace does not imply a listing in the OpenAI or Anthropic public directory
 
 ## Requirements and boundaries
 
+For Antigravity and Cursor workspace discovery, or a MorphMind specialist
+upload, see [host integrations](HARNESS_COMPATIBILITY.md). Those routes use
+skill names or an uploaded profile rather than Claude plugin commands.
+
 - Use a host that can read local skill references. Python helpers require
   Python 3.10 or later; document-specific dependencies vary by helper and host.
 - DOCX, PDF, and LaTeX production depends on the host's document tools and

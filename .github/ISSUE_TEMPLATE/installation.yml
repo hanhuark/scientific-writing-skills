@@ -1,0 +1,24 @@
+name: Installation or discovery problem
+description: Report a host, installation, or skill-discovery problem.
+body:
+  - type: input
+    id: host
+    attributes:
+      label: Host and version
+      placeholder: Codex, Claude Code, Antigravity, Cursor, or MorphMind
+    validations:
+      required: true
+  - type: textarea
+    id: route
+    attributes:
+      label: Installation route and package version
+      description: Include the commands or installation steps and the repository commit if known.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and observed behavior
+      description: Include a minimal public or synthetic reproduction. Remove credentials, private paths, unpublished material, and identifying screenshots.
+    validations:
+      required: true
