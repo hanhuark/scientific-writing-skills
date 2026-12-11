@@ -1,5 +1,29 @@
 # Packaging, migration, and example checks
 
+## 0.5.2 editorial and verification checks
+
+Checked on Windows on 2026-12-11.
+
+- Fifteen public tests passed, including synthetic editorial candidates,
+  abstract/conclusion closings, legacy Windows encoding, shared CLI behavior,
+  and the existing discovery adapters. The new tests reproduced the missing
+  diagnostics and encoding failure before their implementation was corrected.
+- The repository command and installed skill run one canonical editorial
+  helper. JSON and text output remain advisory and use UTF-8.
+- The plugin and marketplace validators passed. Both plugin versions agree
+  at 0.5.2. The existing optional missing-icon warning remains.
+- All five canonical skill packages passed frontmatter/naming validation.
+  Relative links and generated discovery adapters were checked.
+- Private passage-level writing evaluations informed the changes. Manuscript
+  text, human labels, generated revisions, and detailed scores remain outside
+  this repository. The final review-and-correction stage was exercised on
+  candidate outputs; no broad compliance or cross-harness quality claim follows.
+- Source preservation, final contextual review, and exceptions were recorded
+  privately. These were prose checks, not independent validation of experiments,
+  external references, figures, or document layout.
+- The local Codex writing installation was backed up and synchronized. All
+  60 canonical files matched the updated source afterward.
+
 ## 0.5.1 preference-routing checks
 
 Checked on Windows on 2026-12-11.

@@ -1,0 +1,106 @@
+"""Synthetic checks for editorial candidates, without private manuscript text."""
+
+import importlib.util
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+
+
+SCRIPT = Path(__file__).resolve().parents[1] / "skills/scientific-writing/scripts/audit_technical_writing.py"
+
+
+class WritingAuditTest(unittest.TestCase):
+    def setUp(self):
+        spec = importlib.util.spec_from_file_location("writing_audit", SCRIPT)
+        self.audit = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(self.audit)
+
+    def test_closing_requirement_is_a_candidate(self):
+        report = self.audit.build_report(
+            "The model predicts the tested response. Wider use requires independent measurements.",
+            Path("synthetic.txt"), [], genre="abstract",
+        )
+        candidates = report["targeted_review"]["closing_candidates"]
+        self.assertTrue(any(item["kind"] == "requirement_or_plan" for item in candidates))
+        self.assertIn("requires", candidates[0]["text"])
+
+    def test_supported_positive_close_has_no_requirement_candidate(self):
+        report = self.audit.build_report(
+            "Independent measurements are required for wider use. Within the tested range, the model predicts the pressure response.",
+            Path("synthetic.txt"), [], genre="conclusion",
+        )
+        self.assertEqual(report["targeted_review"]["closing_candidates"], [])
+
+    def test_future_commitment_requires_source_review(self):
+        report = self.audit.build_report(
+            "The comparison bounds the approximation. Future work will test another material.",
+            Path("synthetic.txt"), [], genre="conclusion",
+        )
+        self.assertTrue(report["targeted_review"]["closing_candidates"])
+
+    def test_negative_scientific_close_is_flagged_for_contextual_review(self):
+        report = self.audit.build_report(
+            "The lower error does not demonstrate transfer to another material.",
+            Path("synthetic.txt"), [], genre="abstract",
+        )
+        self.assertEqual(report["targeted_review"]["closing_candidates"][0]["kind"], "negative_scope")
+        self.assertNotIn("passed", report)
+
+    def test_term_and_contrast_candidates_have_locations(self):
+        text = "The inlet pressure is fixed.\nThis establishes a trend rather than a mechanism."
+        report = self.audit.build_report(text, Path("synthetic.txt"), [])
+        candidates = report["targeted_review"]["surface_candidates"]
+        self.assertTrue(any(item["kind"] == "broad_verb" and item["line"] == 2 for item in candidates))
+        self.assertTrue(any(item["kind"] == "contrast" and item["line"] == 2 for item in candidates))
+        self.assertEqual(report["targeted_review"]["closing_candidates"], [])
+
+    def test_empty_prose_and_default_call_remain_supported(self):
+        report = self.audit.build_report("", Path("synthetic.txt"), [])
+        self.assertEqual(report["prose_metrics"]["sentence_count"], 0)
+        self.assertEqual(report["targeted_review"]["surface_candidates"], [])
+
+    def test_cli_genre_json_remains_advisory(self):
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "synthetic.txt"
+            source.write_text("The result is bounded. Wider use requires new data.", encoding="utf-8")
+            result = subprocess.run(
+                [sys.executable, str(SCRIPT), str(source), "--genre", "abstract", "--json"],
+                capture_output=True, text=True, encoding="utf-8",
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertTrue(json.loads(result.stdout)["targeted_review"]["closing_candidates"])
+
+    def test_cli_emits_utf8_under_a_legacy_windows_encoding(self):
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "synthetic.txt"
+            source.write_text("The pressure is bounded. Wider use requires a measurement of α.", encoding="utf-8")
+            environment = dict(os.environ, PYTHONIOENCODING="cp1252")
+            result = subprocess.run(
+                [sys.executable, str(SCRIPT), str(source), "--genre", "abstract", "--json"],
+                capture_output=True, text=True, encoding="utf-8", env=environment,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn("α", json.loads(result.stdout)["targeted_review"]["closing_candidates"][0]["text"])
+
+    def test_repository_and_installed_cli_share_the_same_behavior(self):
+        root_script = SCRIPT.parents[3] / "scripts/audit_technical_writing.py"
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "synthetic.txt"
+            source.write_text("The comparison is bounded. Wider use requires new data.", encoding="utf-8")
+            reports = []
+            for script in [SCRIPT, root_script]:
+                result = subprocess.run(
+                    [sys.executable, str(script), str(source), "--genre", "abstract", "--json"],
+                    capture_output=True, text=True, encoding="utf-8",
+                )
+                self.assertEqual(result.returncode, 0, result.stderr)
+                reports.append(json.loads(result.stdout))
+            self.assertEqual(reports[0], reports[1])
+
+
+if __name__ == "__main__":
+    unittest.main()

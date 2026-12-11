@@ -65,6 +65,14 @@ Report active preferences, references actually read, checks performed, and
 unresolved exceptions. Do not claim the full library or helper scripts ran
 when only this compact profile was available.
 
+For a substantial revision, use a separate reviewer context if the host permits
+it. Compare the source, revision, and preferences, correct supported findings,
+and verify the changed passages. Otherwise make a separate focused self-review
+and report that independent review was unavailable. Check that reported methods
+remain reported methods and that each sentence's predicate fits its physical
+subject. Preserve scientific qualifications while closing on a supported finding
+or use. Add a future plan only when the author has supplied it.
+
 Return the revised passage or settled unit, a short explanation of material
 changes, and unresolved evidence or author decisions. For reviewer responses,
 connect the proposed response to the actual revised passage. Claim document

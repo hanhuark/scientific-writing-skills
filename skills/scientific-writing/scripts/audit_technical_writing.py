@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 from collections import Counter
 from pathlib import Path
 from typing import Iterable
@@ -165,7 +166,58 @@ def term_patterns(extra_terms: Iterable[str]) -> dict[str, str]:
     return patterns
 
 
-def build_report(text: str, source: Path, extra_terms: Iterable[str]) -> dict[str, object]:
+def targeted_review(text: str, genre: str) -> dict[str, object]:
+    """Locate candidates for contextual review; never classify compliance."""
+    surface_patterns = {
+        "punctuation": r"[:;]",
+        "broad_verb": r"\b(?:establish(?:es|ed|ing)?|enabl(?:e|es|ed|ing))\b",
+        "contrast": r"\brather than\b|,\s*not\b|\bnot\b[^.!?]{0,100}\bbut\b|\binstead of\b",
+    }
+    surface = []
+    for kind, pattern in surface_patterns.items():
+        for match in re.finditer(pattern, text, flags=re.IGNORECASE):
+            surface.append({
+                "kind": kind,
+                "line": text.count("\n", 0, match.start()) + 1,
+                "match": match.group(0),
+                "context": text[max(0, match.start() - 70):match.end() + 100],
+            })
+    closing = []
+    if genre in {"abstract", "conclusion"}:
+        body = " ".join(line.strip() for line in text.splitlines() if not is_heading_line(line))
+        protected = re.sub(
+            r"\b(Figs?|Eqs?|Refs?|Secs?|al|vs|approx|No|e\.g|i\.e)\.",
+            lambda match: match.group(0).replace(".", "\u0000"), body,
+        )
+        sentences = [item.replace("\u0000", ".").strip()
+                     for item in re.split(r"(?<=[.!?])\s+", protected) if item.strip()]
+        if sentences:
+            last = sentences[-1]
+            closing_patterns = {
+                "requirement_or_plan": (
+                    r"\b(?:requir(?:e|es|ed|ing)|need(?:s|ed)?|necessary|must)\b"
+                    r"|\bfuture work will\b|\bwe will\b"
+                ),
+                "negative_scope": r"\b(?:does not|do not|cannot|is not|are not|without|rather than)\b",
+            }
+            for kind, pattern in closing_patterns.items():
+                if re.search(pattern, last, flags=re.IGNORECASE):
+                    closing.append({"kind": kind, "text": last})
+    return {
+        "genre": genre,
+        "surface_candidates": sorted(surface, key=lambda item: (item["line"], item["kind"])),
+        "closing_candidates": closing,
+        "note": (
+            "Review candidates against the active author preferences and source. "
+            "Notation, real scientific contrasts, negative findings, and authorized plans may be appropriate. "
+            "A missing candidate does not establish compliance or scientific fidelity."
+        ),
+    }
+
+
+def build_report(
+    text: str, source: Path, extra_terms: Iterable[str], genre: str = "general"
+) -> dict[str, object]:
     patterns = term_patterns(extra_terms)
     reader_focus = sentence_candidates(text)
     reader_focus["crowded_headings"] = heading_candidates(text)
@@ -187,6 +239,7 @@ def build_report(text: str, source: Path, extra_terms: Iterable[str]) -> dict[st
         "hyphenated_compounds": collect_hyphenated_compounds(text),
         "reader_focus": reader_focus,
         "prose_metrics": prose_metrics(text),
+        "targeted_review": targeted_review(text, genre),
         "editorial_note": (
             "Counts and compound inventories are review candidates, not errors or evidence of AI authorship. "
             "Check whether a term states a specific mechanism or result, whether a compound is standard or defined, "
@@ -226,7 +279,17 @@ def format_report(report: dict[str, object]) -> str:
         )
     else:
         lines.append("- no sentences detected")
-    lines.extend(["", f"Editorial note: {report['editorial_note']}"])
+    targeted = report["targeted_review"]
+    lines.extend(["", "Targeted contextual-review candidates:"])
+    lines.extend(
+        f"- line {item['line']}, {item['kind']}: {item['context']}"
+        for item in targeted["surface_candidates"]
+    )
+    lines.extend(
+        f"- closing {item['kind']}: {item['text']}"
+        for item in targeted["closing_candidates"]
+    )
+    lines.extend([targeted["note"], "", f"Editorial note: {report['editorial_note']}"])
     return "\n".join(lines)
 
 
@@ -242,15 +305,20 @@ def parse_args() -> argparse.Namespace:
         help="Additional exact word or phrase to count; repeat as needed",
     )
     parser.add_argument("--json", action="store_true", help="Emit a machine-readable report")
+    parser.add_argument(
+        "--genre", choices=["general", "abstract", "conclusion"], default="general",
+        help="Add closing-sentence review candidates for an abstract or conclusion",
+    )
     return parser.parse_args()
 
 
 def main() -> int:
+    sys.stdout.reconfigure(encoding="utf-8")
     args = parse_args()
     if not args.source.is_file():
         raise SystemExit(f"ERROR: source file not found: {args.source}")
     text = args.source.read_text(encoding="utf-8")
-    report = build_report(text, args.source, args.term)
+    report = build_report(text, args.source, args.term, genre=args.genre)
     if args.json:
         print(json.dumps(report, indent=2, ensure_ascii=False))
     else:

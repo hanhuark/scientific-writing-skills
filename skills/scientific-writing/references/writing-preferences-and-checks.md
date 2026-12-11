@@ -43,6 +43,10 @@ judge the supplied prose without requiring a full drafting workflow.
 4. Record the technical content the revision must preserve, including values,
    units, equations, definitions, citations, uncertainty, scope, and claim
    strength. Separate wording edits from decisions requiring author input.
+   In the comparison, preserve the kind of statement as well as its values.
+   A reported method must not become a required method, a ratio must not be
+   equated to a dimensional quantity, and an inferred explanation must retain
+   its evidential qualifier.
 
 ## Verify the final revision
 
@@ -50,11 +54,16 @@ Run these checks on the final saved version after the last wording change.
 An earlier clean pass does not cover text introduced later.
 
 - Run `../scripts/audit_technical_writing.py` relative to this reference's
-  directory, on a prose-only text extraction of the requested scope. Save
+  directory, on a prose-only text extraction of the requested scope. Use
+  `--genre abstract` or `--genre conclusion` for those passages. Save
   before-and-after results privately with the task when file tools exist.
   Explain excluded headings, equations, tables, references, and enumerations.
   The helper counts punctuation and broad terms and proposes structural
   candidates. It does not enforce preferences or return a style pass/fail.
+- Resolve each targeted candidate in context and record the reason for any
+  retained occurrence. A required symbol, reference key, real scientific
+  contrast, or central negative finding may remain. A generic verb or a
+  defensive sentence does not pass merely because it preserves source words.
 - For Han Hu prose, inspect every body-prose colon and semicolon, vague form
   of `enable` or `establish`, unfamiliar compound or label, and unprompted
   `X is A, not B`, `rather than`, or `not B but A` construction. Also inspect
@@ -65,6 +74,20 @@ An earlier clean pass does not cover text introduced later.
   Perform the paragraph opener/closer skeleton test and the professional and
   lay-reader checks in the loaded references. A zero term count cannot verify
   meaning, standard terminology, sentence emphasis, or paragraph coherence.
+  An opener that merely announces a comparison needs the actual finding or
+  analytical purpose. Check that each predicate fits its subject and that a
+  shortened technical label still names the physical quantity or procedure.
+- For an abstract or conclusion, read the last sentence separately and name
+  the supported finding or use it conveys. Preserve necessary qualifications
+  beside their claims, then close on that bounded finding or use. Rewording a
+  final requirement with smoother grammar does not satisfy the closing rule.
+  Do not invent an impact, future plan, or second contribution to complete a
+  preferred pattern. Preserve a central negative result when it is the finding.
+- Recheck the nouns carrying the argument, including model coordinates,
+  shortened method names, and compressed modifiers. Recover definitions from
+  available project sources before adding them. If an excerpt lacks a needed
+  definition or result, flag the unresolved item instead of guessing or
+  treating an unchanged source defect as verified prose.
 - Compare the result with every applicable checklist item and the source
   manuscript. Confirm protected content and cross-references after moving text.
   Read shortened captions against the actual figure. Render or compile the
@@ -73,6 +96,23 @@ An earlier clean pass does not cover text introduced later.
   target guides diagnosis over an appropriate prose sample. Do not insert
   connectives or punctuation to meet a frequency, or remove scientific content
   to reach a sentence-length target. Explain a justified departure.
+
+## Independent check for substantial revisions
+
+For a full manuscript, proposal narrative, or substantial section revision,
+use a fresh reviewer context when permitted and available. Give the reviewer
+the source, candidate revision, applicable preferences, and task-local
+checklist. Request specific violations and scientific changes, including
+paragraph openings, closing meaning, technical referents, and statement type.
+Keep private text within the task's authorized environment. Do not give a
+behavioral-test writer its hidden human labels.
+
+Adjudicate each finding against the source. Correct supported violations and
+have the reviewer check the changed passages before delivery. A reviewer
+candidate is not automatically an error. Keep necessary scientific contrasts,
+negative findings, and qualifications. For a local wording fix or unavailable
+independent review, make a separate focused verification pass and report that
+limitation. Do not present a self-review as an independent review.
 
 ## Report the evidence
 

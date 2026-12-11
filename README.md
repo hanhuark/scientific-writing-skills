@@ -174,6 +174,14 @@ python scripts/scan_document_hygiene.py examples/01-paragraph-revision/output.md
 Python 3.10+ is required. Document production and rendering depend on the host's
 tools and dependencies. See the [packaging and example checks](docs/VALIDATION.md).
 
+For an abstract or conclusion, run the editorial helper on that passage alone
+with `--genre abstract` or `--genre conclusion`. Reports include contextual
+candidates with locations and a check of the closing sentence. Review retained
+notation, scientific contrasts, and negative findings against the source.
+Substantial revisions also receive an independent review when available, with
+supported corrections checked before delivery. A clean screen supplies no
+guarantee of style compliance or scientific validity.
+
 ## Optional author style
 
 The default is reader-first research prose. An authorized private corpus can

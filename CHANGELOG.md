@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.5.2 - 2026-12-11
+
+### Fixed
+
+- Check technical referents, paragraph openings, closing meaning, and the
+  distinction between a reported method and a methodological requirement.
+- Restrict future-work templates to author-supplied plans and preserve the
+  evidence boundary when closing on a supported scientific finding or use.
+- Use the canonical editorial helper from the repository command, preventing
+  drift between repository and installed-skill behavior.
+- Emit UTF-8 from the editorial CLI under legacy Windows encodings.
+
+### Added
+
+- Located punctuation, broad-verb, and contrast candidates, plus optional
+  abstract/conclusion closing candidates. All remain advisory.
+- Independent verification of substantial revisions when available, with
+  supported corrections checked before delivery.
+- Synthetic regression tests for the helper, its entry points, and UTF-8 output.
+
 ## 0.5.1 - 2026-12-11
 
 ### Fixed

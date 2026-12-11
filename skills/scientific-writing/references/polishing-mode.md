@@ -146,6 +146,11 @@ The conclusion is read last and on its own. See
 [han-hu-research-style.md](han-hu-research-style.md), "Closing On
 Significance".
 
+Run the editorial helper with `--genre conclusion` on the conclusion alone,
+or `--genre abstract` on an abstract. Review its closing candidates against
+the actual source. State the supported message of the final sentence in the
+task-local audit. A clear screen alone does not verify the closing.
+
 - The final sentence is not a requirement, a validation step, or a limitation.
 - The closing names what the work is, what it offers, and where it goes next.
 - An impact sentence that refers back to earlier paragraphs is rewritten to

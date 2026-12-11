@@ -23,6 +23,7 @@ All references below are in `skills/scientific-writing/references/`.
 | Polishing | `polishing-mode.md` |
 | Revising | `revising-mode.md`, `author-guided-ai-writing.md`, `author-interview-question-bank.md`, followed by the polishing style checks |
 | Final prose review | `anti-formulaic-writing.md`, `reader-perspective-review.md`, and the shared preference checklist |
+| Substantial revision | A fresh reviewer compares the source, revision, and applicable preferences, then verifies supported corrections when independent review is available |
 
 Literature, proposals, reviewer responses, figures, and released artifacts add
 their topic references through the coordinator's table. The four specialist
@@ -62,7 +63,9 @@ Keep the audit and all manuscript material private with this project.
 ```
 
 The helper `audit_technical_writing.py` screens punctuation, broad terms,
-sentence statistics, and some structural candidates. It always needs contextual
+sentence statistics, and some structural candidates. `--genre abstract` and
+`--genre conclusion` add closing-sentence candidates. The repository command
+and installed skill use the same canonical helper. It always needs contextual
 review and does not return a compliance verdict. A meaningful behavioral
 evaluation must also inspect revisions produced by the target model in the
 target host. Synthetic fixtures can be shared publicly. Private manuscripts
