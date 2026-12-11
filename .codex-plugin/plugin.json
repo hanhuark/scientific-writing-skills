@@ -1,1 +1,11 @@
-{"name":"technical-research-writing","version":"0.2.0","description":"Reader-first technical research writing skills for manuscripts, proposals, literature reviews, progress reports, and AI-assisted revision. Runs in two modes: polishing returns a finished document, revising interviews the author on one section or figure.","author":{"name":"Han Hu","url":"https://github.com/hanhuark"},"homepage":"https://github.com/hanhuark/technical-research-writing-skills","repository":"https://github.com/hanhuark/technical-research-writing-skills","license":"MIT","keywords":["technical-writing","academic-writing","research-workflow","manuscript-revision","literature-review","proposal-development","progress-report"],"skills":"./skills/"}
+{
+  "name": "technical-research-writing",
+  "version": "0.3.0",
+  "description": "Scientific Writing Skills by NED3: author-guided writing and claim-preserving revision for research papers, proposals, literature reviews, and reviewer responses.",
+  "author": {"name": "Han Hu", "url": "https://github.com/hanhuark"},
+  "homepage": "https://github.com/hanhuark/scientific-writing-skills",
+  "repository": "https://github.com/hanhuark/scientific-writing-skills",
+  "license": "MIT",
+  "keywords": ["scientific-writing", "academic-writing", "technical-writing", "research-workflow", "manuscript-revision", "literature-review", "proposal-development", "peer-review"],
+  "skills": "./skills/"
+}

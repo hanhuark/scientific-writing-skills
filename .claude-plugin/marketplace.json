@@ -1,0 +1,14 @@
+{
+  "name": "ned3-scientific-writing",
+  "owner": {"name": "Han Hu", "url": "https://github.com/hanhuark"},
+  "description": "Scientific writing and revision workflows from the NED3 Laboratory.",
+  "plugins": [
+    {
+      "name": "technical-research-writing",
+      "source": "./",
+      "description": "Scientific Writing Skills: research papers, proposals, literature reviews, and reviewer responses.",
+      "category": "Research",
+      "tags": ["scientific-writing", "academic-writing", "research", "peer-review"]
+    }
+  ]
+}
