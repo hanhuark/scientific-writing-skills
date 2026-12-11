@@ -4,9 +4,9 @@ description: Rewrite research proposal aims around technical barrier, hypothesis
 
 # Proposal Aims
 
-> **Shortcut.** This command presets **revising mode** for proposal aims. It is equivalent to `/trw-revise` with that document type, and skips the mode question. See `skills/technical-research-writing/SKILL.md`.
+> **Shortcut.** This command presets **revising mode** for proposal aims. It is equivalent to `/scientific-writing:revise` with that document type, and skips the mode question. See `skills/scientific-writing/SKILL.md`.
 
-Use `technical-research-writing` to sharpen proposal aims, objectives, or thrusts for technical research.
+Use `scientific-writing` to sharpen proposal aims, objectives, or thrusts for technical research.
 
 Workflow:
 

@@ -4,7 +4,7 @@ description: Polishing mode. Apply every stored writing preference to a document
 
 # Polish A Research Document
 
-Use `technical-research-writing` in **polishing mode**. Read
+Use `scientific-writing` in **polishing mode**. Read
 `references/polishing-mode.md` and follow it. Do not ask the mode question:
 this command names the mode.
 

@@ -4,9 +4,9 @@ description: Write or review a figure discussion with observation, mechanism, co
 
 # Figure Discussion
 
-> **Shortcut.** This command presets **revising mode** for one figure. It is equivalent to `/trw-revise` with that document type, and skips the mode question. See `skills/technical-research-writing/SKILL.md`.
+> **Shortcut.** This command presets **revising mode** for one figure. It is equivalent to `/scientific-writing:revise` with that document type, and skips the mode question. See `skills/scientific-writing/SKILL.md`.
 
-Use `technical-research-writing` to turn a plot, image, table, or figure caption into a mechanism-based results discussion. Add a domain skill when the explanation depends on field-specific physics.
+Use `scientific-writing` to turn a plot, image, table, or figure caption into a mechanism-based results discussion. Add a domain skill when the explanation depends on field-specific physics.
 
 Workflow:
 

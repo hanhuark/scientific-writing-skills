@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.4.0 - 2026-12-11
+
+### Breaking changes
+
+- Renamed the plugin and coordinator skill to `scientific-writing` and moved
+  the coordinator package to `skills/scientific-writing/`.
+- Replaced the legacy command prefixes with short names under
+  `/scientific-writing:`. The reviewer command is now `reviewer-loop`, distinct
+  from the specialist skill name.
+- Updated active references, prompts, examples, and installation instructions.
+  No legacy command aliases or automatic plugin-rename rules are included.
+
+### Added
+
+- A [migration guide](docs/MIGRATION.md) with all fifteen command mappings and
+  plugin, skills-only, and local-clone replacement instructions.
+- Coordinator UI metadata for discovery as Scientific Writing.
+
+Scientific guidance, example data, and helper behavior are unchanged by this
+pre-1.0 interface migration. The 0.3.0 notes below describe that historical version.
+
 ## 0.3.0 - 2026-12-10
 
 ### Added

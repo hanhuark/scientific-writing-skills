@@ -111,7 +111,7 @@ Before delivery, perform a targeted search for `conversely`, forms of `enable` a
 For UTF-8 plain-text, Markdown, or LaTeX drafts, the coordinator can produce an inventory with:
 
 ```text
-python skills/technical-research-writing/scripts/audit_technical_writing.py draft.md
+python skills/scientific-writing/scripts/audit_technical_writing.py draft.md
 ```
 
 The report cannot determine whether a phrase is field-standard or whether prose is AI-generated. Use it to focus the human editorial review.

@@ -1,8 +1,9 @@
 # Installation and updates
 
-The public project is **Scientific Writing Skills**. Its plugin identifier is
-still `technical-research-writing`, so existing commands and skill names remain
-compatible. The Claude marketplace identifier is `ned3-scientific-writing`.
+The public project is **Scientific Writing Skills**. Its plugin and coordinator
+skill are named `scientific-writing`. The Claude marketplace identifier is
+`ned3-scientific-writing`. For an installation from before version 0.4.0,
+follow the [migration guide](MIGRATION.md) before using the new commands.
 
 ## Claude Code: marketplace install
 
@@ -10,13 +11,13 @@ Run these commands inside Claude Code:
 
 ```text
 /plugin marketplace add hanhuark/scientific-writing-skills
-/plugin install technical-research-writing@ned3-scientific-writing
+/plugin install scientific-writing@ned3-scientific-writing
 ```
 
 Start a new session or run `/reload-plugins`, then try:
 
 ```text
-/technical-research-writing:trw-polish Polish the paragraph below. Preserve all numbers, units, citations, and evidence limits. Return a revised paragraph and unresolved author decisions.
+/scientific-writing:polish Polish the paragraph below. Preserve all numbers, units, citations, and evidence limits. Return a revised paragraph and unresolved author decisions.
 ```
 
 Paste your paragraph after the instruction. A fully qualified command avoids
@@ -25,7 +26,7 @@ collisions with another plugin's command names.
 Update from your terminal:
 
 ```sh
-claude plugin update technical-research-writing@ned3-scientific-writing
+claude plugin update scientific-writing@ned3-scientific-writing
 ```
 
 Avoid loading a second copy through `--plugin-dir` or your personal skills
@@ -66,7 +67,7 @@ supporting files. It does **not** install the Claude plugin commands in
 `commands/`. Invoke the coordinator by name instead:
 
 ```text
-Use technical-research-writing in polishing mode on the paragraph below.
+Use scientific-writing in polishing mode on the paragraph below.
 Preserve numbers, units, citations, and evidence limits. Return a revised
 paragraph and unresolved author decisions.
 ```
@@ -92,18 +93,12 @@ marketplace does not imply a listing in the OpenAI or Anthropic public directory
 - Inspect the scripts before running them. Protect unpublished and restricted
   material according to your institution's rules and the selected host's data policy.
 
-## Migrating from the old repository name
+## Existing installations
 
-For an existing clone, update its remote and pull using your normal Git workflow:
-
-```sh
-git remote set-url origin https://github.com/hanhuark/scientific-writing-skills.git
-git pull --ff-only
-```
-
-The plugin identifier, five skill names, and existing `/trw-*`, `/me-*`, and
-`/reviewer-author-loop` command names are unchanged. You do not need to rename
-your private style corpus or change `HAN_HU_STYLE_CORPUS`.
+Version 0.4.0 changes the plugin identifier, coordinator folder, and command
+names. An ordinary update of the previous plugin identifier is insufficient.
+See the [migration guide](MIGRATION.md) for plugin replacement, skills-only
+installations, local clones, and the complete command mapping.
 
 ## Maintainer references
 

@@ -4,9 +4,9 @@ description: Revise an existing technical manuscript in Han Hu manuscript mode w
 
 # Han Hu Manuscript Revision
 
-> **Shortcut.** This command presets **polishing mode** for manuscript, Han Hu style. It is equivalent to `/trw-polish` with that document type, and skips the mode question. See `skills/technical-research-writing/SKILL.md`.
+> **Shortcut.** This command presets **polishing mode** for manuscript, Han Hu style. It is equivalent to `/scientific-writing:polish` with that document type, and skips the mode question. See `skills/scientific-writing/SKILL.md`.
 
-Use `technical-research-writing` in Han Hu manuscript mode.
+Use `scientific-writing` in Han Hu manuscript mode.
 
 1. Inspect the current manuscript source, figures and captions, tables, equations, cited evidence, reviewer comments, and available data before editing.
 2. Read `han-hu-research-style.md`, `paper-writing-style.md`, `manuscript-revision-submission.md`, and `han-hu-style-calibration-protocol.md`. Locate the private corpus through the `HAN_HU_STYLE_CORPUS` environment variable.

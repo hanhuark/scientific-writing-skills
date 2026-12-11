@@ -4,7 +4,7 @@
   "description": "Scientific writing and revision workflows from the NED3 Laboratory.",
   "plugins": [
     {
-      "name": "technical-research-writing",
+      "name": "scientific-writing",
       "source": "./",
       "description": "Scientific Writing Skills: research papers, proposals, literature reviews, and reviewer responses.",
       "category": "Research",

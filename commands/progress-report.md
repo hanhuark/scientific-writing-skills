@@ -4,9 +4,9 @@ description: Draft or revise a technical project progress report with evidence-b
 
 # Technical Progress Report
 
-> **Shortcut.** This command presets **polishing mode** for progress report. It is equivalent to `/trw-polish` with that document type, and skips the mode question. See `skills/technical-research-writing/SKILL.md`.
+> **Shortcut.** This command presets **polishing mode** for progress report. It is equivalent to `/scientific-writing:polish` with that document type, and skips the mode question. See `skills/scientific-writing/SKILL.md`.
 
-Use the technical-research-writing skill and progress-reports.md.
+Use the scientific-writing skill and progress-reports.md.
 
 1. Extract the reporting period, objective, milestones, actual work, evidence,
    deviations, deliverables, risks, and next actions.

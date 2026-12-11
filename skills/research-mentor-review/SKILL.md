@@ -38,4 +38,4 @@ research-proposal-development for proposals, and reviewer-author-loop when the
 user wants repeated review, revision, and verification. Add an appropriate
 domain skill when feedback requires field-specific scientific judgment. Judge
 prose against the default style in
-[reader-first-technical-style.md](../technical-research-writing/references/reader-first-technical-style.md).
+[reader-first-technical-style.md](../scientific-writing/references/reader-first-technical-style.md).

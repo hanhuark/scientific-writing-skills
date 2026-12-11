@@ -3,7 +3,7 @@
 Use this workflow when an author wants AI assistance for a manuscript, proposal, report, review, or response without surrendering the scientific narrative to generic drafting. It standardizes the author decisions that matter most before and after AI generation. It is appropriate for authors who know their work well but have limited formal writing training.
 
 This is the interview that **revising mode** runs. Reach it through
-`/trw-revise`, through a command that presets revising mode, or by answering
+`/scientific-writing:revise`, through a command that presets revising mode, or by answering
 the mode question with revising. See
 [revising-mode.md](revising-mode.md), which bounds the session to one section
 or one figure and governs when that unit is settled.

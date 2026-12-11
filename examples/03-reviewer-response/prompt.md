@@ -3,7 +3,7 @@
 Use the named coordinator with either a plugin or skills-only installation:
 
 ```text
-Use technical-research-writing in polishing mode for a reviewer response.
+Use scientific-writing in polishing mode for a reviewer response.
 Read examples/03-reviewer-response/input.md. Address the criticism with an
 explicit uncertainty calculation before drafting prose. Show the equation,
 units, propagation assumptions, combined standard uncertainty, and expanded

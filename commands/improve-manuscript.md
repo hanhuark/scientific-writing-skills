@@ -4,9 +4,9 @@ description: Improve an existing manuscript, proposal, report, or review. Names 
 
 # Improve A Research Document
 
-> **Shortcut.** This command names no mode, because "improve" does not name one. Ask the mode question first: polishing returns a finished draft, revising opens an interview on one section or figure. Then follow `/trw-polish` or `/trw-revise`. See `skills/technical-research-writing/SKILL.md`.
+> **Shortcut.** This command names no mode, because "improve" does not name one. Ask the mode question first: polishing returns a finished draft, revising opens an interview on one section or figure. Then follow `/scientific-writing:polish` or `/scientific-writing:revise`. See `skills/scientific-writing/SKILL.md`.
 
-Use the technical-research-writing skill and the manuscript-intake-and-defaults reference to improve the supplied document.
+Use the scientific-writing skill and the manuscript-intake-and-defaults reference to improve the supplied document.
 
 1. Inspect the document and related files before editing. Identify genre,
    target reader, equations, figures, tables, citations, comments, and

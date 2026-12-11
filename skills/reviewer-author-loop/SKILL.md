@@ -34,7 +34,7 @@ Use this skill when the user asks to:
 
 If the manuscript is in a specific technical field and a domain skill is available, use this skill as the process scaffold and the domain skill as the judgment layer.
 
-Apply the default style and the reviewer-response practices in [reader-first-technical-style.md](../technical-research-writing/references/reader-first-technical-style.md) to every revision and response letter.
+Apply the default style and the reviewer-response practices in [reader-first-technical-style.md](../scientific-writing/references/reader-first-technical-style.md) to every revision and response letter.
 
 ## Inputs To Identify
 
@@ -143,14 +143,14 @@ In the manuscript workflow that motivated this skill, the reviewer-author loop a
 When acting as the **Reviewer Agent**, use and cite companion skills as applicable:
 
 - `academic-paper-reviewer`: independent peer-review stance, editorial recommendation, major/minor comments, re-review after revision.
-- `technical-research-writing`: review of the reader path, claim-evidence alignment, citations, figure and equation narratives, and response completeness.
+- `scientific-writing`: review of the reader path, claim-evidence alignment, citations, figure and equation narratives, and response completeness.
 - a domain skill, when one is installed: field-specific review of physics, models, experimental design, uncertainty, and interpretation. For thermal-fluid manuscripts, use the `thermal-fluid-research-workflow` plugin.
 - `deep-research`: targeted literature checks when a review comment depends on current or unfamiliar literature.
 
 When acting as the **Author Agent**, use and cite companion skills as applicable:
 
 - `academic-paper`: manuscript restructuring, abstract/introduction/discussion revision, response-to-reviewer style writing, and paper-level coherence.
-- `technical-research-writing`: technical rewriting, paragraph and section logic, claim calibration, figure discussion, and response drafting.
+- `scientific-writing`: technical rewriting, paragraph and section logic, claim calibration, figure discussion, and response drafting.
 - a domain skill, when one is installed: mechanism, model, and analysis decisions that the revision depends on.
 - `documents:documents`: DOCX editing, rendering, visual QA, comments, and tracked document artifact work.
 - `spreadsheets:Spreadsheets`: spreadsheet inspection, data extraction, recalculation, and analysis tables.

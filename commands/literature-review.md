@@ -4,9 +4,9 @@ description: Develop a critical technical literature review with mechanism-based
 
 # Literature Review
 
-> **Shortcut.** This command presets **revising mode** for literature review. It is equivalent to `/trw-revise` with that document type, and skips the mode question. See `skills/technical-research-writing/SKILL.md`.
+> **Shortcut.** This command presets **revising mode** for literature review. It is equivalent to `/scientific-writing:revise` with that document type, and skips the mode question. See `skills/scientific-writing/SKILL.md`.
 
-Use `technical-research-writing` to produce a critical literature review for a technical research topic.
+Use `scientific-writing` to produce a critical literature review for a technical research topic.
 
 Workflow:
 

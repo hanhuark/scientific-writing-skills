@@ -1,45 +1,68 @@
-# Packaging and example checks
+# Packaging, migration, and example checks
 
-Checks performed on Windows on 2026-12-10 for package version 0.3.0.
-These checks establish packaging and fixture consistency. They do not establish
-writing effectiveness, scientific validation, or official directory approval.
+Checks performed on Windows on 2026-12-11 for package version 0.4.0.
+These checks establish naming, packaging, migration, and fixture consistency.
+They do not establish writing effectiveness, scientific validation, or official
+public-directory approval.
 
-## Package installation
+## Package and skill validation
 
-- Claude Code 2.1.341: plugin and marketplace manifests passed
+- Claude Code 2.1.341: the plugin and marketplace manifests passed
   `claude plugin validate`.
-- The marketplace was added and `technical-research-writing@ned3-scientific-writing`
-  installed into a separate `CLAUDE_CONFIG_DIR`, without changing the user's
-  normal Claude configuration. Plugin listing reported version 0.3.0 enabled;
-  inventory included five skills and fifteen command files.
-- Skills CLI 1.10.1 discovered all five skills and copied them into an isolated
-  project for Codex using `--agent codex --copy --yes`.
-- The Claude validator reported an optional missing-icon warning for public
+- The coordinator and four specialist skills passed the skill-creator
+  `quick_validate.py` checks for frontmatter and naming.
+- Both plugin manifests and the marketplace entry identify `scientific-writing`.
+  Plugin versions agree at 0.4.0; the marketplace remains `ned3-scientific-writing`.
+- All fifteen command files have current names. The installed Claude inventory
+  contains twenty distinct invocations: five skills and fifteen commands,
+  with no command/skill basename collision.
+- Active documentation and references contain no former coordinator identifier
+  or legacy command prefixes. The migration guide deliberately documents the
+  former interface; the changelog retains historical version notes.
+- The Claude validator retains an optional missing-icon warning for public
   directory presentation. No public-directory submission or approval is claimed.
 
-## Scientific fixture checks
+## Isolated installation and migration
 
+- The new marketplace plugin installed successfully into a separate
+  `CLAUDE_CONFIG_DIR`; its details showed version 0.4.0 and the current inventory.
+- Skills CLI 1.10.1 copied all five skills into an isolated Codex project.
+  Installed files were compared with their package sources, including renamed
+  cross-skill references and coordinator metadata.
+- A separate skills-only project was upgraded from the previous five-skill set
+  by removing the former coordinator and installing the new five-skill set.
+  The final discovery list contained only the current skills.
+- In that Windows test, agent-filtered Skills CLI removal reported success but
+  left the shared coordinator discoverable. Unfiltered removal removed it;
+  the migration guide uses that sequence and requires a final discovery check.
+- Tests used temporary installations, not the user's normal host configuration.
+
+## Scientific fixture and helper preservation
+
+- Twenty-three scientific fixture, template, and helper files match their
+  pre-migration content after normalizing Git text line endings. No example
+  values, reference answers, helper logic, or templates changed.
 - Paragraph increase: `(1800 - 1200) / 1200 = 50%`.
 - Figure endpoint increase: `(2100 - 1200) / 1200 = 75%`.
-- All six SVG point coordinates match the CSV values under the declared axis scales.
-- The uncertainty example gives `h = 1200 W m^-2 K^-1`,
+- All six SVG point coordinates match the CSV values under the declared scales.
+- The uncertainty example remains `h = 1200 W m^-2 K^-1`,
   `u_c(h) = 44.8998886 W m^-2 K^-1`, and `U(h) = 89.7997773 W m^-2 K^-1`
-  at `k = 2`, consistent with the rounded reference answer.
-- The calculations use synthetic assigned inputs and stated assumptions;
-  they are not experimental uncertainty estimates.
+  at `k = 2`, consistent with its rounded reference answer.
+- These are checks on synthetic inputs under the stated assumptions, not
+  experimental uncertainty estimates or validation of a physical model.
 
 ## Documentation inspection
 
-- Relative Markdown link targets were checked across the repository.
-- README and the figure-example page were rendered locally; the README and
-  figure were visually inspected for readability and clipping.
-- Existing helper entry points were inspected. The hygiene scanner takes file
-  paths directly; it does not implement a `--help` option.
+- Relative Markdown link targets and every documented fully qualified command
+  were checked against the package files.
+- README and migration guide were rendered locally and visually inspected.
+- The renamed coordinator's helper entry points were smoke-tested; the
+  hygiene scanner accepts file paths directly rather than `--help`.
 
 ## Not evaluated
 
-- No model-driven end-to-end runs of the installed plugin or comparative writing
-  benchmark were performed. Reference answers are Codex-authored illustrations.
+- No model-driven end-to-end writing run or comparative benchmark was performed.
+  Reference answers remain Codex-authored illustrations.
 - No independent human review, Linux/macOS installation, document export,
   or journal-submission workflow was evaluated.
 - Local Markdown previews are not a pixel-identical reproduction of GitHub's UI.

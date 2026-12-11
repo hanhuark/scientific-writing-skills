@@ -4,7 +4,7 @@ description: Revising mode. Open an interactive author interview on one section 
 
 # Revise One Unit With The Author
 
-Use `technical-research-writing` in **revising mode**. Read
+Use `scientific-writing` in **revising mode**. Read
 `references/revising-mode.md` and follow it, with the questions in
 `references/author-interview-question-bank.md` and the protocol in
 `references/author-guided-ai-writing.md`. Do not ask the mode question: this

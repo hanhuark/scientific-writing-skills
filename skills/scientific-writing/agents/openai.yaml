@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Writing"
+  short_description: "Polish research prose or develop it with the author."
+  default_prompt: "Use $scientific-writing in polishing mode to revise this research passage while preserving its numbers, units, citations, and evidence limits."

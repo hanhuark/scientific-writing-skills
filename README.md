@@ -15,7 +15,8 @@ of equations, numbers, units, and citations. You remain responsible for the
 scientific interpretation and final text.
 
 [Try a paragraph](#try-a-paragraph) · [Worked examples](examples/README.md) ·
-[Installation and updates](docs/INSTALLATION.md) · [Changelog](CHANGELOG.md)
+[Installation and updates](docs/INSTALLATION.md) · [Migration guide](docs/MIGRATION.md) ·
+[Changelog](CHANGELOG.md)
 
 ## Try a paragraph
 
@@ -23,13 +24,13 @@ scientific interpretation and final text.
 
 ```text
 /plugin marketplace add hanhuark/scientific-writing-skills
-/plugin install technical-research-writing@ned3-scientific-writing
+/plugin install scientific-writing@ned3-scientific-writing
 ```
 
 Start a new session or run `/reload-plugins`, then enter:
 
 ```text
-/technical-research-writing:trw-polish Polish the paragraph below. Preserve numbers, units, citations, and evidence limits. Return a revised paragraph and unresolved author decisions.
+/scientific-writing:polish Polish the paragraph below. Preserve numbers, units, citations, and evidence limits. Return a revised paragraph and unresolved author decisions.
 ```
 
 Paste your paragraph after the instruction. Start with public or synthetic
@@ -41,7 +42,7 @@ material while learning your host's behavior.
 npx skills add hanhuark/scientific-writing-skills
 ```
 
-Select your host, then ask: “Use technical-research-writing in polishing mode
+Select your host, then ask: “Use scientific-writing in polishing mode
 on the paragraph below.” This installs skills; Claude slash commands require
 the plugin installation above. See [requirements, local development, updates,
 and migration](docs/INSTALLATION.md).
@@ -102,8 +103,8 @@ runs. [Provenance and instructions for recording your own run](examples/README.m
 
 | Mode | Entry point | Behavior |
 | --- | --- | --- |
-| **Polishing** | `/trw-polish` | Apply writing preferences, revise safe editorial issues, and report unresolved scientific or author decisions |
-| **Revising** | `/trw-revise` | Interview the author about one section or figure, settle its message and evidence boundary, then draft that unit |
+| **Polishing** | `/scientific-writing:polish` | Apply writing preferences, revise safe editorial issues, and report unresolved scientific or author decisions |
+| **Revising** | `/scientific-writing:revise` | Interview the author about one section or figure, settle its message and evidence boundary, then draft that unit |
 
 When a request does not choose a mode, the coordinator asks once. Explicit
 commands avoid that question. Purely mechanical fixes use polishing; first
@@ -114,7 +115,7 @@ marked copy.
 
 | Skill | Primary use |
 | --- | --- |
-| [technical-research-writing](skills/technical-research-writing/SKILL.md) | Coordinate manuscripts, proposals, reports, and revision |
+| [scientific-writing](skills/scientific-writing/SKILL.md) | Coordinate manuscripts, proposals, reports, and revision |
 | [research-writing-literature](skills/research-writing-literature/SKILL.md) | Literature synthesis, citations, sections, and figure discussion |
 | [research-proposal-development](skills/research-proposal-development/SKILL.md) | NSF, DOE, NASA, foundation, and internal proposals |
 | [reviewer-author-loop](skills/reviewer-author-loop/SKILL.md) | Review, revise, verify, and re-review |
@@ -122,24 +123,26 @@ marked copy.
 
 ## Command reference
 
-The public name is Scientific Writing Skills. The plugin identifier remains
-`technical-research-writing` for compatibility. In Claude Code, prefix commands
-with that identifier, for example `/technical-research-writing:me-write-section`.
+The plugin and coordinator skill are both named `scientific-writing`.
+Claude Code commands use that namespace, for example
+`/scientific-writing:write-section`. Version 0.4.0 changes the previous plugin
+identifier and command names; existing users should follow the
+[migration guide](docs/MIGRATION.md). Legacy aliases are not included.
 
 | Command | Use |
 | --- | --- |
-| `/trw-polish` | Polish a document or section |
-| `/trw-revise` | Work through a section or figure with the author |
-| `/me-improve-manuscript` | Improve an existing document; asks for the mode |
-| `/me-author-guided-writing` | Interview the author, then draft one unit |
-| `/me-write-section` | Draft or revise one manuscript, proposal, report, or thesis section |
-| `/me-figure-discussion` | Develop a figure or table discussion |
-| `/me-lit-review`, `/me-lit-matrix` | Literature synthesis or a literature matrix |
-| `/me-proposal`, `/me-proposal-aims` | Proposal narrative or aims |
-| `/trw-progress-report` | Technical progress report |
-| `/trw-reader-review` | Professional-reader and non-specialist clarity review |
-| `/reviewer-author-loop` | Review, revise, verify, and re-review |
-| `/trw-han-hu-draft`, `/trw-han-hu-revise` | Optional Han Hu manuscript shortcuts |
+| `/scientific-writing:polish` | Polish a document or section |
+| `/scientific-writing:revise` | Work through a section or figure with the author |
+| `/scientific-writing:improve-manuscript` | Improve an existing document; asks for the mode |
+| `/scientific-writing:author-guided-writing` | Interview the author, then draft one unit |
+| `/scientific-writing:write-section` | Draft or revise one manuscript, proposal, report, or thesis section |
+| `/scientific-writing:figure-discussion` | Develop a figure or table discussion |
+| `/scientific-writing:literature-review`, `/scientific-writing:literature-matrix` | Literature synthesis or a literature matrix |
+| `/scientific-writing:proposal`, `/scientific-writing:proposal-aims` | Proposal narrative or aims |
+| `/scientific-writing:progress-report` | Technical progress report |
+| `/scientific-writing:reader-review` | Professional-reader and non-specialist clarity review |
+| `/scientific-writing:reviewer-loop` | Review, revise, verify, and re-review |
+| `/scientific-writing:han-hu-draft`, `/scientific-writing:han-hu-revise` | Optional Han Hu manuscript shortcuts |
 
 ## Verification helpers
 
@@ -164,7 +167,7 @@ tools and dependencies. See the [packaging and example checks](docs/VALIDATION.m
 
 The default is reader-first research prose. An authorized private corpus can
 support author-specific calibration using the
-[generic protocol](skills/technical-research-writing/references/author-style-calibration-protocol.md).
+[generic protocol](skills/scientific-writing/references/author-style-calibration-protocol.md).
 The existing `HAN_HU_STYLE_CORPUS` configuration activates Han Hu manuscript
 mode when set; it is optional and is not needed for the examples or general use.
 Private exemplar text must stay outside this public repository.

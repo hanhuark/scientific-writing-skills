@@ -1,10 +1,10 @@
 # Prompt
 
-In Claude Code, invoke `/technical-research-writing:me-figure-discussion` and
+In Claude Code, invoke `/scientific-writing:figure-discussion` and
 supply the instruction below. With a skills-only installation, paste it as written.
 
 ```text
-Use technical-research-writing in revising mode for one figure. Read
+Use scientific-writing in revising mode for one figure. Read
 examples/02-figure-discussion/figure.svg, data.csv, and input.md from that
 directory. First identify the axes, units, supplied evidence, and missing
 information. Settle the takeaway using the supplied author answers; ask only

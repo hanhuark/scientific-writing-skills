@@ -1,9 +1,9 @@
 ---
-name: technical-research-writing
-description: Apply reader-first, claim-preserving technical writing judgment to journal and conference manuscripts, NSF/DOE/NASA proposals, progress reports, literature reviews, reviewer responses, and AI-assisted revision. Runs in two modes, polishing and revising.
+name: scientific-writing
+description: Apply reader-first, claim-preserving scientific writing judgment to journal and conference manuscripts, NSF/DOE/NASA proposals, progress reports, literature reviews, reviewer responses, and AI-assisted revision. Runs in two modes, polishing and revising.
 ---
 
-# Technical Research Writing
+# Scientific Writing
 
 ## Two Modes
 
@@ -17,7 +17,7 @@ reference, before opening the document, and before writing a single sentence.
 
 ### Choosing the mode
 
-**If the request names a mode, use it.** `/trw-polish` and `/trw-revise` name it
+**If the request names a mode, use it.** `/scientific-writing:polish` and `/scientific-writing:revise` name it
 explicitly. So do phrases such as "polish this", "clean this up", "grill me",
 "interview me", "let's work through Section 3".
 
@@ -57,7 +57,7 @@ When it is not set, use the reader-first defaults alone and do not apply an
 author-specific style.
 
 Say in one line which style is active, so the author can override it. Do not
-make the author invoke `/trw-han-hu-draft` or `/trw-han-hu-revise` to reach
+make the author invoke `/scientific-writing:han-hu-draft` or `/scientific-writing:han-hu-revise` to reach
 their own style; those commands remain as shortcuts, not as the only door.
 
 ## Common Ground

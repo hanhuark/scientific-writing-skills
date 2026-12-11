@@ -4,9 +4,9 @@ description: Develop, revise, or review a technical research proposal using soli
 
 # Proposal Development
 
-> **Shortcut.** This command presets **revising mode** for proposal. It is equivalent to `/trw-revise` with that document type, and skips the mode question. See `skills/technical-research-writing/SKILL.md`.
+> **Shortcut.** This command presets **revising mode** for proposal. It is equivalent to `/scientific-writing:revise` with that document type, and skips the mode question. See `skills/scientific-writing/SKILL.md`.
 
-Use `technical-research-writing` to develop, revise, or review a research proposal.
+Use `scientific-writing` to develop, revise, or review a research proposal.
 
 Workflow:
 

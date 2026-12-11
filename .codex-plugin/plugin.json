@@ -1,11 +1,23 @@
 {
-  "name": "technical-research-writing",
-  "version": "0.3.0",
+  "name": "scientific-writing",
+  "version": "0.4.0",
   "description": "Scientific Writing Skills by NED3: author-guided writing and claim-preserving revision for research papers, proposals, literature reviews, and reviewer responses.",
-  "author": {"name": "Han Hu", "url": "https://github.com/hanhuark"},
+  "author": {
+    "name": "Han Hu",
+    "url": "https://github.com/hanhuark"
+  },
   "homepage": "https://github.com/hanhuark/scientific-writing-skills",
   "repository": "https://github.com/hanhuark/scientific-writing-skills",
   "license": "MIT",
-  "keywords": ["scientific-writing", "academic-writing", "technical-writing", "research-workflow", "manuscript-revision", "literature-review", "proposal-development", "peer-review"],
+  "keywords": [
+    "scientific-writing",
+    "academic-writing",
+    "technical-writing",
+    "research-workflow",
+    "manuscript-revision",
+    "literature-review",
+    "proposal-development",
+    "peer-review"
+  ],
   "skills": "./skills/"
 }

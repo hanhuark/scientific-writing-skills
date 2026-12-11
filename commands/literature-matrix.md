@@ -4,9 +4,9 @@ description: Build a literature matrix organized by mechanism, method, metric, v
 
 # Literature Matrix
 
-> **Shortcut.** This command presets **polishing mode** for literature matrix. It is equivalent to `/trw-polish` with that document type, and skips the mode question. See `skills/technical-research-writing/SKILL.md`.
+> **Shortcut.** This command presets **polishing mode** for literature matrix. It is equivalent to `/scientific-writing:polish` with that document type, and skips the mode question. See `skills/scientific-writing/SKILL.md`.
 
-Use `technical-research-writing` to transform a pile of papers into a mechanism-based literature matrix.
+Use `scientific-writing` to transform a pile of papers into a mechanism-based literature matrix.
 
 Workflow:
 

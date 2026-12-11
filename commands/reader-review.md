@@ -4,7 +4,7 @@ description: Read a document from two outside seats, a professional reviewer wit
 
 # Reader-Perspective Review
 
-Use `technical-research-writing` and read
+Use `scientific-writing` and read
 `references/reader-perspective-review.md`. Both seats run; they catch different
 defects, and a passage can clear one and fail the other.
 

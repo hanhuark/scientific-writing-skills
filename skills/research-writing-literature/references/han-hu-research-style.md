@@ -1,6 +1,6 @@
 # Han Hu Research-Writing Style
 
-Use this reference for manuscripts authored or supervised by Han Hu and when the user explicitly asks to match Han Hu's established research-writing style. Apply these preferences after the domain and integrity checks in the main skill. When a private style-calibration corpus is available, also use [han-hu-style-calibration-protocol.md](../../technical-research-writing/references/han-hu-style-calibration-protocol.md), which locates the corpus through `HAN_HU_STYLE_CORPUS`; its evidence labels control which exemplars may be treated as accepted-author text.
+Use this reference for manuscripts authored or supervised by Han Hu and when the user explicitly asks to match Han Hu's established research-writing style. Apply these preferences after the domain and integrity checks in the main skill. When a private style-calibration corpus is available, also use [han-hu-style-calibration-protocol.md](../../scientific-writing/references/han-hu-style-calibration-protocol.md), which locates the corpus through `HAN_HU_STYLE_CORPUS`; its evidence labels control which exemplars may be treated as accepted-author text.
 
 ## Concise Section Revisions
 
@@ -108,7 +108,7 @@ For assumption-based analysis, define an `assumption case` or `scenario` at firs
 
 After this interrogation, ask one final question: could a domain colleague explain the paper's purpose, principal result, and appropriate use after reading only the title, abstract, and conclusion? If not, revise the structure and terminology before adding more detail.
 
-Use [paper-writing-style.md](paper-writing-style.md) for paper structure, [literature-review.md](literature-review.md) for synthesis, and [manuscript-revision-submission.md](../../technical-research-writing/references/manuscript-revision-submission.md) for revision/submission details. Do not duplicate their checklists here.
+Use [paper-writing-style.md](paper-writing-style.md) for paper structure, [literature-review.md](literature-review.md) for synthesis, and [manuscript-revision-submission.md](../../scientific-writing/references/manuscript-revision-submission.md) for revision/submission details. Do not duplicate their checklists here.
 
 ## Figure And Caption Preferences
 
@@ -264,7 +264,7 @@ These patterns come from comparing three of the author's manuscripts across vers
 - Make physics metadata central: geometry, fluid/material, operating conditions, calibration, synchronization, uncertainty, data reduction, and useful dimensionless groups.
 - Separate author-generated availability from third-party resources and avoid one-lab dominance.
 
-Use [dataset-software-review.md](../../technical-research-writing/references/dataset-software-review.md) and [data-provenance-and-release.md](../../technical-research-writing/references/data-provenance-and-release.md) for the detailed workflows.
+Use [dataset-software-review.md](../../scientific-writing/references/dataset-software-review.md) and [data-provenance-and-release.md](../../scientific-writing/references/data-provenance-and-release.md) for the detailed workflows.
 
 ## Citation And Submission Habits
 
@@ -274,4 +274,4 @@ Use [dataset-software-review.md](../../technical-research-writing/references/dat
 - Make reviewer responses complete enough to stand alone and include specific changes and locations.
 - Keep one active Overleaf entry point and remove stale alternate source files from production packages.
 
-Use [citation-integrity.md](../../technical-research-writing/references/citation-integrity.md) and [manuscript-revision-submission.md](../../technical-research-writing/references/manuscript-revision-submission.md) for the authoritative procedures.
+Use [citation-integrity.md](../../scientific-writing/references/citation-integrity.md) and [manuscript-revision-submission.md](../../scientific-writing/references/manuscript-revision-submission.md) for the authoritative procedures.
