@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- Revising mode opens each unit on its role, in three levels: the paper's
+  central message and specific claims, the claim the unit supports and how,
+  and what makes the unit necessary. An earlier analysis choice that creates
+  the need is questioned before the unit is revised. A unit that supports no
+  claim is cut, moved to the supplement, or sent back to that choice before
+  any wording work.
+
 ## 0.5.2 - 2026-12-11
 
 ### Fixed

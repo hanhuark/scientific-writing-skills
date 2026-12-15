@@ -36,6 +36,17 @@ Reconcile the answers with the current title, abstract, and conclusion. Point ou
 
 For a fitted constant that carries the main claim, also ask whether the author wants a physical meaning for it. If so, propose candidates from the literature, verify each source, test each candidate with the constant fixed, and report the fit of each, including the candidates that fail.
 
+## Role of each unit
+
+Ask before revising any one section, figure, paragraph, or table, once the story questions are settled. Like the story questions, these carry no suggested answer.
+
+1. Which claim of the paper does this unit support?
+2. How does it support it: as main evidence, as verification of the method behind it, as context a later result needs, or as a limit on it?
+3. Would a reader miss it if it were removed, and what creates the need for it?
+4. When the need comes from an earlier analysis choice, such as a subsample, a filter, or a threshold, what motivated that choice, and does the unit survive without it?
+
+A unit that fails these is cut, moved to the supplement, or sent back to the choice behind it before any wording work.
+
 ## Round 2: Title, abstract, keywords
 
 - **Title:** Which term for the phenomenon must appear? Which modifiers can go? Does the title promise more than the answer to question 4?
