@@ -20,7 +20,11 @@ why.
 3. Load the author style before proposing any wording, including wording
    offered inside a question.
 4. Ask numbered rounds of three to five questions, waiting for answers between
-   rounds. Round 1 is the central message in one sentence. For a proposal,
+   rounds. Round 1 settles the role of the unit first: the paper's central
+   message and specific claims, the claim this unit supports and how, and
+   what makes the unit necessary, questioning any earlier analysis choice
+   that creates the need. Then it asks the unit's central message in one
+   sentence. For a proposal,
    Round 1 is the hypothesis, the preliminary evidence with its evidence
    class, the decision rule, and the main risk with its fallback.
 5. Every question must require understanding of the work, change the text, and

@@ -59,7 +59,28 @@ Every question must meet all four of these, or it is not asked:
    question trains the author to accept it. Editorial questions, such as
    keywords, term choice, or section order, do carry a recommendation.
 
-Round 1 always opens on the central message, in one sentence. For a proposal,
+Round 1 always opens on the role of the unit, before its own message or its
+wording. Ask three levels, in order:
+
+1. **The paper.** What is the central message of the whole document, in one
+   sentence, and what are its specific claims? Take both from the decision
+   record when they are settled.
+2. **The role.** Which claim does this unit support, and how: as main
+   evidence for it, as verification of the method behind it, as context that a
+   later result needs, or as a limit on it?
+3. **The necessity.** Is the unit needed, and what creates the need? When the
+   need comes from an earlier choice, such as a subsample, a filter, a
+   threshold, or a model setting, ask what motivated that choice before
+   revising the unit. Removing the choice may remove the unit.
+
+A unit that supports no claim, or that only defends a choice with no
+motivation of its own, is cut, moved to the supplement, or sent back to that
+choice. Do not polish it first. Example: a paragraph and a table show that 10
+of 50 recorded samples per condition reproduce the full-set means. The
+necessity question asks why 10 were used when all 50 are cheap to process.
+Once the analysis uses all 50, the paragraph and the table have no role left.
+
+Then ask for the unit's central message, in one sentence. For a proposal,
 Round 1 is the hypothesis, the preliminary evidence and its evidence class,
 the decision rule that would confirm or reject it, and the main risk with its
 fallback.
@@ -77,6 +98,8 @@ of a round.
 A unit is settled when all of the following hold:
 
 - Every question at every level is answered or recorded as open.
+- The role of the unit is recorded: the claim it supports, how it supports
+  that claim, and what makes it necessary.
 - The central message of the unit exists as one sentence in the author's own
   words, recorded verbatim.
 - Every claim in the unit has an evidence basis and an evidence class.
