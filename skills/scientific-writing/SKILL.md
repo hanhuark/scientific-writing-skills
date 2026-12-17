@@ -117,4 +117,4 @@ comparison, limitation, or implication. Preserve equations, numbers, units,
 citations, definitions, and evidence boundaries. Do not invent sources, data,
 or conclusions, and do not strengthen claims during editing.
 
-Never overwrite the supplied document. Write to a new version or a marked copy.
+Never overwrite the supplied document. Write to a new version or a marked copy. For a LaTeX manuscript, every change ships as clean, red, and tracked PDFs; see `references/manuscript-revision-submission.md` (*Highlighted Manuscript*).

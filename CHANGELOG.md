@@ -4,6 +4,14 @@
 
 ### Added
 
+- Clean, red, and tracked PDFs are the default deliverable for every change to a LaTeX manuscript, with the marked source and a change log.
+- Citation and structure audit additions:
+  - citation order checked in the compiled PDF;
+  - compressed citation ranges checked for their en dash, which `elsarticle` with bitmap fonts drops (fixed by `lmodern`);
+  - every numbered equation cited;
+  - abbreviations defined at their first use in the text, and unused abbreviations and nomenclature symbols removed;
+  - bibliography entries checked against DOI records and in the rendered list.
+- The red-versus-clean word comparison ignores line numbers and end-of-line hyphenation.
 - Revising mode opens each unit on its role, in three levels: the paper's
   central message and specific claims, the claim the unit supports and how,
   and what makes the unit necessary. An earlier analysis choice that creates

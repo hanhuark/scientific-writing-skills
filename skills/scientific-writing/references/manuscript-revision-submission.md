@@ -56,10 +56,11 @@ When the author returns a version edited by hand, such as an Overleaf export or 
 4. Run the pass as a script of exact replacements. Each replacement asserts a single match and carries a reason code, such as the author's rule it applies, grammar, or consistency. Generate the change log from the script, with every number that leaves a passage listed under its entry.
 5. Verify the whole document. No number is added, every removed number is accounted for, citation keys are unchanged, every removed cross-reference is intended, and every new label is referenced. Measure sentence length before and after, since reference fixes tend to merge sentences.
 6. Resolve figure and section numbers from the compiled PDF before writing them in a log or a message. Figure file names keep the numbering of an earlier draft; inserting one figure shifted every later number by one.
-7. Deliver a clean PDF, a red PDF with additions in red and deletions hidden, a tracked PDF that also strikes deletions in gray, and the marked source for the author's editor. The red PDF reads as the final text, and the tracked PDF shows what was cut.
+7. Deliver the default set in *Highlighted Manuscript*: clean, red, and tracked PDFs, the marked source, and the change log.
 
 ## Highlighted Manuscript
 
+- **Default deliverable for every change to a LaTeX manuscript.** This covers a reviewer round, an author direct-edit round, a revision pass, and a single-paragraph edit. Build three PDFs from the same sources and send them together, without asking whether they are wanted: a clean PDF; a red PDF with additions in red and deletions hidden, which reads as the final text; and a tracked PDF with additions in red and deletions struck in gray, which shows what was cut. Also send the marked source for the author's editor and a change log with a reason for each edit. The author reviews the tracked PDF, and a reviewer response uses the red one. Leave out one of the three only when the author asks.
 - Highlight only changed phrases, clauses, or sentences. Do not highlight unchanged portions of a paragraph, title, table, or caption.
 - Use a consistent color for the editor and each reviewer when requested.
 - State the color key in the response document. Avoid adding body text that changes marked-manuscript pagination unless the journal requires it.
@@ -75,6 +76,11 @@ After moving, adding, or deleting text:
 3. Recheck section, figure, table, and equation numbering and cross-references.
 4. Confirm that each main figure/table is cited and interpreted.
 5. Confirm that figure roles, captions, and placement still support the revised narrative.
+6. Check citation order in the compiled PDF, not in the source. A float can print a caption citation before the text that cites earlier sources. Extract the bracketed numbers in reading order, and confirm that each number cited for the first time is one more than the largest cited before it. Confirm also that compressed ranges print their en dash. With `elsarticle`, which loads T1 encoding, a TeX installation without `cm-super` falls back to bitmap fonts. Those can drop the dash, so `[9–13]` prints as `[9 13]` and reads as a jump in numbering. Loading `lmodern` fixes it.
+7. Cite every numbered equation at least once, after it appears.
+8. Define each abbreviation at its first use in the text. A nomenclature entry does not count as a definition. Drop an abbreviation the text never uses again, and drop any nomenclature symbol the text never uses.
+9. Check every bibliography entry against its DOI record (title, authors, year, volume, pages), and read the rendered list. Look for initials broken by accents (`Jo\~{a}o` renders as "J. a."), lowercased names and acronyms that need braces (`{PIV}`, `{R-CNN}`, `{LabVIEW}`), missing diacritics, `et al.` or `others` in an author list, and a URL printed twice next to a DOI.
+
 
 Use [citation-integrity.md](citation-integrity.md) and [scientific-figure-and-artifact-qa.md](scientific-figure-and-artifact-qa.md) for the full checks.
 
@@ -89,6 +95,8 @@ Compare both content and rendering:
 - no color-key paragraph, response note, or reviewer language present in only one manuscript.
 
 For a red version made with latexdiff, redefine `\DIFadd` as red text and `\DIFdel` as empty in the generated preamble. Its extracted text must then match the clean PDF word for word. A control word swallows the space after it, so `\DIFaddend` followed by a space and a word prints the two words joined; replace it with `\DIFaddend{}` before compiling, and let the word-for-word comparison catch any remainder.
+
+Before the word-for-word comparison, strip line numbers and rejoin words hyphenated at a line end, since red text can move line breaks. Only word differences count.
 
 Use text extraction for content and raster/page inspection for layout. Treat differences as findings to investigate; PDF extraction and raster comparison can each produce false positives.
 
