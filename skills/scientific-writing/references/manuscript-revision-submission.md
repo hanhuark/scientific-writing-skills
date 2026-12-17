@@ -99,6 +99,12 @@ For a red version made with latexdiff, redefine `\DIFadd` as red text and `\DIFd
 
 Before the word-for-word comparison, strip line numbers and rejoin words hyphenated at a line end, since red text can move line breaks. Only word differences count.
 
+When the comparison fails only on page breaks and float positions, look for markup that changes vertical layout:
+
+- A paragraph that opens with marked text runs `\color` in vertical mode. The resulting whatsit makes a legal page break after a section heading, and the red version can strand the heading at the foot of a page that the clean version filled. Insert `\leavevmode` before a paragraph that opens with `\DIFaddbegin` or `\DIFdelbegin` and contains added text.
+- A line break inside `\DIFadd{...}` just before a display equation leaves the color reset on a line of its own. Close the group on the text line and comment out the line break.
+- Find the first page whose text differs, then swap the marked version of one section at a time into the clean source until the page break moves.
+
 Use text extraction for content and raster/page inspection for layout. Treat differences as findings to investigate; PDF extraction and raster comparison can each produce false positives.
 
 
@@ -136,7 +142,9 @@ Check for:
 - Remove stale alternate files such as generated autocite drafts unless they are current and documented.
 - Include every referenced figure, bibliography, class/style file, and supplement required to compile.
 - Use the engine required by the source. Use XeLaTeX or LuaLaTeX when `fontspec`, CJK, Devanagari, Arabic, or other Unicode font handling requires it.
-- Keep the production README short and accurate.
+- Keep the production README short and accurate. Generate it from the package (word counts, highlight lengths, file sizes) instead of carrying it forward from an earlier round, and keep revision history out of it.
+- Name figure files by their printed figure numbers before upload. Files named in an earlier numbering are an invitation to a production mix-up once a figure is inserted.
+- Supply the highlights as a plain-text file as well, for upload systems that take a separate highlights file.
 - Compile the package after extraction in a clean temporary directory, with the same engine and bibliography tool the journal's system uses, and confirm the page count and the absence of undefined references. Confirm that the zip holds no file that the README does not list, and regenerate any sizes the README states from the files themselves.
 - If a journal rejects zip uploads, prepare individual source and figure files with compatible relative paths.
 
