@@ -10,6 +10,25 @@
   the need is questioned before the unit is revised. A unit that supports no
   claim is cut, moved to the supplement, or sent back to that choice before
   any wording work.
+- Han Hu preferences from a full-manuscript revision round: name the
+  referent instead of pointing with `this`, `these`, `those`, `such`, `each`,
+  or `whose`; use `increase` and `decrease` in place of `rise` and `fall`;
+  keep reproduction detail in the Methods and tie every Results sentence to
+  the paragraph's message. Also patterns from the author's direct edits:
+  comparisons anchored to reference values, ranges named by their limits,
+  of-phrases in place of stacked modifiers, and Methods that list what is
+  recorded and say what is used.
+- Author direct-edit rounds: diff the returned version, treat the author's
+  changes as final, flag instead of restoring deletions, apply the stated
+  rules to untouched text, run asserted replacements with a generated log,
+  verify numbers, citations, labels, and figure numbers against the compiled
+  PDF, and deliver clean, red, and tracked PDFs.
+- Red latexdiff versions with hidden deletions, checked word for word against
+  the clean PDF, including the `\DIFaddend` swallowed-space case.
+- Corpus protocol for adding an author direct-edit round, with the origin of
+  every changed span traced and recorded.
+- `pointing_reference` and `rise_fall` review candidates in
+  `audit_technical_writing.py`, with synthetic tests. Both are advisory.
 
 ## 0.5.2 - 2026-12-11
 

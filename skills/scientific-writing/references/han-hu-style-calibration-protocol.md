@@ -16,6 +16,16 @@ Use this protocol only when the user has provided a private Han Hu writing corpu
 4. Run a separate style pass. Do not alter values, units, definitions, citations, evidence class, or claim ceiling without flagging the change.
 5. Return a compact audit naming the exemplar IDs, their evidence status, any deliberate journal/project departure, and the smallest unresolved evidence need.
 
+## Add an author direct-edit round to the corpus
+
+Only with the author's approval, and only inside the private corpus:
+
+1. Trace the origin of every changed span in the session record: the author's own wording, an AI proposal the author adopted unchanged, or an AI proposal the author edited or cut. Record the chain for each pair in the case rationale.
+2. Mark text the author left unchanged as AI drafting, not approval. Keep the author's typos verbatim and label them as non-evidence.
+3. Quote the rules the author stated with the edits in the case's task brief.
+4. Register the case in `corpus-index.json` with a status for each item that names its origin, such as `author direct edit`, `author edit of AI proposal`, or `author draft`.
+5. Check that every before and after passage occurs verbatim in its source file.
+
 ## Non-negotiable limits
 
 - Do not present a Codex-generated revision as a Han Hu author edit without direct evidence.

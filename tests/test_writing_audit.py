@@ -58,6 +58,28 @@ class WritingAuditTest(unittest.TestCase):
         self.assertTrue(any(item["kind"] == "contrast" and item["line"] == 2 for item in candidates))
         self.assertEqual(report["targeted_review"]["closing_candidates"], [])
 
+    def test_pointing_reference_candidates_name_the_line(self):
+        text = (
+            "This work measures the wall temperature.\n"
+            "The two sensors agree within 2 percent. That agreement supports the calibration.\n"
+            "The model has five inputs, each given a weight.\n"
+            "Based on these observations, the threshold is fixed."
+        )
+        report = self.audit.build_report(text, Path("synthetic.txt"), [])
+        lines = [item["line"] for item in report["targeted_review"]["surface_candidates"]
+                 if item["kind"] == "pointing_reference"]
+        self.assertEqual(sorted(set(lines)), [2, 3, 4])
+
+    def test_rise_fall_candidates_skip_defined_terms(self):
+        text = (
+            "The rise time of the pulse is 20 us and the pressure drop is 3 kPa.\n"
+            "The outlet pressure rises with flow rate and then falls near choking."
+        )
+        report = self.audit.build_report(text, Path("synthetic.txt"), [])
+        matches = [item["match"].lower() for item in report["targeted_review"]["surface_candidates"]
+                   if item["kind"] == "rise_fall"]
+        self.assertEqual(matches, ["rises", "falls"])
+
     def test_empty_prose_and_default_call_remain_supported(self):
         report = self.audit.build_report("", Path("synthetic.txt"), [])
         self.assertEqual(report["prose_metrics"]["sentence_count"], 0)

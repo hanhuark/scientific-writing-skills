@@ -46,6 +46,18 @@ Prefer a formal narrative response with editor/reviewer headings. A tracking mat
 - Write the supplement for readers rather than for reviewers. Material that documents the submitted version, recoverability from an archive, or what changed between rounds belongs in the response, not in a document that will be published alongside the paper.
 - Carry caveats the reviewers asked for into the manuscript itself. A response that describes a limitation the manuscript no longer states will be checked and found wanting.
 
+## Author Direct-Edit Rounds
+
+When the author returns a version edited by hand, such as an Overleaf export or a tracked Word file, the returned version is the new base.
+
+1. Diff it word by word against the last delivered version. Record each changed span as a before/after pair in the project notes, with the pattern it shows. The author's own edits are the strongest evidence of the author's style.
+2. Treat every author change as final. Do not restore deleted text in silence. When a deletion removes reproduction detail or leaves a term undefined, flag it, and restore it only as a marked proposal. Fix only typos and grammar inside the author's new text, and log each fix.
+3. Do not read unchanged text as approval. An author who stops partway leaves earlier drafting in place. Apply the rules the author states with the edits to the whole manuscript, including the passages the author did not touch.
+4. Run the pass as a script of exact replacements. Each replacement asserts a single match and carries a reason code, such as the author's rule it applies, grammar, or consistency. Generate the change log from the script, with every number that leaves a passage listed under its entry.
+5. Verify the whole document. No number is added, every removed number is accounted for, citation keys are unchanged, every removed cross-reference is intended, and every new label is referenced. Measure sentence length before and after, since reference fixes tend to merge sentences.
+6. Resolve figure and section numbers from the compiled PDF before writing them in a log or a message. Figure file names keep the numbering of an earlier draft; inserting one figure shifted every later number by one.
+7. Deliver a clean PDF, a red PDF with additions in red and deletions hidden, a tracked PDF that also strikes deletions in gray, and the marked source for the author's editor. The red PDF reads as the final text, and the tracked PDF shows what was cut.
+
 ## Highlighted Manuscript
 
 - Highlight only changed phrases, clauses, or sentences. Do not highlight unchanged portions of a paragraph, title, table, or caption.
@@ -75,6 +87,8 @@ Compare both content and rendering:
 - no punctuation or spacing introduced by color macros;
 - no unintentional reflow, float movement, table break, or blank page;
 - no color-key paragraph, response note, or reviewer language present in only one manuscript.
+
+For a red version made with latexdiff, redefine `\DIFadd` as red text and `\DIFdel` as empty in the generated preamble. Its extracted text must then match the clean PDF word for word. A control word swallows the space after it, so `\DIFaddend` followed by a space and a word prints the two words joined; replace it with `\DIFaddend{}` before compiling, and let the word-for-word comparison catch any remainder.
 
 Use text extraction for content and raster/page inspection for layout. Treat differences as findings to investigate; PDF extraction and raster comparison can each produce false positives.
 

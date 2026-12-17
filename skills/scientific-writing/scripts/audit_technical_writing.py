@@ -172,6 +172,18 @@ def targeted_review(text: str, genre: str) -> dict[str, object]:
         "punctuation": r"[:;]",
         "broad_verb": r"\b(?:establish(?:es|ed|ing)?|enabl(?:e|es|ed|ing))\b",
         "contrast": r"\brather than\b|,\s*not\b|\bnot\b[^.!?]{0,100}\bbut\b|\binstead of\b",
+        # A demonstrative or relative word that points back instead of naming the object.
+        # Determiners followed by their noun ("each sample") are usually fine; read in context.
+        "pointing_reference": (
+            r"(?:^|(?<=[.!?]\s)|(?<=\n))(?:This|That|These|Those|Such)\b(?!\s+(?:work|study|paper)\b)"
+            r"|\bthe (?:latter|former)\b|\bwhose\b|,\s*each\b"
+            r"|\b(?:on|of|from|in|by|with) (?:this|these|those|that)\s+(?:observation|result|pattern|trend|range|approach)s?\b"
+        ),
+        # Change verbs that read informal in technical prose; "rise time" and "pressure drop" are terms.
+        "rise_fall": (
+            r"\b(?:ris(?:e|es|ing)|rose|fall(?:s|ing)?|fell|climb(?:s|ed|ing)?|ramp(?:s|ed)? up)\b(?!\s+time)"
+            r"|(?<!pressure\s)\bdrop(?:s|ped|ping)?\b"
+        ),
     }
     surface = []
     for kind, pattern in surface_patterns.items():
