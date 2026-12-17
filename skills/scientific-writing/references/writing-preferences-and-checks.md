@@ -121,6 +121,7 @@ Alongside the revised artifact, give a compact verification note with the
 active profile and mode, paths actually read, checks run on the final file,
 remaining candidates and justified exceptions, and checks not performed.
 Use a linked task-local audit file if the list would overwhelm the reply.
+When a check turns up a question for the author, state the finding, what it changes for the reader, and the options with their values. A flag such as `removing the sentence leaves the slope at one case unexplained` drew the question of what it meant; `the strict cut keeps one 30 kW point at one flow rate and drops it at the others, so the slopes are 1.12, 0.97, 1.08, and 1.05; excluding all four gives 1.12, 1.10, 1.08, and 1.05` lets the author decide in one reading. Check a stated rule against the raw data before asking the author to choose wording: a count definition that matched the instrument's reported counts for most events only when written as `rounded up` is settled by the data, not by preference.
 If a check could not run, state that limitation. Never label an instruction-only
 review as a script run or model evaluation. Keep private manuscripts, exemplar
 text, corpus paths, and project-specific audit files out of reusable packages.

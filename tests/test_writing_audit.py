@@ -80,6 +80,28 @@ class WritingAuditTest(unittest.TestCase):
                    if item["kind"] == "rise_fall"]
         self.assertEqual(matches, ["rises", "falls"])
 
+    def test_set_verb_candidates_skip_the_noun(self):
+        text = (
+            "A set of 40 images is used for training.\n"
+            "The ceiling is set by the dead time of the channel.\n"
+            "The window sets the lowest frequency that can be resolved."
+        )
+        report = self.audit.build_report(text, Path("synthetic.txt"), [])
+        lines = [item["line"] for item in report["targeted_review"]["surface_candidates"]
+                 if item["kind"] == "set_verb"]
+        self.assertEqual(lines, [2, 3])
+
+    def test_thousands_separator_candidates_skip_years_and_decimals(self):
+        text = (
+            "The camera records 2500 frames/s at 1,024 by 1024 pixels.\n"
+            "The 2019 campaign used grade 6061 aluminum and ran 2000 iterations.\n"
+            "The ratio is 0.12345 and the code is ABC-2410."
+        )
+        report = self.audit.build_report(text, Path("synthetic.txt"), [])
+        matches = sorted((item["line"], item["match"]) for item in report["targeted_review"]["surface_candidates"]
+                         if item["kind"] == "thousands_separator")
+        self.assertEqual(matches, [(1, "1024"), (1, "2500"), (2, "2000"), (2, "6061")])
+
     def test_empty_prose_and_default_call_remain_supported(self):
         report = self.audit.build_report("", Path("synthetic.txt"), [])
         self.assertEqual(report["prose_metrics"]["sentence_count"], 0)

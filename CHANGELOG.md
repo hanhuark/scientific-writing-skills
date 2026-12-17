@@ -4,6 +4,39 @@
 
 ### Added
 
+- Han Hu preferences from a final-round manuscript revision:
+  - every value needs a source a reviewer could be shown (a reference, the
+    raw data, or the paper's analysis), and a value without one is removed;
+    search the project, photographs and instrument exports included, before
+    removing;
+  - measured mean conditions, to one decimal, replace nominal set points in
+    the text and every figure legend, and ratios built on nominal values are
+    recomputed;
+  - only the analyzed set is reported, without explaining recordings left
+    out;
+  - one value per quantity and condition across sections, with a measured
+    state value preferred over an interpolation;
+  - fit-range cuts applied at the nominal level, alike for every case;
+  - a comma in every number of 1,000 or more, except years, product names,
+    standards, grant numbers, and page and figure numbers;
+  - `set` replaced by the relation it stands for (`determined by`,
+    `limited by`, `depends on`);
+  - whole trends described in the abstract, highlights, and conclusions, and
+    physical values given instead of counted analysis steps;
+  - literature ranges taken from the cited values, and introductions that
+    raise no question the paper cannot answer.
+- Figures are relabeled only through their scripts, after a rebuild shown to
+  be pixel-identical to the paper's version.
+- A changes-only PDF against the last delivered round joins the clean, red,
+  and tracked PDFs when the author reviews round after round.
+- The final submission check runs as two independent passes, science and
+  package, and searches every layer for hidden text; the Overleaf package
+  is compiled from a clean extract and its README sizes are regenerated.
+- Questions to the author state the finding, its consequence, and the
+  options with their values; stated rules are checked against raw data
+  first.
+- `set_verb` and `thousands_separator` review candidates in
+  `audit_technical_writing.py`, with synthetic tests.
 - Clean, red, and tracked PDFs are the default deliverable for every change to a LaTeX manuscript, with the marked source and a change log.
 - Citation and structure audit additions:
   - citation order checked in the compiled PDF;
