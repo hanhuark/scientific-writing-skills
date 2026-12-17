@@ -61,6 +61,7 @@ When the author returns a version edited by hand, such as an Overleaf export or 
 ## Highlighted Manuscript
 
 - **Default deliverable for every change to a LaTeX manuscript.** This covers a reviewer round, an author direct-edit round, a revision pass, and a single-paragraph edit. Build three PDFs from the same sources and send them together, without asking whether they are wanted: a clean PDF; a red PDF with additions in red and deletions hidden, which reads as the final text; and a tracked PDF with additions in red and deletions struck in gray, which shows what was cut. Also send the marked source for the author's editor and a change log with a reason for each edit. The author reviews the tracked PDF, and a reviewer response uses the red one. Leave out one of the three only when the author asks.
+- **Changes since the last round.** When the author reviews round after round, the tracked PDF against the author's base grows with every round and hides what is new. Also send a changes-only PDF built with the same tool against the last delivered version, so the author reads only the current round's edits. Keep the source of each delivered round, for example by extracting it from the delivered package before rebuilding the package.
 - Highlight only changed phrases, clauses, or sentences. Do not highlight unchanged portions of a paragraph, title, table, or caption.
 - Use a consistent color for the editor and each reviewer when requested.
 - State the color key in the response document. Avoid adding body text that changes marked-manuscript pagination unless the journal requires it.
@@ -116,6 +117,10 @@ Revision packages in Word accumulate failures that no proofreading pass catches.
 
 Inspect every file, not only the final PDF.
 
+Run the final check as two independent read-only passes, one on the science and one on the package, so neither anchors on the other. The science pass reads the compiled PDF for internal consistency: one value per quantity and condition across the abstract, highlights, body, captions, and conclusions; case names and figure legends that match the reported conditions; ratios recomputed from the values they summarize; abbreviations and symbols defined at first use and present in the nomenclature; and every claim within its evidence class. The package pass covers hygiene: placeholders, leftover comments, hidden text, metadata, build warnings, bibliography form, and a standalone compile.
+
+Search for hidden text in every layer a reader or a tool can see: LaTeX comments and `\iffalse` blocks, white or near-white text, `\phantom` and tiny fonts, zero-width and Unicode tag characters in the source, text extracted from every figure PDF that is not a visible label, PDF metadata fields of the figures and of the compiled paper, and text chunks in PNG files. Report what is found and where; do not delete an author's comment without asking.
+
 Check for:
 
 - temporary files, lock files, obsolete drafts, comparison artifacts, and duplicate source entry points;
@@ -132,7 +137,7 @@ Check for:
 - Include every referenced figure, bibliography, class/style file, and supplement required to compile.
 - Use the engine required by the source. Use XeLaTeX or LuaLaTeX when `fontspec`, CJK, Devanagari, Arabic, or other Unicode font handling requires it.
 - Keep the production README short and accurate.
-- Compile the package after extraction in a clean temporary directory.
+- Compile the package after extraction in a clean temporary directory, with the same engine and bibliography tool the journal's system uses, and confirm the page count and the absence of undefined references. Confirm that the zip holds no file that the README does not list, and regenerate any sizes the README states from the files themselves.
 - If a journal rejects zip uploads, prepare individual source and figure files with compatible relative paths.
 
 Run `scripts/audit_latex_project.py` for a non-destructive mechanical preflight. Compile and visually inspect the resulting PDF before calling the package ready.

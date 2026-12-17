@@ -166,6 +166,31 @@ def term_patterns(extra_terms: Iterable[str]) -> dict[str, str]:
     return patterns
 
 
+def thousands_separator_candidates(text: str) -> list[dict[str, object]]:
+    """Integers of four or more digits written without a thousands comma.
+
+    Plausible years (1900-2099 not followed by a plural noun or a unit), decimals, and
+    identifiers joined by a hyphen, slash, or letter are skipped; standard,
+    grant, page, and figure numbers and product grades still need review in context.
+    """
+    found = []
+    pattern = r"(?<![\w.,\-/])\d{4,}(?![\w,\-/]|\.\d)"
+    for match in re.finditer(pattern, text):
+        value = match.group(0)
+        following = text[match.end():match.end() + 12]
+        # A count followed by a plural noun or a unit is not a year: "2000 iterations", "2010 kg".
+        quantity = re.match(r"\s*(?:%|°|[A-Za-z]*s\b|(?:k|M|m|c|μ|u)?(?:g|m|Pa|W|J|K|Hz|L|s)\b)", following)
+        if len(value) == 4 and 1900 <= int(value) <= 2099 and not quantity:
+            continue
+        found.append({
+            "kind": "thousands_separator",
+            "line": text.count("\n", 0, match.start()) + 1,
+            "match": value,
+            "context": text[max(0, match.start() - 70):match.end() + 100],
+        })
+    return found
+
+
 def targeted_review(text: str, genre: str) -> dict[str, object]:
     """Locate candidates for contextual review; never classify compliance."""
     surface_patterns = {
@@ -184,6 +209,8 @@ def targeted_review(text: str, genre: str) -> dict[str, object]:
             r"\b(?:ris(?:e|es|ing)|rose|fall(?:s|ing)?|fell|climb(?:s|ed|ing)?|ramp(?:s|ed)? up)\b(?!\s+time)"
             r"|(?<!pressure\s)\bdrop(?:s|ped|ping)?\b"
         ),
+        # "Set" as a verb for a relation between quantities; the noun ("a set of") is fine.
+        "set_verb": r"\b(?:is|are|was|were|be|been|being)\s+set\s+by\b|\bsets\s+(?:the|a|an|its|their)\b",
     }
     surface = []
     for kind, pattern in surface_patterns.items():
@@ -194,6 +221,7 @@ def targeted_review(text: str, genre: str) -> dict[str, object]:
                 "match": match.group(0),
                 "context": text[max(0, match.start() - 70):match.end() + 100],
             })
+    surface.extend(thousands_separator_candidates(text))
     closing = []
     if genre in {"abstract", "conclusion"}:
         body = " ".join(line.strip() for line in text.splitlines() if not is_heading_line(line))
