@@ -48,6 +48,15 @@ A technical sentence should carry one dominant message. Parallel construction di
 
 **Diagnostic pass.** Before final submission, count `rather than`, `, not`, `not … but`, `instead of`, `because`, `so`, and `which is` across the document, and flag any clause-level series of three. Of these, only `rather than` carries a usable rate. The other frames appear in ordinary appositives and in legitimate contrasts, so read each one and rewrite only those that reject an alternative no reader proposed. A rate above roughly one `rather than` per 300 words, or any paragraph containing two clause-level triads, indicates that emphasis has been distributed instead of placed. Use [anti-formulaic-writing.md](anti-formulaic-writing.md) for the surface-prose patterns that accompany these constructions.
 
+## Referents, Change Verbs, And Where Detail Goes
+
+The author stated these three rules together, after a full-manuscript revision round, and applies them to the whole paper.
+
+- **Name the referent.** Do not point back with `this`, `that`, `these`, `those`, `such`, `whose`, `the latter`, `the former`, or a trailing `, each ...` when a noun phrase can name the object. "That trend is consistent with thinner boundary layers" becomes "The increase of the Nusselt number with Reynolds number is consistent with thinner boundary layers"; "Based on these observations, ..." becomes "Based on the pressure and temperature traces, ..."; "a regression over four inputs, each given a prior" becomes "a regression that assigns a prior to each of four inputs". A repeated noun phrase reads as precision, not as redundancy. A determiner with its noun in the same phrase (`each sample`, `each sensor`), `this work` or `this study` for scope, and the connective `As such` remain acceptable.
+- **Fix a pointer without lengthening the sentence.** Naming the object at the start of the second sentence keeps two sentences of normal length. Merging the second sentence into the first with `which` removes the pointer and creates a long sentence; one full-manuscript pass that fixed pointers by merging raised the mean sentence length by 1.6 words until the merges were split again.
+- **Use increase and decrease.** Write `increase`, `decrease`, and `reduce` for a change in a quantity, not `rise`, `fall`, `climb`, `drop`, `grow`, or `ramp up`. "Peaks and falls" becomes "reaches a maximum and then decreases", and "the fall is consistent with" becomes "the reduction is consistent with". Defined terms keep their names, such as the `rise time` of a signal, a `pressure drop`, and bubble `growth`.
+- **Keep reproduction detail in the Methods and tie every Results sentence to the paragraph's message.** The Methods give what another group needs to reproduce the work, such as thresholds, detection caps, pixel scales, time windows, averaging intervals, and the definition of an error bar. A Results paragraph states its message and the evidence for it. Ask of each Results sentence whether removing it would weaken the paragraph's claim. Typical cuts are a Methods setting restated at the figure, an error-bar definition the caption already gives, intermediate values that trace the path to a result the next sentence states, and a derived ratio the reader can compute. Check every derived ratio against the values it summarizes before keeping it; one such ratio contradicted the values listed beside it. When a Results paragraph holds a computation rule the Methods lack, move the rule to the Methods instead of deleting it.
+
 ## Paragraph Openers And The Skeleton Test
 
 The first sentence of a paragraph delivers that paragraph's central idea, and the last delivers its message or its handoff to the next. Read the openers and closers in sequence with nothing between them. The argument should survive that reduction, and each opener should connect to the preceding closer. Put the paragraphs in random order and a reader should be able to restore the original one.
@@ -252,6 +261,16 @@ These patterns come from comparing three of the author's manuscripts across vers
 **End the introduction with a plain preview.** The last paragraph says what is done and with which analyses, in plain terms; the passive voice is acceptable. Leave result numbers, definitions, and data-release statements out of it.
 
 **For model papers, state the advance as physics.** Frame the contribution as the physical term added to a named conservation equation, justify each input by the physical definition of the quantity it feeds, mark model outputs as `predicted` or `modeled`, and number the assumptions and state each one positively. When one dimensionless group carries the result, give it a physical meaning.
+
+**Anchor a comparison to the reference values.** "Significantly lower than conventional methods" without a statistical test becomes "more accurately than conventional methods, with a mean absolute error of X, compared with Y for method A and Z for method B". A value with no reference value beside it gives the reader nothing to compare.
+
+**Name ranges, not descriptions of ranges.** "Three heat fluxes spanning a factor of three" becomes "heat fluxes from 10 to 30 W/cm^2".
+
+**Prefer an of-phrase to stacked modifiers.** "Subcooled R-134a flow boiling" becomes "subcooled flow boiling of R-134a".
+
+**Claim the level of the work.** A paper that reports and interprets measurements "characterizes" a phenomenon; "measures" undersells the interpretation, and "establishes" oversells it.
+
+**In the Methods, list what is recorded and say what is used.** "The data logger records the mean, peak, and duration of each pressure pulse (Fig. 3b). The analysis uses the pulse duration." The figure carries the definitions. Name the instrument type with the model, as in "a [model] high-speed camera".
 
 **Single-manuscript habits.** `including` introduces the members of a set and `i.e.,` an equivalent. In Word manuscripts, figure and table callouts in running text were set in bold; follow the venue for this.
 

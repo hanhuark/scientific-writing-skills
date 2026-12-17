@@ -59,14 +59,15 @@ An earlier clean pass does not cover text introduced later.
   before-and-after results privately with the task when file tools exist.
   Explain excluded headings, equations, tables, references, and enumerations.
   The helper counts punctuation and broad terms and proposes structural
-  candidates. It does not enforce preferences or return a style pass/fail.
+  candidates, including pointing references and rise or fall verbs. It does not enforce preferences or return a style pass/fail.
 - Resolve each targeted candidate in context and record the reason for any
   retained occurrence. A required symbol, reference key, real scientific
   contrast, or central negative finding may remain. A generic verb or a
   defensive sentence does not pass merely because it preserves source words.
 - For Han Hu prose, inspect every body-prose colon and semicolon, vague form
   of `enable` or `establish`, unfamiliar compound or label, and unprompted
-  `X is A, not B`, `rather than`, or `not B but A` construction. Also inspect
+  `X is A, not B`, `rather than`, or `not B but A` construction, pointing
+  word that a noun phrase could replace, and `rise` or `fall` verb. Also inspect
   clause-level triads and repeated parallel sentence structures. The helper
   covers only some of these patterns. Search and read the remaining candidates
   in context. Preserve required notation and genuine scientific contrasts.

@@ -74,6 +74,13 @@ because each has produced a rejected draft.
   question itself is the scientific object.
 - **Bare pronoun subjects.** Consecutive sentences opening on `It`, `This`, or
   `These` leave the reader to carry the referent. Name the subject.
+- **Pointing words.** The same holds for `That`, `Those`, `Such`, `whose`,
+  `the latter`, a trailing `, each ...`, and `based on these observations`.
+  Name the object at the start of its sentence. Do not remove the pointer by
+  merging the sentence into the previous one with `which`.
+- **Change verbs.** For Han Hu prose, `increase`, `decrease`, and `reduce`
+  replace `rise`, `fall`, `climb`, and `drop`. Defined terms such as
+  `rise time` and `pressure drop` stay.
 - **Short sentences that only generalize.** A brief sentence is correct when it
   carries a number, a mechanism, or a named object, and is a defect when it
   only points, as in `Fig. 1 shows the loop.` Absorb it into the sentence
