@@ -35,6 +35,13 @@
 - Questions to the author state the finding, its consequence, and the
   options with their values; stated rules are checked against raw data
   first.
+- Reported means are rounded once from full precision; derived ratios and
+  differences reproduce from the printed values; a named check carries its
+  result; symbols on figures are in the nomenclature.
+- Red-versus-clean page breaks: `\leavevmode` before paragraphs that open
+  with marked text, and no line break inside `\DIFadd` before a display.
+- The production README is generated from the package, figure files carry
+  their printed numbers, and highlights ship as plain text too.
 - `set_verb` and `thousands_separator` review candidates in
   `audit_technical_writing.py`, with synthetic tests.
 - Clean, red, and tracked PDFs are the default deliverable for every change to a LaTeX manuscript, with the marked source and a change log.
