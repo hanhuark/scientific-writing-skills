@@ -113,6 +113,8 @@ For AI/ML papers, include:
 - metrics tied to the engineering task;
 - generalization and failure-case analysis.
 
+When describing a baseline, distinguish settings fixed across inputs, quantities recalculated from each input, and parameters estimated from development data. State which observations supplied each fitted or calibrated value. A fixed processing rule can produce a different threshold for every image.
+
 ## Results And Discussion Pattern
 
 Write results as a sequence of figure-led arguments.
@@ -163,6 +165,10 @@ Use this sequence:
 7. State the model's specific physical or practical consequence, such as reducing design-screening time, measuring an otherwise inaccessible quantity, supporting real-time monitoring, identifying a mechanism, or reducing experimental/CFD burden.
 
 When discussing latent spaces, modes, or features, explicitly connect them to recognizable physical behavior.
+
+For a comparison, name the measured quantity and the evaluation sample shared by the methods. A shared development pool alone does not imply identical fitting samples. If statistics in one comparison use different samples, give the sample sizes and the reason where the reader compares them.
+
+Separate the aggregate score, the observed pattern of errors, and the proposed explanation. Attribute a spatial pattern to inspection of paired outputs and reference data, and identify the examples or analysis that support it. A score plot alone cannot locate the errors. Reserve claims that a particular model component caused the improvement for a comparison that isolates that component.
 
 ## Literature Comparison Inside Results
 
