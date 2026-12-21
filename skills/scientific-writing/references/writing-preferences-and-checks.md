@@ -84,6 +84,12 @@ An earlier clean pass does not cover text introduced later.
   final requirement with smoother grammar does not satisfy the closing rule.
   Do not invent an impact, future plan, or second contribution to complete a
   preferred pattern. Preserve a central negative result when it is the finding.
+- In the abstract, highlights, introduction preview, and conclusions, compare
+  each procedure word, such as `synchronized`, `simultaneous`, `calibrated`,
+  `validated`, or `real-time`, with the term the Methods use. The helper lists
+  them as `procedure_word` candidates under `--genre abstract` and
+  `--genre conclusion`. Count the abstract words and each highlight's
+  characters against the venue's limits.
 - Recheck the nouns carrying the argument, including model coordinates,
   shortened method names, and compressed modifiers. Recover definitions from
   available project sources before adding them. If an excerpt lacks a needed

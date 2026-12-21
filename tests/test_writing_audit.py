@@ -91,6 +91,20 @@ class WritingAuditTest(unittest.TestCase):
                  if item["kind"] == "set_verb"]
         self.assertEqual(lines, [2, 3])
 
+    def test_procedure_word_candidates_only_in_abstracts_and_conclusions(self):
+        text = (
+            "Synchronized infrared and PIV measurements are reported.\n"
+            "The model is validated on held-out images in real time.\n"
+            "The camera was calibrated with a dot target."
+        )
+        abstract = self.audit.build_report(text, Path("synthetic.txt"), [], genre="abstract")
+        matches = [(item["line"], item["match"].lower()) for item in abstract["targeted_review"]["surface_candidates"]
+                   if item["kind"] == "procedure_word"]
+        self.assertEqual(matches, [(1, "synchronized"), (2, "validated"), (2, "real time"), (3, "calibrated")])
+        general = self.audit.build_report(text, Path("synthetic.txt"), [])
+        self.assertFalse([item for item in general["targeted_review"]["surface_candidates"]
+                          if item["kind"] == "procedure_word"])
+
     def test_thousands_separator_candidates_skip_years_and_decimals(self):
         text = (
             "The camera records 2500 frames/s at 1,024 by 1024 pixels.\n"

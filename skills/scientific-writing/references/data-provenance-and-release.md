@@ -57,6 +57,10 @@ Add mechanism-level dimensionless groups only when defined and useful. State equ
 
 Profile new data against neighboring datasets and physical laws without treating agreement as proof of quality. Preserve anomalous but credible data with flags and evidence rather than deleting them automatically.
 
+## Paper And Record Agreement
+
+A data record published before the paper's last corrections contradicts it, and reviewers download the record. Before submission, compare the record and the paper field by field: working fluid or material, title, operating conditions as measured, calibration and scale, region definitions, the train and test description, the checkpoint and the images that trained it, the timing method, and file counts. Where the paper is right, publish a new version of the record and cite that version. Read the record's own limitation statements, such as `no spatial calibration` or `no verified trigger`, against the paper's claims: a contradiction is a finding about the paper first. Note acquisition labels in folder names, such as `CHF` or `ONSET`, as labels assigned during acquisition, not validated identifications.
+
 ## Public And Private Architecture
 
 Keep protected inputs outside public packages. Publish code, schemas, public-data download scripts, authorized aggregates, synthetic demonstrations, and instructions for users to supply licensed inputs when appropriate.

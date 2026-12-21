@@ -222,6 +222,19 @@ def targeted_review(text: str, genre: str) -> dict[str, object]:
                 "context": text[max(0, match.start() - 70):match.end() + 100],
             })
     surface.extend(thousands_separator_candidates(text))
+    if genre in {"abstract", "conclusion"}:
+        # Procedure words read alone in a summary; each must match the term the Methods use.
+        procedure_pattern = (
+            r"\b(?:synchroni[sz](?:e|es|ed|ing|ation)|simultaneous(?:ly)?|real[- ]time"
+            r"|calibrat(?:e|es|ed|ing|ion)|validat(?:e|es|ed|ing|ion)|time[- ]resolved)\b"
+        )
+        for match in re.finditer(procedure_pattern, text, flags=re.IGNORECASE):
+            surface.append({
+                "kind": "procedure_word",
+                "line": text.count("\n", 0, match.start()) + 1,
+                "match": match.group(0),
+                "context": text[max(0, match.start() - 70):match.end() + 100],
+            })
     closing = []
     if genre in {"abstract", "conclusion"}:
         body = " ".join(line.strip() for line in text.splitlines() if not is_heading_line(line))

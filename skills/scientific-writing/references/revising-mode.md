@@ -11,6 +11,11 @@ drafting loop, is in
 [author-guided-ai-writing.md](author-guided-ai-writing.md). This file governs
 how the session is bounded.
 
+A late correction to a measurement or a definition is not a unit to interview
+about. Revise only what the correction touches and hand other edits to the
+author separately; see *Correction-Driven Revisions* in
+[manuscript-revision-submission.md](manuscript-revision-submission.md).
+
 ## 1. Fix the unit before the first question
 
 Open by naming the unit, in one line. When the author named it, confirm it.

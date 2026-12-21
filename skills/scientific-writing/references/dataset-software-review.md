@@ -50,4 +50,4 @@ Balance author-generated resources with third-party work. Present laboratory res
 
 List author-generated data, software, and benchmark artifacts needed to reproduce or use the article. Mention third-party resources only when they are central to the reviewed infrastructure or required for reproduction, and label them explicitly as third-party resources.
 
-Verify every URL, DOI, license, version, and repository state before finalizing. Do not imply that an archive, portal, or workbook is complete or fully open without checking dependencies and redistribution terms.
+Verify every URL, DOI, license, version, and repository state before finalizing. Cite the record version whose description matches the article; when the record predates a correction, publish a new version first. Do not imply that an archive, portal, or workbook is complete or fully open without checking dependencies and redistribution terms.

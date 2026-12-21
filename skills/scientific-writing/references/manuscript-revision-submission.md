@@ -58,6 +58,17 @@ When the author returns a version edited by hand, such as an Overleaf export or 
 6. Resolve figure and section numbers from the compiled PDF before writing them in a log or a message. Figure file names keep the numbering of an earlier draft; inserting one figure shifted every later number by one.
 7. Deliver the default set in *Highlighted Manuscript*: clean, red, and tracked PDFs, the marked source, and the change log.
 
+## Correction-Driven Revisions
+
+A late correction, such as a new calibration, a corrected denominator, or a recomputed quantity, needs a revision of its own:
+
+1. Start from the author's latest version, not from the last version delivered.
+2. Change only the sentences the correction touches. List them first from the quantities that depend on the corrected one, and re-derive each statement of group membership, threshold, ranking, extremum, or interval type, not only the numbers inside it.
+3. Give every other suggested edit to the author separately, as paste-ready text. Style edits bundled with a correction hide it in the diff, reopen text the author has approved, and multiply review time just before submission.
+4. After the edit, check every value in the manuscript against the regenerated outputs.
+
+When the author edits the source in Overleaf and asks for the changes in chat rather than in a new package, give find-and-replace pairs: each `Find` string copied from the author's latest source and checked to occur exactly once, each `Replace` string ready to paste. A rebuilt package would overwrite edits made since the last export.
+
 ## Highlighted Manuscript
 
 - **Default deliverable for every change to a LaTeX manuscript.** This covers a reviewer round, an author direct-edit round, a revision pass, and a single-paragraph edit. Build three PDFs from the same sources and send them together, without asking whether they are wanted: a clean PDF; a red PDF with additions in red and deletions hidden, which reads as the final text; and a tracked PDF with additions in red and deletions struck in gray, which shows what was cut. Also send the marked source for the author's editor and a change log with a reason for each edit. The author reviews the tracked PDF, and a reviewer response uses the red one. Leave out one of the three only when the author asks.
@@ -123,6 +134,10 @@ Revision packages in Word accumulate failures that no proofreading pass catches.
 
 Inspect every file, not only the final PDF.
 
+Read the venue's guide for authors when the target journal is chosen, not in the last round, and record its limits and required statements. After every revision round, count the abstract words and each highlight's characters against those limits and record the counts in the change log; rounds that add bounds or definitions push the abstract over the limit without anyone noticing. Check also the statements the guide requires, such as the funding statement with the sponsor's role in the work, the data-availability statement, the declaration of competing interests, and the declaration of AI use, and how many corresponding authors the submission system accepts. Settle the corresponding-author designation with every co-corresponding author before submission, and make the title-page source match it.
+
+The data-availability statement must cite the record version that matches the paper. Compare the public data record with the paper field by field before submission: working fluid or material, title, operating conditions as measured, calibration and scale, the train and test description, the timing method, file counts, and code location. Where the paper is right, publish a new version of the record rather than changing the paper. A procedure shortened out of the paper, such as an edge-finding method behind a calibration, belongs in the record's README. See [data-provenance-and-release.md](data-provenance-and-release.md).
+
 Run the final check as two independent read-only passes, one on the science and one on the package, so neither anchors on the other. The science pass reads the compiled PDF for internal consistency: one value per quantity and condition across the abstract, highlights, body, captions, and conclusions; case names and figure legends that match the reported conditions; ratios recomputed from the values they summarize; abbreviations and symbols defined at first use and present in the nomenclature; and every claim within its evidence class. The package pass covers hygiene: placeholders, leftover comments, hidden text, metadata, build warnings, bibliography form, and a standalone compile.
 
 Search for hidden text in every layer a reader or a tool can see: LaTeX comments and `\iffalse` blocks, white or near-white text, `\phantom` and tiny fonts, zero-width and Unicode tag characters in the source, text extracted from every figure PDF that is not a visible label, PDF metadata fields of the figures and of the compiled paper, and text chunks in PNG files. Report what is found and where; do not delete an author's comment without asking.
@@ -134,6 +149,8 @@ Check for:
 - missing figures, bibliography files, style/class files, supplements, declarations, and response documents;
 - source/PDF mismatch, stale timestamps, inconsistent dates, and clean/marked divergence;
 - typos, broken glyphs, reference punctuation, and permissions;
+- after the author pastes replacement text: duplicated or near-duplicated paragraphs, a sentence cut off mid-clause where the old version survived beside the new one, and symbols whose decoration (hat, bar, subscript) differs between the new text and the equations;
+- a reference left behind by a cut, such as `the same boundaries` after the paragraph that defined the boundaries was shortened;
 - journal-specific file types, declarations, naming, and upload limits.
 
 ## Overleaf And Source Package
