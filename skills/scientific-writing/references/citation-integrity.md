@@ -32,6 +32,8 @@ Verify, as applicable:
 
 Use `FirstAuthor et al.` when naming a study in prose. Group citations when several sources support one synthesis. Place citations adjacent to each named study when their methods or conclusions are contrasted.
 
+When a published algorithm is one step in a custom procedure, place the original citation at that step. Describe local preprocessing, parameter choices, and cleanup separately so the citation cannot be read as support for the entire implementation.
+
 ## Numeric Citation Audit
 
 After restructuring a numeric-citation manuscript:
