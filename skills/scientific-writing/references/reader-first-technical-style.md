@@ -40,6 +40,7 @@ otherwise.
   `95 °C`, and `3.2 mm`. Write a percentage and an angle without the space, as
   in `5%` and `30°`.
 - Set variable symbols in italics and units in roman type.
+- In LaTeX, write a numeric range with an en dash (`2--6~L/min`), set every unit with one markup instead of mixing Unicode superscripts with math-mode exponents (`W/cm$^2$`, not `W/cm²` in one place and `W/cm$^2$` in another), and tie each number to its unit with a nonbreaking space. A hyphenated range reads as a minus sign, and mixed markup renders in two fonts.
 - Keep semicolons and colon-introduced clauses rare in running prose. Split a
   long chain into separate sentences.
 

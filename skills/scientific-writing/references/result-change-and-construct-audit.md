@@ -46,6 +46,8 @@ Allow physically or mathematically legitimate zero and negative values. Do not i
 
 Explain whether the change is a scientific result, a corrected error, a revised definition, or a presentation change. Do not describe two values as a trend when the underlying construct changed.
 
+After a recompute, re-derive every sentence that states a group membership, threshold, ranking, extremum, or interval type, not only the numbers inside it. `The relative error is below 5% for all fins taller than 10 mm` becomes false when one 12 mm fin moves to 6.1%, even though each number in the sentence is updated correctly.
+
 Bind headline values in the abstract, text, tables, captions, and conclusions to generated machine-readable outputs or a claim manifest when feasible. Add regression tests for values that must remain synchronized.
 
 If the root cause remains unresolved, keep the result provisional and state the next diagnostic rather than selecting the more convenient version.

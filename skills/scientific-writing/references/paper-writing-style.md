@@ -17,7 +17,7 @@ The preferred style is:
 
 Use professional journal language throughout. Remove conversational expressions, writing advice addressed to the reader, prompt-like commentary, and sentences that discuss how a phrase should be interpreted. State the scientific content directly.
 
-Use short noun phrases for section and subsection titles. Do not write titles as complete sentences or embed a result or conclusion in a heading.
+Use short noun phrases for section and subsection titles. Do not write titles as complete sentences or embed a result or conclusion in a heading. Name a section after the work it reports: an experimental section titled `Experimental data`, followed by `Methods`, reads as reuse of another group's data, while `Jet impingement experiments` followed by `Image processing and data analysis` shows that both are part of the contribution.
 
 ## Paragraph And Sentence Construction
 
@@ -199,7 +199,7 @@ Use "indicates" for evidence-supported interpretation, "suggests" for weaker inf
 
 Use "due to" or "because" only when the mechanism is supported. Otherwise use "may be attributed to" or "is likely associated with."
 
-Avoid casual, manuscript-process, or self-evaluating language such as "this study establishes" or reader-directed phrasing. Name the technical subject and make the evidence relationship explicit. "This work", "this study", and "we" remain appropriate for scope, local definitions, purpose openers, the opening of the conclusion, and the group's own prior work.
+Avoid casual, manuscript-process, or self-evaluating language such as "this study establishes" or reader-directed phrasing. Name the technical subject and make the evidence relationship explicit. "This work" and "this study" remain appropriate for scope, local definitions, purpose openers, and the opening of the conclusion. For Han Hu manuscripts, keep the first person to a minimum: describe procedures in the passive voice and make the physical quantity the subject of a finding.
 
 Use `Fig. 6a` rather than "panel a" for subfigures unless the journal has a conflicting house style. Apply one consistent publication font, preferably Arial when unconstrained, across related figures.
 

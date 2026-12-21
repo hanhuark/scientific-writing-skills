@@ -4,6 +4,52 @@
 
 ### Added
 
+- Han Hu preferences and checks from a pre-submission revision that went
+  through author, Claude, and Codex rounds (synthetic examples):
+  - section titles that name the experiments as the study's own work, and
+    titles whose head noun is the physical phenomenon;
+  - procedure words (`synchronized`, `calibrated`, `validated`,
+    `simultaneous`, `real-time`) used at the level the Methods support and
+    worded the same in every section; a claim rewritten when its unsourced
+    bound is cut;
+  - a calibration stated in one sentence, with the procedure in the code and
+    the data README and an unconfirmed reference feature kept flagged;
+  - highlights written as findings or released resources;
+  - counts defined by their counting rule, data splits described by their
+    shared sources, statistics and windows defined by what they compute;
+  - `the largest` qualified as absolute or relative, and decreases stated as
+    percentages;
+  - states named by physical condition, not by the control setting;
+  - error bars defined once in the Methods, with the population of each
+    quantity;
+  - the first person kept to a minimum, replacing the earlier allowance for
+    `we` in purpose openers.
+- `manuscript-revision-submission.md`:
+  - a Correction-Driven Revisions section: only the sentences a correction
+    touches change, other edits go to the author as paste-ready text, and
+    Overleaf edits are given as find-and-replace pairs whose find strings are
+    checked to occur once;
+  - the venue guide read when the journal is chosen, with the abstract and
+    highlight counts recorded every round;
+  - required statements and the corresponding author settled before
+    submission;
+  - the data record compared with the paper field by field, citing the
+    matching version;
+  - checks for pasted duplicates, truncated sentences, mismatched symbol
+    decoration, and references left behind by a cut.
+- A Paper And Record Agreement section in `data-provenance-and-release.md`;
+  re-derived statements after a recompute in
+  `result-change-and-construct-audit.md`; caption letter checks after panel
+  edits; LaTeX range, unit, and spacing typography.
+- A `procedure_word` review candidate in `audit_technical_writing.py` for
+  abstracts and conclusions, with a synthetic test.
+
+### Changed
+
+- The example of a sourced image scale in `han-hu-research-style.md` now
+  requires the measured edges to be confirmed as the physical surfaces. The
+  old example was a case where they were not.
+
 - Han Hu preferences from a final-round manuscript revision:
   - every value needs a source a reviewer could be shown (a reference, the
     raw data, or the paper's analysis), and a value without one is removed;
