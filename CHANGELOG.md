@@ -4,6 +4,19 @@
 
 ### Added
 
+- A section on patterns from one manuscript followed from the AI draft to the
+  submitted file, checked against ten other manuscripts by the group
+  (synthetic examples): conditions first, relations stated as trends, positions
+  on a swept variable stated by value, multiples written as numbers, one
+  quantity per list, quantities as the subject of their definitions, one tense
+  per kind of statement, citations grouped by purpose, gaps stated by their
+  consequence, and `outperforms` replaced by the quantity and the test set.
+- Rules to keep Methods parameters when a passage is shortened, to name the
+  measured quantity instead of an umbrella noun, to write camera frame rates in
+  `fps`, to return an author's proposed sentence with the smallest change, and
+  to undo later edits that reversed the author's own wording.
+- `sweep_position` and `multiple_wording` candidates in
+  `audit_technical_writing.py`.
 - Han Hu preferences and checks from a pre-submission revision that went
   through author, Claude, and Codex rounds (synthetic examples):
   - section titles that name the experiments as the study's own work, and
@@ -14,7 +27,8 @@
     bound is cut;
   - a calibration stated in one sentence, with the procedure in the code and
     the data README and an unconfirmed reference feature kept flagged;
-  - highlights written as findings or released resources;
+  - highlights written without limitations, sample sizes, or processing
+    settings;
   - counts defined by their counting rule, data splits described by their
     shared sources, statistics and windows defined by what they compute;
   - `the largest` qualified as absolute or relative, and decreases stated as
@@ -44,8 +58,24 @@
 - A `procedure_word` review candidate in `audit_technical_writing.py` for
   abstracts and conclusions, with a synthetic test.
 
+### Fixed
+
+- `audit_technical_writing.py` counted `5.2` as two words and `W/cm^2` as
+  three, which overstated sentence length in number-dense text. Each now counts
+  as one word.
+
 ### Changed
 
+- Release statements belong in the Data availability section. The earlier rule
+  asked for them in the closing and allowed them as highlights.
+- Highlights tell the short story of the paper, starting with what was combined
+  and the named method. A number is needed only where the number is the finding.
+- Captions take the author's short form. Encodings and uncertainty statements
+  appear only when neither the legend nor the Methods gives them.
+- Measured prose targets are ranges from two revised manuscripts.
+- `since` is no longer recommended as a routine replacement for `because`.
+- An introduction opener that names the applications ("plays a critical role
+  in the thermal management of ...") is no longer treated as filler.
 - The example of a sourced image scale in `han-hu-research-style.md` now
   requires the measured edges to be confirmed as the physical surfaces. The
   old example was a case where they were not.

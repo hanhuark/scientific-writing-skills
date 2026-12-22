@@ -71,7 +71,8 @@ An earlier clean pass does not cover text introduced later.
   before-and-after results privately with the task when file tools exist.
   Explain excluded headings, equations, tables, references, and enumerations.
   The helper counts punctuation and broad terms and proposes structural
-  candidates, including pointing references and rise or fall verbs. It does not enforce preferences or return a style pass/fail.
+  candidates, including pointing references, rise or fall verbs, time words
+  used for a position on a swept variable, and multiples written in words. It does not enforce preferences or return a style pass/fail.
 - Resolve each targeted candidate in context and record the reason for any
   retained occurrence. A required symbol, reference key, real scientific
   contrast, or central negative finding may remain. A generic verb or a

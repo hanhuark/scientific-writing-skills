@@ -45,8 +45,13 @@ def collect_hyphenated_compounds(text: str) -> dict[str, int]:
     return dict(sorted(Counter(item.lower() for item in compounds).items()))
 
 
+# A number with its decimal point or thousands comma ("5.2", "1,024") and a compound unit
+# ("W/cm^2", "s^-1") each count as one word, as a reader counts them.
+WORD_PATTERN = r"[A-Za-z0-9]+(?:(?:[-'/]|(?<=\d)[.,](?=\d)|\^-?)[A-Za-z0-9]+)*"
+
+
 def word_count(text: str) -> int:
-    return len(re.findall(r"[A-Za-z0-9]+(?:[-'][A-Za-z0-9]+)*", text))
+    return len(re.findall(WORD_PATTERN, text))
 
 
 def is_heading_line(line: str) -> bool:
@@ -211,6 +216,14 @@ def targeted_review(text: str, genre: str) -> dict[str, object]:
         ),
         # "Set" as a verb for a relation between quantities; the noun ("a set of") is fine.
         "set_verb": r"\b(?:is|are|was|were|be|been|being)\s+set\s+by\b|\bsets\s+(?:the|a|an|its|their)\b",
+        # Time words for a position on a swept variable; fine for a time record.
+        "sweep_position": r"\b(?:preced(?:e|es|ed)|arriv(?:e|es|ed|ing))\b|\bpast\s+(?:the|its|their)\b",
+        # Multiples and fractions in words, where a number or a percentage is direct.
+        "multiple_wording": (
+            r"\b(?:\d+(?:\.\d+)?-?|two-?|three-?|four-?|five-?|six-?|seven-?|eight-?|nine-?|ten-?|several-?)fold\b"
+            r"|\ba\s+factor\s+of\b"
+            r"|\b(?:one|two|three|four)[-\s](?:third|quarter|fourth|fifth|sixth|eighth|tenth|twentieth)s?\b"
+        ),
     }
     surface = []
     for kind, pattern in surface_patterns.items():

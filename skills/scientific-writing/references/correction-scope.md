@@ -8,6 +8,10 @@ Keep each clear, technically adequate sentence verbatim. Make the smallest local
 
 For a definition or calibration change, include every dependent table, figure, caption and statement in the correction scope. Use the approved engineering record. Flag missing calculations and conflicting definitions. Never infer a new result from prose alone. Preserve unrelated wording. Do not apply stylistic targets, rearrange paragraphs, expand the scope or restart an interview to satisfy a checklist. Verify the changed material and any dependencies. If no correction is needed, say so without generating duplicate files.
 
+## Wording the author proposes
+
+A sentence the author writes in a message is the text, not a prompt for a better one. Check it for accuracy, an exceeded limit, and an undefined abbreviation. When something is wrong, return the author's sentence with the smallest change that fixes it, and name the change. When nothing is wrong, say so. A rewrite in a different voice costs the author another round, and the author's original wording usually returns.
+
 ## Delivery
 
 Use one reviewed set of edits. Offer clean text, annotated text with reasons, or parallel original and revised passages as requested. A parallel bilingual view preserves terms, units and qualifiers on both sides. For any changed manuscript file, including a single correction, follow [Highlighted Manuscript](manuscript-revision-submission.md#highlighted-manuscript) unless the author requests another delivery format. Keep a scientific query separate from copy-ready text.
