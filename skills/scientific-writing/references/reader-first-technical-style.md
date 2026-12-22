@@ -57,8 +57,10 @@ otherwise.
   lies outside its uncertainty, for example when the paired confidence interval
   excludes zero. Otherwise report both values and say that the methods perform
   comparably.
-- Cut filler such as "it is worth noting that" and "plays a crucial role in".
-  State the point, or the role, directly.
+- Cut filler such as "it is worth noting that". Replace "plays a crucial role
+  in" with the role when the role is known. An opening sentence that names the
+  applications, as in "Spray cooling plays a critical role in the thermal
+  management of lasers and power electronics", is complete as written.
 - Name the measured quantity, method, or decision instead of an embedded
   question after a verb: "measures the pressure drop" rather than "examines how
   the pressure drop changes".

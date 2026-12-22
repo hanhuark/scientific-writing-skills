@@ -91,6 +91,32 @@ class WritingAuditTest(unittest.TestCase):
                  if item["kind"] == "set_verb"]
         self.assertEqual(lines, [2, 3])
 
+    def test_sweep_position_and_multiple_candidates(self):
+        text = (
+            "The pressure drop minimum precedes the efficiency maximum.\n"
+            "The Nusselt number increases 12-fold, by a factor of three, and threefold.\n"
+            "The preceding section gives the friction factor of the manifold.\n"
+            "One quarter of the surface is wet past the maximum."
+        )
+        report = self.audit.build_report(text, Path("synthetic.txt"), [])
+        found = [(item["kind"], item["line"], item["match"].lower())
+                 for item in report["targeted_review"]["surface_candidates"]
+                 if item["kind"] in {"sweep_position", "multiple_wording"}]
+        self.assertEqual(sorted(found), [
+            ("multiple_wording", 2, "12-fold"),
+            ("multiple_wording", 2, "a factor of"),
+            ("multiple_wording", 2, "threefold"),
+            ("multiple_wording", 4, "one quarter"),
+            ("sweep_position", 1, "precedes"),
+            ("sweep_position", 4, "past the"),
+        ])
+
+    def test_numbers_and_compound_units_count_as_one_word(self):
+        self.assertEqual(self.audit.word_count("5.2 g/s, 1,024 W/cm^2 s^-1 flow-rate don't"), 7)
+        self.assertEqual(self.audit.word_count("The flow is steady. The wall is dry,and hot."), 10)
+        metrics = self.audit.prose_metrics("The heat flux increases from 4.2 to 12.5 W/cm^2 at 1,200 fps.")
+        self.assertEqual(metrics["mean_sentence_words"], 12.0)
+
     def test_procedure_word_candidates_only_in_abstracts_and_conclusions(self):
         text = (
             "Synchronized infrared and PIV measurements are reported.\n"
