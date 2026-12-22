@@ -114,13 +114,20 @@ namespace and basename with the complete command in the new column.
 | `/trw-progress-report` | `/scientific-writing:progress-report` |
 | `/trw-reader-review` | `/scientific-writing:reader-review` |
 | `/reviewer-author-loop` | `/scientific-writing:reviewer-loop` |
-| `/trw-han-hu-draft` | `/scientific-writing:han-hu-draft` |
-| `/trw-han-hu-revise` | `/scientific-writing:han-hu-revise` |
+| `/trw-han-hu-draft` | `/scientific-writing:ned3-draft` |
+| `/trw-han-hu-revise` | `/scientific-writing:ned3-polish` |
 
 The reviewer command has a distinct basename from the `reviewer-author-loop`
-specialist skill to avoid an invocation-name collision. The Han Hu draft
-shortcut still selects revising mode; the Han Hu revise shortcut still selects
-polishing mode, as before.
+specialist skill to avoid an invocation-name collision. The profile is now called **NED3**.
+
+- Use `/scientific-writing:ned3-revise` for an interactive interview about existing prose.
+- `/scientific-writing:ned3-draft` starts a new section with an author interview.
+- `/scientific-writing:ned3-polish` edits without an interview.
+- The former `/scientific-writing:han-hu-draft` and `/scientific-writing:han-hu-revise` aliases retain their draft and polish behavior respectively.
+
+Use `NED3_STYLE_CORPUS` for optional, authorized exemplars. The old
+`HAN_HU_STYLE_CORPUS` remains a fallback when the new variable is unset.
+No corpus is needed for the public NED3 preferences.
 
 Update saved prompts, project instructions, bookmarks to coordinator files,
 and companion workflows using this table. The old coordinator path is absent

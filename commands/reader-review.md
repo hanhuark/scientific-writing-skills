@@ -16,8 +16,8 @@ the fixes when the author asks for them, or when the command is invoked as part
 of polishing mode.
 
 1. Select and load the author style through
-   `references/writing-preferences-and-checks.md`. Han Hu's public rules apply
-   to his authored or supervised work even without a private corpus. Say which
+   `references/writing-preferences-and-checks.md`. NED3 preferences apply on request
+   and to work authored or supervised by Han Hu even without a private corpus. Say which
    style is active and verify any proposed wording against it.
 2. **Professional seat.** Read the whole document as a journal reviewer or
    panelist who has the technical background but has never seen the dataset,

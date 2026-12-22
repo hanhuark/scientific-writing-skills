@@ -57,10 +57,11 @@ Read [writing-preferences-and-checks.md](references/writing-preferences-and-chec
 before proposing wording. It governs author-profile selection, the preflight,
 and verification across this suite, including direct specialist invocations.
 
-For manuscripts authored or supervised by Han Hu, or an explicit request for
-his style, read [han-hu-research-style.md](references/han-hu-research-style.md)
+For work authored or supervised by Han Hu or an explicit request for NED3
+style, read [ned3-research-style.md](references/ned3-research-style.md)
 in full. The public rules apply even without a private corpus. The
-`HAN_HU_STYLE_CORPUS` variable configures optional exemplar retrieval and may
+`NED3_STYLE_CORPUS` variable (legacy fallback `HAN_HU_STYLE_CORPUS`)
+configures optional exemplar retrieval and may
 also supply a default profile when the author is otherwise unspecified.
 It never overrides an identified different author or current instructions.
 

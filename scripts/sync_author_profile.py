@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1] / "skills"
-SOURCE = ROOT / "scientific-writing/references/han-hu-research-style.md"
+SOURCE = ROOT / "scientific-writing/references/ned3-research-style.md"
 TARGET = ROOT / "research-writing-literature/references" / SOURCE.name
 
 

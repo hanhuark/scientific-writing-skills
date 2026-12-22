@@ -25,7 +25,7 @@ Before a substantial draft or structural revision, identify the reader, the deci
 - For section-specific technical writing, concise revisions, conclusions, methods, DOE, and figure discussion, read `references/technical-writing-analysis.md`.
 - For equation explanations, claim-evidence checks, methods completeness, and figure or equation narratives, read `references/technical-argument-audit.md` before a final prose-only pass.
 - For a clarity pass focused on reader understanding rather than formulaic compression, read `references/technical-prose-clarity.md`.
-- Apply the default reader-first technical style in [reader-first-technical-style.md](../scientific-writing/references/reader-first-technical-style.md). Select the author profile through the shared preflight above. For Han Hu's authored or supervised work, load the public style even without a private corpus.
+- Apply the default reader-first technical style in [reader-first-technical-style.md](../scientific-writing/references/reader-first-technical-style.md). Select the author profile through the shared preflight above. For work authored or supervised by Han Hu or a request for NED3 style, load the NED3 profile even without a private corpus.
 - For a final claim-preserving pass against formulaic AI-like drafting habits, read `references/anti-formulaic-writing.md`.
 
 ## Introduction And Background

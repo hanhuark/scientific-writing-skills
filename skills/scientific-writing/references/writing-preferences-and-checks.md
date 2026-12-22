@@ -9,23 +9,31 @@ judge the supplied prose without requiring a full drafting workflow.
 
 ## Select the author profile
 
+NED3 is the public name of the lab writing profile. Treat earlier requests for
+Han Hu’s writing style or preferences as requests for NED3 style. An explicit
+NED3 request is sufficient regardless of the author's identity. Use the
+requested profile without inferring authorship or permission to access private
+material. For authorized exemplars, prefer an explicit task path, then
+`NED3_STYLE_CORPUS`, then the legacy `HAN_HU_STYLE_CORPUS`. Use the first
+configured path only. An inaccessible path is not permission to search elsewhere.
+
 - Apply current task instructions and applicable project instructions first.
   Preserve scientific validity and venue requirements. Surface a material
   conflict instead of silently choosing a convenient rule.
-- For work authored or supervised by Han Hu, or an explicit request for his
-  style, read [han-hu-research-style.md](han-hu-research-style.md) in full.
+- For work authored or supervised by Han Hu or a request for NED3 style,
+  read [ned3-research-style.md](ned3-research-style.md) in full.
   Author identity may come from the task or applicable user instructions.
   The repository owner's identity alone does not identify a manuscript's author.
-- If the author is unspecified and `HAN_HU_STYLE_CORPUS` is configured, use
-  Han Hu style as the session default unless the task says otherwise.
+- If the author is unspecified and either corpus variable is configured, use
+  NED3 style as the session default unless the task says otherwise.
   An identified different author takes precedence over that default.
-- A missing or inaccessible private corpus never disables the public Han Hu
+- A missing or inaccessible private corpus never disables the public NED3
   preferences. When authorized exemplars are available, also read
-  [han-hu-style-calibration-protocol.md](han-hu-style-calibration-protocol.md).
+  [ned3-style-calibration-protocol.md](ned3-style-calibration-protocol.md).
   Report unavailable exemplar retrieval separately from the active public rules.
 - For other authors, use their supplied preferences and
   [reader-first-technical-style.md](reader-first-technical-style.md).
-  Do not impose Han Hu's personal numerical targets on them.
+  Do not impose NED3 numerical targets on them.
 
 ## Preflight before wording
 
@@ -38,7 +46,7 @@ judge the supplied prose without requiring a full drafting workflow.
    unavailable reference. Never claim a reference was read from its filename.
 3. Keep a short task-local checklist mapping each applicable preference to
    its source and verification method. Include narrow rules added after
-   previous failed drafts. For Han Hu prose, explicitly include punctuation,
+   previous failed drafts. For NED3 prose, explicitly include punctuation,
    literal verbs, ordinary field terms, paragraph purpose, sentence emphasis,
    unnecessary contrasts, quantitative reporting, captions, and closing rules.
    Keep this checklist outside the manuscript. It need not be shown in full.
@@ -66,7 +74,7 @@ An earlier clean pass does not cover text introduced later.
   retained occurrence. A required symbol, reference key, real scientific
   contrast, or central negative finding may remain. A generic verb or a
   defensive sentence does not pass merely because it preserves source words.
-- For Han Hu prose, inspect every body-prose colon and semicolon, vague form
+- For NED3 prose, inspect every body-prose colon and semicolon, vague form
   of `enable` or `establish`, unfamiliar compound or label, and unprompted
   `X is A, not B`, `rather than`, or `not B but A` construction, pointing
   word that a noun phrase could replace, and `rise` or `fall` verb. Also inspect

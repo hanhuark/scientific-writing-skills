@@ -23,8 +23,8 @@ authorized style sample can guide phrasing. Keep style samples separate from
 the evidence supporting the current scientific claims.
 
 Before wording, record the active author preferences and any supplied style
-files actually read. This compact profile does not bundle Han Hu's full public
-style reference. For his authored or supervised work, retrieve that reference
+files actually read. This compact profile does not bundle the full NED3
+style reference. When requested or for work authored or supervised by Han Hu, retrieve it
 from the project when tools permit or use an authorized supplied copy. Report
 an unavailable reference. A missing private exemplar corpus does not disable
 public or user-supplied preferences.

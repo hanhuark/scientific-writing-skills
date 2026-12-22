@@ -25,8 +25,8 @@ All references below are in `skills/scientific-writing/references/`.
 | When | Required files |
 | --- | --- |
 | Before wording | `writing-preferences-and-checks.md`, `manuscript-intake-and-defaults.md`, `reader-first-technical-style.md` |
-| Han Hu authored or supervised work, or explicit style matching | `han-hu-research-style.md` in full, even without a private corpus |
-| Authorized private exemplars available | `han-hu-style-calibration-protocol.md` and selected genre-matched exemplars |
+| NED3 style requested or work authored or supervised by Han Hu | `ned3-research-style.md` in full, even without a private corpus |
+| Authorized private exemplars available | `ned3-style-calibration-protocol.md` and selected genre-matched exemplars |
 | Manuscript or section | `paper-writing-style.md` |
 | Polishing | `polishing-mode.md` |
 | Revising | `revising-mode.md`, `author-guided-ai-writing.md`, `author-interview-question-bank.md`, followed by the polishing style checks |
@@ -41,7 +41,7 @@ editing, compilation, and rendering when applicable.
 
 ## Gaps corrected in 0.5.1
 
-- The coordinator and two commands had tied public Han Hu preferences to the
+- The coordinator and two commands had tied public NED3 preferences to the
   private-corpus environment variable. The public style reference itself had
   always specified authored or supervised work, including without a corpus.
 - Direct specialist routes did not consistently select the author profile or
@@ -61,7 +61,7 @@ They do not measure writing quality or compliance in a model-generated revision.
 
 ```text
 Use scientific-writing in polishing mode on this manuscript.
-Apply the Han Hu profile for work I author or supervise.
+Apply the NED3 profile for work I author or supervise.
 Preserve technical content and create a new revision.
 Before wording, read the applicable preferences fully and record a task-local
 checklist. After the last edit, complete writing-preferences-and-checks.md.
