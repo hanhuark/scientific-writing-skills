@@ -25,9 +25,7 @@ style checks after drafting it.
 4. Do not decide a missing contribution, mechanism, claim ceiling, evidence
    boundary, or major reorganization from prose alone. Report unresolved author
    decisions without opening an interview during polishing.
-5. Create a revised copy or marked version without overwriting the original
-   unless explicitly instructed otherwise. Verify the actual rendered output
-   when feasible.
+5. Preserve the original. For an edited manuscript, follow [manuscript delivery](../skills/scientific-writing/references/manuscript-revision-submission.md#highlighted-manuscript) and verify the rendered versions.
 
 Expected output:
 

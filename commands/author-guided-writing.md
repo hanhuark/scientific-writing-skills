@@ -15,6 +15,8 @@ Use `scientific-writing` with `author-guided-ai-writing.md` and `author-intervie
 5. **Review at the argument level.** Run the six reader-recovery questions and classify each as accept, revise, or evidence needed. Update the record before the text when a comment changes a recorded decision.
 6. **Finish with a consistency pass.** Check terms and symbols, repeated numbers, claim verbs, cross-references, and limitations stated twice against the record. Then run the sentence-level clarity and anti-formulaic pass.
 
+For a changed manuscript, follow the three-version default in [manuscript delivery](../skills/scientific-writing/references/manuscript-revision-submission.md#highlighted-manuscript).
+
 Expected output:
 
 - interview rounds and the author's answers

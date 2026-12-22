@@ -120,8 +120,24 @@ runs. [Provenance and instructions for recording your own run](examples/README.m
 
 When a request does not choose a mode, the coordinator asks once. Explicit
 commands avoid that question. Purely mechanical fixes use polishing. First
-drafts use revising. Supplied documents are preserved through a new version or
-marked copy.
+drafts use revising.
+
+### What you receive after a manuscript edit
+
+Keep the same prompt. Both modes preserve the original and return three
+versions by default, even when the edit affects only one paragraph.
+
+| Version | LaTeX | Word |
+| --- | --- | --- |
+| Clean | Final PDF | Final DOCX |
+| Red | PDF with new wording in red | DOCX with new wording in red |
+| Tracked | PDF with red additions and gray struck deletions | DOCX with native Track Changes for accepting or rejecting edits |
+
+The red copy contains the same text as the clean copy. Each delivery includes
+a change log and, for LaTeX, the marked source. In revising mode the interview
+comes first. Ask for fewer files or text only when preferred. Audits, unchanged
+manuscripts and pasted text alone do not trigger a file package. See
+[delivery and verification](skills/scientific-writing/references/manuscript-revision-submission.md#highlighted-manuscript).
 
 Author preferences and reference files are loaded through the coordinator.
 The public NED3 profile applies on request and to work authored or supervised

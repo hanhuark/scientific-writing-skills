@@ -45,7 +45,7 @@ only after that unit is settled. Preserve the chosen mode through the session.
      missing evidence, a conclusion that needs narrowing or strengthening,
      unclear research contribution, a reorganization that changes the story,
      or a source that must be checked. Do not decide these by default.
-4. **Revise direct edits.** Create a new revised copy or a marked version;
+4. **Revise direct edits.** For manuscript files follow [Highlighted Manuscript](manuscript-revision-submission.md#highlighted-manuscript) and
    never overwrite the supplied manuscript unless the user explicitly asks.
    Preserve numbers, units, equations, citations, symbols, figure/table
    references, sample sizes, uncertainty, and claim boundaries.

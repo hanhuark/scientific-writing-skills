@@ -55,7 +55,7 @@ For an explicit minimal pass, proofreading or a targeted correction, follow
    justified departures without adding constructions to meet a frequency.
 9. Verify the rendered output, not the source, for page limits, figure
    placement, and flagged-text colour.
-10. Write a new version or a marked copy. Never overwrite the original.
+10. Preserve the original. For manuscript changes, follow the three-version default in [manuscript delivery](../skills/scientific-writing/references/manuscript-revision-submission.md#highlighted-manuscript).
     For a substantial revision, complete the independent review and correction
     check in `references/writing-preferences-and-checks.md` when available.
     Run affected checks on the final saved text after the last edit.
@@ -65,7 +65,7 @@ at the first author decision; flag it and continue.
 
 Expected output:
 
-- the updated document
+- the requested output, including the manuscript versions when applicable
 - fixed defects, grouped by kind, with counts
 - before-and-after prose metrics against the active targets
 - flagged but not fixed: placeholders, cross-file inconsistencies, hidden-text

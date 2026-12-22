@@ -56,7 +56,7 @@ When the author returns a version edited by hand, such as an Overleaf export or 
 4. Run the pass as a script of exact replacements. Each replacement asserts a single match and carries a reason code, such as the author's rule it applies, grammar, or consistency. Generate the change log from the script, with every number that leaves a passage listed under its entry.
 5. Verify the whole document. No number is added, every removed number is accounted for, citation keys are unchanged, every removed cross-reference is intended, and every new label is referenced. Measure sentence length before and after, since reference fixes tend to merge sentences.
 6. Resolve figure and section numbers from the compiled PDF before writing them in a log or a message. Figure file names keep the numbering of an earlier draft; inserting one figure shifted every later number by one.
-7. Deliver the default set in *Highlighted Manuscript*: clean, red, and tracked PDFs, the marked source, and the change log.
+7. Deliver the format-specific set and change log in [Highlighted Manuscript](#highlighted-manuscript).
 
 ## Correction-Driven Revisions
 
@@ -71,8 +71,34 @@ When the author edits the source in Overleaf and asks for the changes in chat ra
 
 ## Highlighted Manuscript
 
-- **Default deliverable for every change to a LaTeX manuscript.** This covers a reviewer round, an author direct-edit round, a revision pass, and a single-paragraph edit. Build three PDFs from the same sources and send them together, without asking whether they are wanted: a clean PDF; a red PDF with additions in red and deletions hidden, which reads as the final text; and a tracked PDF with additions in red and deletions struck in gray, which shows what was cut. Also send the marked source for the author's editor and a change log with a reason for each edit. The author reviews the tracked PDF, and a reviewer response uses the red one. Leave out one of the three only when the author asks.
+**Default for both polishing and revising.** Whenever an editable LaTeX or Word manuscript changes, deliver all three versions together without asking. This includes a single paragraph, a targeted correction, a figure discussion and a reviewer round. In interactive revising mode, finish the interview for the selected unit before editing. Apply only the settled edits to a copy of the supplied manuscript. Use one baseline and one set of changes for all outputs.
+
+| Version | LaTeX | Word |
+| --- | --- | --- |
+| Clean | `name-clean.pdf` with final text | `name-clean.docx` with accepted edits and no revision markup |
+| Red | `name-red.pdf` with additions and replacement text in red | `name-red.docx` with the same red text as ordinary font color and no pending revisions |
+| Tracked | `name-tracked.pdf` with red additions and gray struck deletions | `name-tracked.docx` with native Word Track Changes that the author can accept or reject |
+
+- Preserve the original and earlier rounds. Use a new output folder or versioned names. State the comparison baseline. Include a change log with a reason for each edit. Supply the marked LaTeX source for editing. For Word the tracked DOCX is the editable marked source.
+- The red version reads exactly like the clean version. Omit deleted words entirely. A deletion-only edit may leave no red text. Keep deletions visible in the tracked version.
+- Honor explicit delivery instructions, including fewer files, chat-only replacements or a different format. For an audit alone, unchanged material or pasted prose without an editable manuscript, report findings or return the requested text. Do not manufacture three duplicate files. If a required file cannot be created or verified, deliver the usable outputs and identify precisely what remains unresolved.
+
+### Word revision checks
+
+1. Work on copies. Identify existing revisions and comments before editing. Preserve the author's review history in the original. Use the agreed baseline for this round. If existing decisions are ambiguous, preserve them and identify the decision needed before accepting or rejecting earlier work.
+2. Record each edit with tracking active or use native Word comparison or equivalent valid WordprocessingML. For text replacements retain both the deleted and inserted content. Merely turning tracking on after editing, applying red font or drawing strikethroughs does not create native changes. Word controls the display colors of native markup.
+3. Derive the clean and red copies from the same final text. Disable tracking in these two files. Remove editorial comments from delivery copies once resolved and report unresolved questions separately. Preserve styles, equations, citation fields, hyperlinks, figures, tables, captions, notes and cross-references. Follow [Document Mechanics](#document-mechanics).
+4. Reopen the saved files. Verify that accepting this round's changes on a disposable copy reproduces the clean version and rejecting them on a separate copy restores the baseline. Compare the red and clean text, check changed spans against the edits and confirm both are free of pending revisions. Inspect native revisions in the affected document parts, including table cells and notes where edited. For non-text changes compare the actual objects as well.
+5. Render and inspect all versions at final size. Inspect the tracked copy with markup visible. Check for clipping, misplaced objects and lost fields. Report the application or method used and any checks that could not run. Do not claim Word verification based only on an XML scan.
+
+### LaTeX revision checks
+
+Build all three PDFs from the same revised source and baseline. Follow [Clean and Marked PDF Comparison](#clean-and-marked-pdf-comparison). Use the tracked PDF for author review and the red PDF in a reviewer response when appropriate.
+
 - **Changes since the last round.** When the author reviews round after round, the tracked PDF against the author's base grows with every round and hides what is new. Also send a changes-only PDF built with the same tool against the last delivered version, so the author reads only the current round's edits. Keep the source of each delivered round, for example by extracting it from the delivered package before rebuilding the package.
+
+### Marking scope for both formats
+
 - Highlight only changed phrases, clauses, or sentences. Do not highlight unchanged portions of a paragraph, title, table, or caption.
 - Use a consistent color for the editor and each reviewer when requested.
 - State the color key in the response document. Avoid adding body text that changes marked-manuscript pagination unless the journal requires it.

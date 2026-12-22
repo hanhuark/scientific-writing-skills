@@ -18,6 +18,8 @@ Use `scientific-writing` in NED3 manuscript mode. For a targeted correction, app
 8. Run `scripts/audit_technical_writing.py` on the prose and compare the mean sentence length and construction rates with the Measured Prose Targets in `ned3-research-style.md`. Revise until they are close.
 9. Complete `references/writing-preferences-and-checks.md`. Return the revised text, a change log separating substantive corrections from style edits, unresolved blockers, and a style-deviation audit.
 
+For a changed manuscript, follow the three-version default in [manuscript delivery](../skills/scientific-writing/references/manuscript-revision-submission.md#highlighted-manuscript).
+
 Expected output:
 
 - revised manuscript text
