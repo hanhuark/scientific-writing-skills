@@ -47,7 +47,9 @@ finish the unit, then offer polishing mode.
 
 ## 3. Grill, do not survey
 
-Ask numbered rounds of three to five questions. Wait for answers before the
+Reuse the approved research brief and existing answers. Do not restart research
+intake. For an unresolved writing decision, ask only what is missing.
+For a new unit with multiple open decisions, ask numbered rounds of up to five questions. Wait for answers before the
 next round.
 
 Every question must meet all four of these, or it is not asked:

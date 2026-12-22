@@ -56,7 +56,7 @@ npx skills add hanhuark/scientific-writing-skills --agent codex
 npx skills list --agent codex
 ```
 
-Install all five skills so their cross-skill references are refreshed together.
+Install all six skills so their cross-skill references are refreshed together.
 For another host, replace `codex` with its Skills CLI agent identifier. If the
 old installation was global, add `--global` to all three commands. Review the
 installer's selected skills and destination before accepting changes.
@@ -64,12 +64,12 @@ installer's selected skills and destination before accepting changes.
 Use the removal command without an agent filter: the coordinator can live in
 the shared `.agents/skills/` directory. In the Skills CLI 1.10.1 Windows test,
 agent-filtered removal reported success but left that shared copy discoverable;
-unfiltered removal removed it. Check that the final list contains only the five
+unfiltered removal removed it. Check that the final list contains only the six
 current skills and that the old coordinator's `SKILL.md` is absent from the
 installation you are migrating.
 
 For manually copied skills, back up local customizations, replace the installed
-five-skill set from this repository, and remove the obsolete coordinator copy
+six-skill set from this repository, and remove the obsolete coordinator copy
 from the actual installation location. Do not leave both coordinators enabled.
 Keep private corpora outside the installed package.
 

@@ -5,14 +5,20 @@ description: Apply reader-first, claim-preserving scientific writing judgment to
 
 # Scientific Writing
 
+## Scope before mode selection
+
+For a review-only request, give findings without rewriting. For claim support, use [this suite’s verifier](../claim-source-verification/SKILL.md) or check the source manually if unavailable. For proofreading or a named correction, use **minimal correction** within polishing. Follow [correction scope](references/correction-scope.md) before broader preferences. An explicit full polish remains available. These scope rules also apply to direct specialist requests.
+
+Carry forward the approved purpose, decision owner, definitions, units, sources, exclusions, output columns, author profile and remaining research interview rounds. A handoff never resets the three-round research intake or requires a second confirmation of a settled plan. Preserve unresolved evidence gaps. Use an author interview for new substantive writing decisions only.
+
 ## Two Modes
 
-Every task runs in one of two modes. Choose the mode before reading any other
+Each writing task within the chosen scope runs in one of two modes. Choose the mode before reading any other
 reference, before opening the document, and before writing a single sentence.
 
 | Mode | What it does | Ends with |
 | --- | --- | --- |
-| **Polishing** | Non-interactive. Applies every stored preference, fixes what is safe to fix, and reports what is not. Finishes the whole document or the requested section. | An updated document and a report |
+| **Polishing** | Non-interactive. Correct only the requested defects in a minimal pass. Apply the full preference checklist for comprehensive polishing. Finishes the whole document or the requested section. | An updated document and a report |
 | **Revising** | Interactive. Interviews the author on one section or one figure and does not move past it until that unit is settled. | A settled unit, an updated decision record, and the drafted text |
 
 ### Choosing the mode
@@ -102,7 +108,10 @@ replace the author style.
 - [research-writing-literature](../research-writing-literature/SKILL.md)
 - [research-proposal-development](../research-proposal-development/SKILL.md)
 - [reviewer-author-loop](../reviewer-author-loop/SKILL.md)
+- [claim-source-verification](../claim-source-verification/SKILL.md)
 - [research-mentor-review](../research-mentor-review/SKILL.md)
+
+For explicitly requested specialist support, see [companion routing](references/companion-routing.md).
 
 ## Standard
 
@@ -117,4 +126,4 @@ comparison, limitation, or implication. Preserve equations, numbers, units,
 citations, definitions, and evidence boundaries. Do not invent sources, data,
 or conclusions, and do not strengthen claims during editing.
 
-Never overwrite the supplied document. Write to a new version or a marked copy. For a LaTeX manuscript, every change ships as clean, red, and tracked PDFs; see `references/manuscript-revision-submission.md` (*Highlighted Manuscript*).
+Never overwrite the supplied document. Write to a new version or a marked copy. Unless the author specifies another delivery format, a LaTeX revision ships as clean, red, and tracked PDFs; see `references/manuscript-revision-submission.md` (*Highlighted Manuscript*).

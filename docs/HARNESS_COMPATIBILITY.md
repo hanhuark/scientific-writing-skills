@@ -1,6 +1,6 @@
 # Use the suite in another host
 
-The five packages in [skills/](../skills/) contain the maintained writing
+The six packages in [skills/](../skills/) contain the maintained writing
 guidance. Workspace adapters point to those packages. The MorphMind file is a
 compact, self-contained profile for a specialist that accepts uploaded instructions.
 
@@ -8,9 +8,9 @@ compact, self-contained profile for a specialist that accepts uploaded instructi
 
 | Host | Entry point | Installation |
 | --- | --- | --- |
-| Codex | Five canonical skills or the Codex plugin manifest | Follow [installation](INSTALLATION.md) |
+| Codex | Six canonical skills or the Codex plugin manifest | Follow [installation](INSTALLATION.md) |
 | Claude Code | Claude marketplace plugin | Follow [installation](INSTALLATION.md) |
-| Google Antigravity | Five entries in `.agents/skills/` | Clone the repository and open it as a workspace |
+| Google Antigravity | Six entries in `.agents/skills/` | Clone the repository and open it as a workspace |
 | Cursor | The same `.agents/skills/` entries | Clone the repository and open it in Agent mode |
 | MorphMind | [Scientific Writing specialist profile](../integrations/morphmind/SCIENTIFIC_WRITING_SKILL.md) | Prepared file for accounts offering specialist skill-file upload |
 
@@ -32,9 +32,9 @@ The shared `.agents/skills/` directory is documented by both hosts. We use one
 set of discovery entries to avoid maintaining duplicate copies in `.cursor/skills/`.
 The entries require the canonical `skills/` directory to remain available.
 
-For a separate research project, install the **complete five canonical folders**
+For a separate research project, install the **complete six canonical folders**
 into that project's `.agents/skills/`. Cursor also documents `.cursor/skills/`.
-Keep the five folders together because the writing skills reference one another.
+Keep the six folders together because the writing skills reference one another.
 Do not copy only the thin workspace adapters.
 
 For a user-level installation, copy the complete folders to the host's documented

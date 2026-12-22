@@ -1,0 +1,11 @@
+# Private editing evaluation
+
+Keep originals, revisions, ratings, mappings and reports outside the repository and installed skills. Use only authorized local material. Select independent held-out manuscripts before testing. Separate copyedits from changes that require new evidence. Do not retrieve the evaluation targets as style examples.
+
+1. Pair passages by purpose and assign neutral IDs. Save one UTF-8 JSON object mapping IDs to strings per version. A synthetic example is `{"A":"The test ran for two hours."}`.
+2. Fix the editing scope, author profile, host, model, prompt and package revisions. Include an unchanged candidate and a no-skill control. Run each condition separately without access to human targets or other edits. Repeat runs when comparing small differences.
+3. Present randomized anonymous pairs to authorized reviewers. First record scientific errors and lost qualifications. Then rate clarity, voice and editing burden. Allow rejection of both or retaining the original. Record whether references were visible.
+4. Run `python scripts/score_private_edits.py draft.json human.json draft.json control.json edited.json`. Candidate numbers follow argument order. Scores are passage means on a 0–100 scale. Repeat separately by manuscript before pooling. The helper normalizes English and Greek words and numbers and strips common citation markers. Use direct review for other languages.
+5. Similarity is twice the longest common subsequence length divided by combined length. Gain subtracts the draft similarity. Change subtracts similarity to the draft from 100. Edit F1 compares signed adjacent-token-pair additions and removals against human edits. Unchanged text earns no edit credit. A high similarity can reward copying or penalize a necessary correction. Never treat these statistics as evidence of correctness or authorship.
+
+For releases, run both coordinators on a synthetic approved brief with one unresolved source and a fixed table schema. Check that the same exclusions, columns and remaining interview budget survive the handoff. Repeat with the companion missing, a duplicate skill name and a stale local copy. Record only aggregate results authorized for release.

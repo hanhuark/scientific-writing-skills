@@ -1,0 +1,10 @@
+# Optional specialist support
+
+Use the native author profile and the requested scope first. Keep the confirmed research blueprint and its intake budget. Choose at most one outside library to fill a specific gap. Treat third-party examples as guidance, never as evidence.
+
+- For explicit screening of supplied records, refer to [ARS for Codex](https://github.com/Imbad0202/academic-research-skills-codex) or [ARS for Claude](https://github.com/imbad0202/academic-research-skills). For a facility comparison table, keep the authored columns, check supplements when requested and distinguish unavailable sources from unreported measurements.
+- For bilingual editing, [Qinyan](https://github.com/leonchaox/qinyan-academic-skills) offers a specialized polishing entry. Avoid the duplicate bare name scientific-writing. [Leey21](https://github.com/Leey21/awesome-ai-research-writing) offers examples for language and logic tasks. Treat its prompts as optional examples.
+- For an explicit structural review, outline each paragraph's role and evidence. [Master-cai](https://github.com/Master-cai/Research-Paper-Writing-Skills) provides genre examples. Use the existing anti-formulaic pass once. [Academic Humanizer](https://github.com/AIScientists-Dev/academic-humanizer) is a reference for preservation checks.
+- Use this suite's own claim verifier first. [PaperSpine](https://github.com/wubing2023/paperspine) and [Nature Paper Skills](https://github.com/Boom5426/Nature-Paper-Skills) offer alternative evidence and critical review workflows. Do not activate an updater or silently switch to a namesake verifier.
+
+If the engineering coordinator is installed, use its [approved local routing procedure](https://github.com/hanhuark/mechanical-engineering-research-skill/blob/main/skills/mechanical-engineering-research/references/companion-skills.md) only for an enabled task, host and provider. Otherwise give a specific referral and continue locally. A referral grants no installation, upload, network call, code execution or extra reviewer permission. Never pass confidential material to an external service without explicit authority and applicable rights.
