@@ -69,7 +69,7 @@ because each has produced a rejected draft.
   introduces a genuine enumeration or sits inside a flag, label, equation,
   table, or citation.
   The active author's stricter body-prose rule takes precedence, including
-  Han Hu's restriction to required notation, labels, tables, and citations.
+  the NED3 restriction to required notation, labels, tables, and citations.
 - **Embedded questions after a verb.** `sets how fast X improves` becomes
   `sets the pace at which X improves`. Search for `how`, `whether`, `which`,
   and `what` following a verb and convert each to a noun phrase unless the
@@ -80,7 +80,7 @@ because each has produced a rejected draft.
   `the latter`, a trailing `, each ...`, and `based on these observations`.
   Name the object at the start of its sentence. Do not remove the pointer by
   merging the sentence into the previous one with `which`.
-- **Change verbs.** For Han Hu prose, `increase`, `decrease`, and `reduce`
+- **Change verbs.** For NED3 prose, `increase`, `decrease`, and `reduce`
   replace `rise`, `fall`, `climb`, and `drop`. Defined terms such as
   `rise time` and `pressure drop` stay.
 - **Short sentences that only generalize.** A brief sentence is correct when it
@@ -134,7 +134,7 @@ Never relax this pass to make the prose flow.
 ## 6. Quantitative reporting pass
 
 Reported values are classified before they are kept. See
-[han-hu-research-style.md](han-hu-research-style.md), "Which Numbers Earn
+[ned3-research-style.md](ned3-research-style.md), "Which Numbers Earn
 Their Place".
 
 - Counts of what the analysis processed stay in the methods as a sample size.
@@ -152,7 +152,7 @@ Their Place".
 ## 7. Closing pass
 
 The conclusion is read last and on its own. See
-[han-hu-research-style.md](han-hu-research-style.md), "Closing On
+[ned3-research-style.md](ned3-research-style.md), "Closing On
 Significance".
 
 Run the editorial helper with `--genre conclusion` on the conclusion alone,

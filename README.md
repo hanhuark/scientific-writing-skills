@@ -124,8 +124,8 @@ drafts use revising. Supplied documents are preserved through a new version or
 marked copy.
 
 Author preferences and reference files are loaded through the coordinator.
-Han Hu's public style applies to work he authors or supervises even without a
-private exemplar corpus. Every writing entry point now requires a preflight
+The public NED3 profile applies on request and to work authored or supervised
+by Han Hu, even without a private exemplar corpus. Every writing entry point now requires a preflight
 and a final verification note. See [which files are read and how to check a
 run](docs/WRITING_WORKFLOW.md). These instructions improve traceability but do
 not guarantee that a model follows every rule.
@@ -162,7 +162,8 @@ identifier and command names; existing users should follow the
 | `/scientific-writing:progress-report` | Technical progress report |
 | `/scientific-writing:reader-review` | Professional-reader and non-specialist clarity review |
 | `/scientific-writing:reviewer-loop` | Review, revise, verify, and re-review |
-| `/scientific-writing:han-hu-draft`, `/scientific-writing:han-hu-revise` | Optional Han Hu manuscript shortcuts |
+| `/scientific-writing:ned3-revise` | Interview the author about one existing section using NED3 style |
+| `/scientific-writing:ned3-draft`, `/scientific-writing:ned3-polish` | NED3 interview for a new section and noninteractive polishing, respectively |
 
 ## Verification helpers
 
@@ -193,11 +194,25 @@ guarantee of style compliance or scientific validity.
 
 ## Optional author style
 
+For a student writing interview in Codex, attach the section and use this prompt.
+
+```text
+Use $scientific-writing in interactive revising mode with NED3 style.
+Interview me about the paper's central claim, why this section is needed
+and which observations support my interpretation. Ask me to state the
+section's message in one sentence. Challenge unclear answers and wait
+for my responses. Summarize my reasoning and get my confirmation before
+drafting. Keep unresolved scientific questions separate.
+```
+
+For Claude, use `/scientific-writing:ned3-revise` for that interview.
+See the [migration guide](docs/MIGRATION.md#complete-command-mapping)
+for previous shortcuts and the legacy corpus variable.
+
 The default is reader-first research prose. An authorized private corpus can
 support author-specific calibration using the
 [generic protocol](skills/scientific-writing/references/author-style-calibration-protocol.md).
-Han Hu's public preferences apply to work he authors or supervises and to
-explicit style-matching requests. `HAN_HU_STYLE_CORPUS` configures optional
+The [NED3 writing preferences](skills/scientific-writing/references/ned3-research-style.md) apply on request and to work authored or supervised by Han Hu. `NED3_STYLE_CORPUS` configures optional
 private exemplars and supplies a default profile only when the author is
 unspecified. It is not needed to apply the public rules. Private exemplar text
 must stay outside this public repository.

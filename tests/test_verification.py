@@ -81,6 +81,20 @@ class VerificationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             list(benchmark.evaluate([self.old, self.new, self.old]))
 
+    def test_ned3_routes(self):
+        commands = ROOT / "commands"
+        for action, mode in (("revise", "revising"), ("draft", "revising"), ("polish", "polishing")):
+            text = (commands / f"ned3-{action}.md").read_text(encoding="utf-8")
+            self.assertIn(f"**{mode} mode**", text)
+        for old, target in (("draft", "draft"), ("revise", "polish")):
+            text = (commands / f"han-hu-{old}.md").read_text(encoding="utf-8")
+            self.assertIn(f"(ned3-{target}.md)", text)
+        self.assertEqual(profile.SOURCE.name, "ned3-research-style.md")
+        self.assertTrue(profile.generated().startswith("# NED3 Research-Writing Style"))
+        for reference in (profile.SOURCE, profile.TARGET):
+            alias = reference.with_name("han-hu-research-style.md")
+            self.assertIn("(ned3-research-style.md)", alias.read_text(encoding="utf-8"))
+
     def test_profile(self):
         self.assertEqual(profile.generated(), profile.TARGET.read_text(encoding="utf-8"))
         self.assertIn("first person to a minimum", profile.generated())
