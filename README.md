@@ -194,15 +194,10 @@ guarantee of style compliance or scientific validity.
 
 ## Optional author style
 
-For a student writing interview in Codex, attach the section and use this prompt.
+For a student writing interview in Codex, attach your manuscript and use the prompt below. The interview focuses on one section or figure at a time.
 
 ```text
-Use $scientific-writing in interactive revising mode with NED3 style.
-Interview me about the paper's central claim, why this section is needed
-and which observations support my interpretation. Ask me to state the
-section's message in one sentence. Challenge unclear answers and wait
-for my responses. Summarize my reasoning and get my confirmation before
-drafting. Keep unresolved scientific questions separate.
+Use $scientific-writing in revising mode with NED3 style to improve the attached manuscript.
 ```
 
 For Claude, use `/scientific-writing:ned3-revise` for that interview.
