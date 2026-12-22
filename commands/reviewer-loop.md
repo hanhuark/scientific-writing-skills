@@ -16,6 +16,8 @@ Workflow:
 6. Re-review the revised manuscript against the previous acceptance criteria.
 7. Continue until acceptable, or pause when new evidence, data, experiments, theory, permissions, or author judgment is required.
 
+For a changed manuscript, follow the three-version default in [manuscript delivery](../skills/scientific-writing/references/manuscript-revision-submission.md#highlighted-manuscript).
+
 Expected output:
 
 - reviewer recommendation

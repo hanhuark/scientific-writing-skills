@@ -35,6 +35,8 @@ configured path only. An inaccessible path is not permission to search elsewhere
   [reader-first-technical-style.md](reader-first-technical-style.md).
   Do not impose NED3 numerical targets on them.
 
+For manuscript file revisions, apply [Highlighted Manuscript](manuscript-revision-submission.md#highlighted-manuscript) across all entry points unless the author specifies another delivery format.
+
 ## Preflight before wording
 
 1. Follow the coordinator's mode selection for a drafting or editing task.

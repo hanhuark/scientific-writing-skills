@@ -10,7 +10,7 @@ For a definition or calibration change, include every dependent table, figure, c
 
 ## Delivery
 
-Use one reviewed set of edits. Offer clean text, annotated text with reasons, or parallel original and revised passages as requested. A parallel bilingual view preserves terms, units and qualifiers on both sides. For full manuscripts follow the requested delivery package and the submission guide. Keep a scientific query separate from copy-ready text.
+Use one reviewed set of edits. Offer clean text, annotated text with reasons, or parallel original and revised passages as requested. A parallel bilingual view preserves terms, units and qualifiers on both sides. For any changed manuscript file, including a single correction, follow [Highlighted Manuscript](manuscript-revision-submission.md#highlighted-manuscript) unless the author requests another delivery format. Keep a scientific query separate from copy-ready text.
 
 For a substantive revision, reverse-outline the purpose, evidence and link to the next paragraph before revising. Ask about missing evidence or a change of argument only when it affects the requested work. An author-approved research blueprint, exclusions and interview budget survive a change of skill.
 

@@ -126,6 +126,8 @@ Use `references/pause-criteria.md` to classify pause conditions and phrase the u
 
 ## Output Format
 
+For a changed LaTeX or Word manuscript, use the [three-version delivery and verification procedure](../scientific-writing/references/manuscript-revision-submission.md#highlighted-manuscript) unless the author requests another format.
+
 During the loop, keep outputs concise and actionable:
 
 - **Reviewer Decision**

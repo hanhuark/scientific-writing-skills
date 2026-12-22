@@ -127,4 +127,9 @@ comparison, limitation, or implication. Preserve equations, numbers, units,
 citations, definitions, and evidence boundaries. Do not invent sources, data,
 or conclusions, and do not strengthen claims during editing.
 
-Never overwrite the supplied document. Write to a new version or a marked copy. Unless the author specifies another delivery format, a LaTeX revision ships as clean, red, and tracked PDFs; see `references/manuscript-revision-submission.md` (*Highlighted Manuscript*).
+Never overwrite the supplied document. In both polishing and revising, deliver
+**clean, red and tracked** versions of every changed manuscript by default.
+For LaTeX, provide three PDFs and the marked source. For Word, provide three
+editable DOCX files with native Word Track Changes in the tracked copy.
+Follow [Highlighted Manuscript](references/manuscript-revision-submission.md#highlighted-manuscript)
+for the change log, checks and exceptions. Honor explicit output instructions.

@@ -118,6 +118,8 @@ draft, and show it with the numbers. Complete
 [writing-preferences-and-checks.md](writing-preferences-and-checks.md) on the
 final saved wording. The author interview does not replace style verification.
 
+After applying the settled edits to an editable manuscript, deliver the three versions in [Highlighted Manuscript](manuscript-revision-submission.md#highlighted-manuscript). Keep unrelated sections intact.
+
 ## 5. Carry the session
 
 Write the decision record to the document's folder, using

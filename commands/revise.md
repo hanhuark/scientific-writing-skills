@@ -37,7 +37,7 @@ why.
    line which decisions remain open, then follow their instruction.
 8. Update the decision record after every round, in the document's folder.
 9. When the unit is settled, draft it, then run the polishing-mode style and
-   measurement passes on the draft.
+   measurement passes on the draft. For an edited manuscript, follow the three-version default in [manuscript delivery](../skills/scientific-writing/references/manuscript-revision-submission.md#highlighted-manuscript).
 
 Expected output:
 

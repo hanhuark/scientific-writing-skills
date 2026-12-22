@@ -186,6 +186,8 @@ target. A short paragraph cannot reproduce whole-manuscript frequencies.
 
 ## 9. Verify the rendered output
 
+For a changed manuscript, create and check the three versions in [Highlighted Manuscript](manuscript-revision-submission.md#highlighted-manuscript) before reporting.
+
 Check the artifact the author will actually open. Page counts, figure
 placement, caption position, table fit, and flagged-text colour come from the
 rendered PDF or document, not from the source. A length limit is verified by
