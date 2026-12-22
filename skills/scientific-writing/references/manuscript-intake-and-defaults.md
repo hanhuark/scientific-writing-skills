@@ -1,5 +1,7 @@
 # Plain-Language Manuscript And Proposal Requests
 
+**Scope first.** An audit returns findings only. For proofreading, a specific correction or a request to preserve everything else, use [minimal correction](correction-scope.md) before the full-document instructions below. Apply only checks relevant to the requested scope.
+
 Use this route when a user gives a file path and a request such as:
 
 > Improve this paper using the mechanical engineering research skill.

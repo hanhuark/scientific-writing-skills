@@ -55,7 +55,7 @@ correctness or evaluate the quality of a model's writing.
 ## Codex and other Agent Skills clients: skills-only install
 
 With Node.js/npm available, the Skills CLI can discover and install this
-repository's five skills:
+repository's six skills:
 
 ```sh
 npx skills add hanhuark/scientific-writing-skills --list

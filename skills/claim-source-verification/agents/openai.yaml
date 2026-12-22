@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claim Source Verification"
+  short_description: "Check claim support against original evidence"
+  default_prompt: "Use $claim-source-verification to check each cited claim against its original source."

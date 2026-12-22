@@ -103,6 +103,14 @@ answers, and review criteria. Scientific inputs are synthetic; outputs were
 authored in Codex and have not been independently evaluated as installed-plugin
 runs. [Provenance and instructions for recording your own run](examples/README.md).
 
+## Control the scope
+
+- “Proofread only. Keep adequate sentences verbatim. List scientific questions separately.”
+- “Audit the claims against the supplied sources. Return findings without editing.”
+- “Revise the argument. First outline the purpose and evidence of each paragraph.”
+
+[Minimal correction and revision comparison](skills/scientific-writing/references/correction-scope.md) also cover bilingual and parallel output. See [optional companion tools](skills/scientific-writing/references/companion-routing.md) and the [private evaluation procedure](docs/PRIVATE_EVALUATION.md).
+
 ## Two modes
 
 | Mode | Entry point | Behavior |
@@ -130,6 +138,7 @@ not guarantee that a model follows every rule.
 | [research-writing-literature](skills/research-writing-literature/SKILL.md) | Literature synthesis, citations, sections, and figure discussion |
 | [research-proposal-development](skills/research-proposal-development/SKILL.md) | NSF, DOE, NASA, foundation, and internal proposals |
 | [reviewer-author-loop](skills/reviewer-author-loop/SKILL.md) | Review, revise, verify, and re-review |
+| [claim-source-verification](skills/claim-source-verification/SKILL.md) | Verify claims against specific source passages and track changed evidence. |
 | [research-mentor-review](skills/research-mentor-review/SKILL.md) | Constructive feedback and next steps for student work |
 
 ## Command reference

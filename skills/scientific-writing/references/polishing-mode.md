@@ -1,5 +1,7 @@
 # Polishing Mode
 
+**Scope first.** An audit returns findings only. For proofreading, a specific correction or a request to preserve everything else, use [minimal correction](correction-scope.md) before the full-document instructions below. Apply only checks relevant to the requested scope.
+
 Non-interactive. Apply every stored preference, fix what is safe to fix, flag
 what is not, and return a finished document. Do not interview the author. Do
 not stop at the first problem. Finish the whole document, or the whole section

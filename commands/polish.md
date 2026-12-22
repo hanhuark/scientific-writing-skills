@@ -11,6 +11,9 @@ this command names the mode.
 Argument: the document, or the section of it, to polish. With no argument,
 polish the whole document.
 
+For an explicit minimal pass, proofreading or a targeted correction, follow
+`references/correction-scope.md` instead of the comprehensive pass below.
+
 1. Load every preference before opening the document: intake and defaults,
    reader-first style, the author style selected by
    `references/writing-preferences-and-checks.md` even without a private corpus, the

@@ -5,6 +5,8 @@ description: Write and revise rigorous research narratives, literature reviews, 
 
 # Research Writing And Literature
 
+For audit-only requests return findings. For proofreading or a targeted correction, follow [minimal correction](../scientific-writing/references/correction-scope.md). Use the local [claim verifier](../claim-source-verification/SKILL.md) for source support when available. For a literature table, preserve the approved columns, units, eligibility rules and distinctions between unreported information and inaccessible sources.
+
 ## Purpose
 
 Build a research story rather than a sequence of paper summaries. Every paragraph needs a central topic, normally in its first sentence; each later sentence must develop, support, qualify, or transition from it.

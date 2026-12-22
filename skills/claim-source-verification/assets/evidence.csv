@@ -1,0 +1,2 @@
+claim_id,artifact_location,claim_text,claim_type,evidence_class,source_id,exact_locator,applicability,verification_state,verification_date,caveat,source_file,sha256,version,reason
+c1,Methods paragraph 2,The probe was calibrated.,method,reported,S1,,run A,unavailable,2026-01-01,Unconfirmed,,,v1,Full text unavailable

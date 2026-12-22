@@ -1,5 +1,7 @@
 # Writing Preferences And Checks
 
+**Scope first.** An audit returns findings only. For proofreading, a specific correction or a request to preserve everything else, use [minimal correction](correction-scope.md) before the full-document instructions below. Apply only checks relevant to the requested scope.
+
 Apply this procedure before proposing manuscript or proposal wording and
 again after the final edit. Direct use of a specialist skill follows the
 same author-profile rules. A review-only task uses the author's rules to

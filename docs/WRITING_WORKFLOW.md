@@ -5,6 +5,14 @@ a reference does not load its contents automatically. The required route below
 describes the intended workflow. The agent's file-read history and verification
 note are evidence of what happened in a particular run.
 
+## Decide scope before editing
+
+A review-only request returns findings. Proofreading and corrections confined to
+specific defects use [minimal correction](../skills/scientific-writing/references/correction-scope.md).
+Keep the accepted research design and the remaining intake budget. Use the
+[claim verifier](../skills/claim-source-verification/SKILL.md) when the task is
+to establish source support. Compare the delivered artifact with the original.
+
 ## Manuscript editing route
 
 Start with `skills/scientific-writing/SKILL.md`. In a host using the repository's
