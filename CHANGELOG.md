@@ -4,6 +4,12 @@
 
 ### Added
 
+- The standard for defensive sentences, with its reason, a before/after example,
+  a test that separates a scope from a defense, and a note for mentoring:
+  readers question the claims a paper makes, so a sentence that limits an
+  unmade claim is deleted and an overstated claim is corrected. Guidance that
+  asked authors to write what the evidence does not separate or establish was
+  changed to match.
 - A section on patterns from one manuscript followed from the AI draft to the
   submitted file, checked against ten other manuscripts by the group
   (synthetic examples): conditions first, relations stated as trends, positions

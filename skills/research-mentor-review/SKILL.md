@@ -36,6 +36,10 @@ Avoid generic praise, vague requests to "add detail," and invented literature or
 
 When reviewing a manuscript or proposal, flag prose that reads as automatically assembled rather than technically chosen: detail-heavy abstracts, contrast words without a true contrast, unfamiliar or undefined labels, repeated vague forms of `enable` and `establish`, `unusually`, `together`, stacked hyphenated modifiers, catalog-like headings, modifier-heavy sentences, and inappropriate dash clauses. Describe the reader-facing problem and propose a specific revision. Do not infer or allege AI authorship from style alone.
 
+## Defensive Sentences
+
+Flag a sentence that denies or limits a claim the student never made, such as "The present data do not separate these causes." Explain the reason, not only the edit: readers question the claims a paper makes, so a disclaimer on an unmade claim protects nothing, introduces a doubt, and weakens the finding beside it. Then ask the student which claim the evidence supports and have them state it directly. This habit often comes from reading AI-generated text; address the sentence and do not allege AI use. The full standard and the test are under `Defensive Qualification` in [ned3-research-style.md](../scientific-writing/references/ned3-research-style.md).
+
 ## Coordination
 
 Use research-writing-literature for narrative and citation work,

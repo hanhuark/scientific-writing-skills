@@ -8,7 +8,7 @@ A complete answer is specific, comparative, bounded, and traceable:
 
 - **specific:** it names a quantity, system, and regime;
 - **comparative:** it states the comparison (baseline, prior method, other condition, or theory);
-- **bounded:** it uses a claim verb that matches the evidence (`demonstrates`, `indicates`, `is consistent with`) and says what the work does not establish;
+- **bounded:** it uses a claim verb that matches the evidence (`demonstrates`, `indicates`, `is consistent with`) and gives the tested range. What the work does not establish is recorded in the decision record to set the claim strength; it is not a sentence for the manuscript;
 - **traceable:** it points to a figure, table, equation, dataset, or source.
 
 A follow-up asks only for the missing element. Allow at most two follow-ups per question; then record the question as an open decision.
