@@ -92,8 +92,11 @@ because each has produced a rejected draft.
   and connect its supporting evidence. Do not add generic transitions merely
   to disguise a string of equally weighted sentences.
 - **Acronyms.** Spelled out at first use in the body.
-- **Defensive qualification and promotional language.** As the loaded
-  references define them.
+- **Defensive qualification and promotional language.** Delete a sentence that
+  denies or limits a claim the document does not make, such as `The present
+  data do not separate these causes.` Readers question the claims a document
+  makes, so correct an overstated claim itself. The loaded references give the
+  standard and the test.
 
 Do not fix a long sentence by splitting it into short ones. Breaking a draft
 into 10- to 14-word sentences is a different failure, not an improvement.

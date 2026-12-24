@@ -29,7 +29,7 @@ Record the author's answers verbatim. The agreed wording is what drafting uses; 
 
 For a full manuscript, `claim-evidence-ledger.csv` may replace this table.
 
-| ID | Claim | Evidence class | Support (figure, table, equation, source) | Allowed verb | Does not establish |
+| ID | Claim | Evidence class | Support (figure, table, equation, source) | Allowed verb | Does not establish (for claim strength; not manuscript text) |
 | --- | --- | --- | --- | --- | --- |
 | C1 | | measured / simulated / derived / inferred / proposed / validated | | demonstrates / indicates / is consistent with | |
 
@@ -59,7 +59,7 @@ For a full manuscript, `symbol-unit-convention-ledger.csv` may replace this tabl
 | --- | --- |
 | Title: phenomenon term and removable modifiers | |
 | Abstract: job of each sentence; numbers the reader must retain | |
-| Abstract: sentence stating what the work does not establish | |
+| Abstract: scope of the main finding, built into its sentence | |
 | Keywords | |
 | Introduction paragraph 1 takeaway | |
 | Figure 1: question, observation, explanation, alternative, what it does not show | |

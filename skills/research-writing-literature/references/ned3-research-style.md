@@ -80,10 +80,30 @@ Open with a purpose statement when a paragraph begins a new analysis, as in "To 
 
 State the problem, what was done, and what was found. A manuscript is not a comprehensive book, and a catalog of what the work does not support belongs in neither the results nor the conclusions.
 
+**The standard.** Make solid statements, each supported by evidence, and stop there. Do not add a sentence that denies, disclaims, or limits a claim the paper does not make.
+
+**Why.** Readers and reviewers question the claims a paper makes. They do not assume a claim the paper never stated, so there is nothing to defend. A defensive sentence guesses at a claim the reader might imagine and then answers it. The cost is real: it puts the unmade claim in the reader's mind, weakens the finding beside it, and uses space that evidence should fill. The best protection in a research paper is a claim that the data support, stated at the strength the data support.
+
+**Example.** A paragraph lists three possible causes of a difference between a measured wall superheat and a boiling correlation, then ends (synthetic):
+
+- Defensive: "The present data do not separate these causes." No sentence claimed that they did. A reader could challenge a claim that one cause was isolated, but the paper never made it.
+- Solid: "The difference is attributed mainly to the contact resistance between the heater and the sample. The difference increases linearly with heat flux, as expected for a fixed resistance in series." The author names the cause considered most likely and gives the observation that supports it. When no cause can be favored, list the causes as possible and end the paragraph there.
+
+**The test.** Ask which sentence in the paper makes the claim that this sentence limits.
+
+- No sentence makes it: delete the defensive sentence.
+- A sentence makes it too strongly: correct that sentence, by its verb or its stated range, and delete the defensive one. A disclaimer does not repair an overstated claim.
+- The sentence gives information needed to read a result the paper does report, such as an uncertainty, a test range, or an assumed input: keep it, once, stated as a fact beside the result. "The comparison covers mass fluxes of 100 to 400 kg/(m²·s)" is a scope. "These results should not be generalized to other mass fluxes" is a defense.
+
+This standard does not permit hiding a problem. An error, a failed check, or a gap in the evidence behind a claim is reported to the author and corrected in the claim itself. A limitation that changes the meaning of a reported result stays in the paper.
+
+**Source of the habit.** Defensive sentences are common in AI-generated text, and writers who read and edit that text begin to write them. They sound careful, which is why they pass unnoticed. Remove them from AI drafts, and when a student writes one, explain the reason above instead of only deleting it.
+
 Keep a statement when it changes what a result means and is made once. Cut it when it denies a claim no reader made, or restates a limit the manuscript already states elsewhere. Evidence-class verbs stay on real claims. The trailing "although X does not isolate Y" clause bolted onto "is consistent with" duplicates the verb and goes.
 
 Nearly always cuttable:
 
+- "The present data do not separate / isolate / distinguish ..." after a list of possible causes.
 - "This result does not imply that ..." and other denials of a claim nobody made.
 - A list of what a quantity is not.
 - The same limitation stated in the methods, again in the results, and again in the conclusions.
