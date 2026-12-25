@@ -196,6 +196,29 @@ def thousands_separator_candidates(text: str) -> list[dict[str, object]]:
     return found
 
 
+def count_announcement_candidates(text: str) -> list[dict[str, object]]:
+    """Short sentences that open with a count and may hold no other information.
+
+    A sentence with a digit or an explicit list ("i.e.," or a colon) is skipped.
+    """
+    found = []
+    pattern = (
+        r"(?:^|(?<=[.!?]\s)|(?<=\n))(?:Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Several|Many|Various)"
+        r"\b[^.!?]*[.!?](?=\s|$)"
+    )
+    for match in re.finditer(pattern, text):
+        sentence = re.sub(r"\s+", " ", match.group(0))
+        if word_count(sentence) > 12 or re.search(r"\d|:|\bi\.e", sentence):
+            continue
+        found.append({
+            "kind": "count_announcement",
+            "line": text.count("\n", 0, match.start()) + 1,
+            "match": sentence,
+            "context": text[max(0, match.start() - 70):match.end() + 100],
+        })
+    return found
+
+
 def targeted_review(text: str, genre: str) -> dict[str, object]:
     """Locate candidates for contextual review; never classify compliance."""
     surface_patterns = {
@@ -218,6 +241,9 @@ def targeted_review(text: str, genre: str) -> dict[str, object]:
         "set_verb": r"\b(?:is|are|was|were|be|been|being)\s+set\s+by\b|\bsets\s+(?:the|a|an|its|their)\b",
         # Time words for a position on a swept variable; fine for a time record.
         "sweep_position": r"\b(?:preced(?:e|es|ed)|arriv(?:e|es|ed|ing))\b|\bpast\s+(?:the|its|their)\b",
+        # Every negative statement is read once: a defense of an unmade claim is deleted,
+        # a needed fact is stated positively, and a negative finding stays.
+        "negative_statement": r"\b(?:not|cannot|no|never|neither|nor|without|unable)\b(?!\.\s*\d)",
         # Multiples and fractions in words, where a number or a percentage is direct.
         "multiple_wording": (
             r"\b(?:\d+(?:\.\d+)?-?|two-?|three-?|four-?|five-?|six-?|seven-?|eight-?|nine-?|ten-?|several-?)fold\b"
@@ -235,6 +261,7 @@ def targeted_review(text: str, genre: str) -> dict[str, object]:
                 "context": text[max(0, match.start() - 70):match.end() + 100],
             })
     surface.extend(thousands_separator_candidates(text))
+    surface.extend(count_announcement_candidates(text))
     if genre in {"abstract", "conclusion"}:
         # Procedure words read alone in a summary; each must match the term the Methods use.
         procedure_pattern = (

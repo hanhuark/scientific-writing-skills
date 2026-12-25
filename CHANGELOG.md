@@ -4,6 +4,24 @@
 
 ### Added
 
+- NED3 rules from two language-revision rounds of one manuscript
+  (synthetic examples):
+  - a sentence that only announces a count is fused with the definitions it
+    introduces, and general nouns such as `events` give way to the named event,
+    quantity, and value;
+  - an image or signal metric is named for its calculation after a search for
+    published names, with what it represents stated later; a rename covers only
+    the term the author named and extends to the released data and code;
+  - the abstract opens with importance, difficulty, and response, and a
+    literature paragraph runs from theme to key references to gap;
+  - an advantage is credited to the right object, and the purpose of an
+    analysis is stated so that a check is not read as the goal;
+  - abstracts, results, and conclusions hold to the central message;
+  - every negative statement is read against the defensive-sentence test, and
+    `could not be done` is written only for something that was tried;
+  - printed coefficients are checked against the defined statistic and range.
+- `count_announcement` and `negative_statement` candidates in
+  `audit_technical_writing.py`, with synthetic tests.
 - The standard for defensive sentences, with its reason, a before/after example,
   a test that separates a scope from a defense, and a note for mentoring:
   readers question the claims a paper makes, so a sentence that limits an

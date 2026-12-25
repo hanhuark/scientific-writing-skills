@@ -142,6 +142,16 @@ Use category-level background citations when:
 
 After category-level citations, select only the most relevant papers for deeper discussion.
 
+## Literature Paragraph Structure
+
+Plan a literature paragraph before writing its sentences:
+
+1. Opening statement: the theme of the paragraph, with background references cited by category.
+2. Key references: what each one measured or modeled and what it found, with named quantities and values from the source.
+3. Close: the gap or limitation shared by those studies, which motivates the next paragraph or the present work.
+
+An opener that reports one study's result hides the theme, and a paragraph that ends on a study's result leaves its purpose unstated. A paragraph that explains a mechanism or defines a quantity may use another form.
+
 ## Group Review To Gap Transition
 
 After reviewing a group of references, explicitly state the limitation, unresolved issue, or knowledge gap that motivates the present work.

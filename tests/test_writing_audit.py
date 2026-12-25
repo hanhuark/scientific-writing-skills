@@ -91,6 +91,33 @@ class WritingAuditTest(unittest.TestCase):
                  if item["kind"] == "set_verb"]
         self.assertEqual(lines, [2, 3])
 
+    def test_count_announcement_candidates_skip_sentences_with_content(self):
+        text = (
+            "Two quantities describe the droplet images. Three outputs are available\n"
+            "from the sensor. Two thermocouples are placed 5 mm from the inlet.\n"
+            "Two quantities are used, i.e., the film thickness and the wave speed.\n"
+            "The images are characterized with two quantities."
+        )
+        report = self.audit.build_report(text, Path("synthetic.txt"), [])
+        found = [(item["line"], item["match"]) for item in report["targeted_review"]["surface_candidates"]
+                 if item["kind"] == "count_announcement"]
+        self.assertEqual(found, [
+            (1, "Two quantities describe the droplet images."),
+            (1, "Three outputs are available from the sensor."),
+        ])
+
+    def test_negative_statement_candidates_skip_numbered_labels(self):
+        text = (
+            "The flow meter was not calibrated below the lowest setting.\n"
+            "The film thickness is listed for test No. 4.\n"
+            "The nozzle was operated without a filter.\n"
+            "The notation follows the nomenclature."
+        )
+        report = self.audit.build_report(text, Path("synthetic.txt"), [])
+        found = [(item["line"], item["match"].lower()) for item in report["targeted_review"]["surface_candidates"]
+                 if item["kind"] == "negative_statement"]
+        self.assertEqual(found, [(1, "not"), (3, "without")])
+
     def test_sweep_position_and_multiple_candidates(self):
         text = (
             "The pressure drop minimum precedes the efficiency maximum.\n"
