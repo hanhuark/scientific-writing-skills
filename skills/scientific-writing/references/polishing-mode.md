@@ -80,6 +80,11 @@ because each has produced a rejected draft.
   `the latter`, a trailing `, each ...`, and `based on these observations`.
   Name the object at the start of its sentence. Do not remove the pointer by
   merging the sentence into the previous one with `which`.
+- **Unnamed tests, cases, and states.** `The other two tests`, `both cases`, and
+  `the first state` need the condition or a descriptive name, in the abstract
+  and conclusions as well.
+- **`Distinguish`.** For NED3 prose, write `identify`, or state the difference
+  itself.
 - **Change verbs.** For NED3 prose, `increase`, `decrease`, and `reduce`
   replace `rise`, `fall`, `climb`, and `drop`. Defined terms such as
   `rise time` and `pressure drop` stay.

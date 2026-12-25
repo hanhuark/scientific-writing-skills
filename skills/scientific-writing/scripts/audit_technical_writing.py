@@ -24,6 +24,11 @@ DEFAULT_LAZY_TERM_PATTERNS = {
 }
 EN_DASH = "\u2013"
 EM_DASH = "\u2014"
+# Members of a test matrix that a counted label can leave unnamed.
+SET_NOUN = (
+    r"(?:tests?|runs?|cases?|conditions?|states?|regimes?|stages?|samples?|specimens?|surfaces?"
+    r"|groups?|signals?|measurements?|methods?|models?)\b"
+)
 HYPHENATED_COMPOUND_PATTERN = r"\b[A-Za-z]+(?:-[A-Za-z]+)+\b"
 
 
@@ -232,6 +237,17 @@ def targeted_review(text: str, genre: str) -> dict[str, object]:
             r"|\bthe (?:latter|former)\b|\bwhose\b|,\s*each\b"
             r"|\b(?:on|of|from|in|by|with) (?:this|these|those|that)\s+(?:observation|result|pattern|trend|range|approach)s?\b"
         ),
+        # A counted or relative label that leaves the reader to work out which test, case, or
+        # state is meant. "All four tests" covers the complete set and is skipped.
+        "counted_reference": (
+            rf"\bthe\s+(?:other|remaining)\s+(?:(?:two|three|four|five|six|seven|eight|nine|ten)\b(?:\s+{SET_NOUN})?|{SET_NOUN})"
+            r"|\bthe\s+other\b(?=\s*[.,)]|\s+(?:and|but)\b)"
+            rf"|\bboth\s+{SET_NOUN}"
+            rf"|\bthe\s+(?:two|three)\s+(?:[\w-]+\s+)?{SET_NOUN}"
+            rf"|\bthe\s+(?:first|second|third)\s+{SET_NOUN}"
+        ),
+        # The author writes "identify" or states the difference itself.
+        "distinguish_verb": r"\bdistinguish(?:es|ed|ing)?\b",
         # Change verbs that read informal in technical prose; "rise time" and "pressure drop" are terms.
         "rise_fall": (
             r"\b(?:ris(?:e|es|ing)|rose|fall(?:s|ing)?|fell|climb(?:s|ed|ing)?|ramp(?:s|ed)? up)\b(?!\s+time)"

@@ -4,6 +4,12 @@
 
 ### Added
 
+- NED3 rules for clear references and word choice (synthetic examples):
+  - a test, case, or state is referred to by its condition or a descriptive
+    name, not by a label such as `the other two tests` or `the first state`;
+  - `identify`, or the difference itself, replaces `distinguish`.
+- `counted_reference` and `distinguish_verb` candidates in
+  `audit_technical_writing.py`, with synthetic tests.
 - NED3 rules from two language-revision rounds of one manuscript
   (synthetic examples):
   - a sentence that only announces a count is fused with the definitions it
