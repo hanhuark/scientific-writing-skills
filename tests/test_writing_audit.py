@@ -106,6 +106,28 @@ class WritingAuditTest(unittest.TestCase):
             (1, "Three outputs are available from the sensor."),
         ])
 
+    def test_counted_reference_and_distinguish_candidates(self):
+        text = (
+            "The outlet temperature is steady in the other two tests.\n"
+            "The flow rate is 2 L/min in one test and 3 L/min in the other, and both cases are stable.\n"
+            "The two lower-flow tests start in the first state.\n"
+            "The film is stable in all four tests, and both the inlet and the outlet are insulated.\n"
+            "The pressure signal distinguishes slug flow from annular flow.\n"
+            "The two curves are indistinguishable."
+        )
+        report = self.audit.build_report(text, Path("synthetic.txt"), [])
+        found = [(item["line"], item["kind"], item["match"])
+                 for item in report["targeted_review"]["surface_candidates"]
+                 if item["kind"] in {"counted_reference", "distinguish_verb"}]
+        self.assertEqual(found, [
+            (1, "counted_reference", "the other two tests"),
+            (2, "counted_reference", "the other"),
+            (2, "counted_reference", "both cases"),
+            (3, "counted_reference", "The two lower-flow tests"),
+            (3, "counted_reference", "the first state"),
+            (5, "distinguish_verb", "distinguishes"),
+        ])
+
     def test_negative_statement_candidates_skip_numbered_labels(self):
         text = (
             "The flow meter was not calibrated below the lowest setting.\n"

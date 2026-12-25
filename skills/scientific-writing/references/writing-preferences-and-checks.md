@@ -71,7 +71,8 @@ An earlier clean pass does not cover text introduced later.
   before-and-after results privately with the task when file tools exist.
   Explain excluded headings, equations, tables, references, and enumerations.
   The helper counts punctuation and broad terms and proposes structural
-  candidates, including pointing references, rise or fall verbs, time words
+  candidates, including pointing references, counted references to unnamed
+  tests or states, `distinguish`, rise or fall verbs, time words
   used for a position on a swept variable, multiples written in words, sentences
   that only announce a count, and negative statements. It does not enforce preferences or return a style pass/fail.
 - Resolve each targeted candidate in context and record the reason for any
@@ -81,8 +82,10 @@ An earlier clean pass does not cover text introduced later.
 - For NED3 prose, inspect every body-prose colon and semicolon, vague form
   of `enable` or `establish`, unfamiliar compound or label, and unprompted
   `X is A, not B`, `rather than`, or `not B but A` construction, pointing
-  word that a noun phrase could replace, and `rise` or `fall` verb. Also inspect
-  clause-level triads and repeated parallel sentence structures. The helper
+  word that a noun phrase could replace, test, case, or state referred to
+  without its condition or name, use of `distinguish`, and `rise` or `fall`
+  verb. Also inspect clause-level triads and repeated parallel sentence
+  structures. The helper
   covers only some of these patterns. Search and read the remaining candidates
   in context. Preserve required notation and genuine scientific contrasts.
 - Re-read each revised paragraph for one dominant message and clear referents.
