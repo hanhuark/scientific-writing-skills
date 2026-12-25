@@ -32,6 +32,7 @@ Avoid stock connective words when they do not express a real logical relation. W
 Use a dense but logical abstract structure:
 
 1. Motivation or need: one sentence on the application, scientific problem, or limitation.
+   Give the importance before the difficulty. Do not join them with `but` or `however` unless they oppose each other.
 2. Gap or challenge: one sentence on what is difficult, unresolved, expensive, unmeasurable, or poorly understood.
 3. Approach: one or two sentences naming the experimental, numerical, modeling, AI/ML, or diagnostic method.
 4. Validation or analysis scope: one sentence on datasets, surfaces, regimes, operating conditions, benchmark comparisons, or validation approach.

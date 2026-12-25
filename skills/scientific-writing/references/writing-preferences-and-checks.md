@@ -72,7 +72,8 @@ An earlier clean pass does not cover text introduced later.
   Explain excluded headings, equations, tables, references, and enumerations.
   The helper counts punctuation and broad terms and proposes structural
   candidates, including pointing references, rise or fall verbs, time words
-  used for a position on a swept variable, and multiples written in words. It does not enforce preferences or return a style pass/fail.
+  used for a position on a swept variable, multiples written in words, sentences
+  that only announce a count, and negative statements. It does not enforce preferences or return a style pass/fail.
 - Resolve each targeted candidate in context and record the reason for any
   retained occurrence. A required symbol, reference key, real scientific
   contrast, or central negative finding may remain. A generic verb or a

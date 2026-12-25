@@ -87,6 +87,10 @@ because each has produced a rejected draft.
   carries a number, a mechanism, or a named object, and is a defect when it
   only points, as in `Fig. 1 shows the loop.` Absorb it into the sentence
   that supplies the detail.
+- **Count announcements.** `Two quantities describe the images` gives only a
+  number. Fuse it with the definitions that follow as a marked list.
+- **General nouns.** `Events`, `effects`, and `conditions` with `severe`,
+  `several`, or `various` need the named event, quantity, or value.
 - **Enumerations and parallel claims.** Mark a genuine enumeration clearly.
   For repeated parallel claims, put the dominant finding in the main clause
   and connect its supporting evidence. Do not add generic transitions merely
@@ -96,7 +100,8 @@ because each has produced a rejected draft.
   denies or limits a claim the document does not make, such as `The present
   data do not separate these causes.` Readers question the claims a document
   makes, so correct an overstated claim itself. The loaded references give the
-  standard and the test.
+  standard and the test. Read every `negative_statement` candidate from the
+  audit helper, in the Methods and captions as well as the Results.
 
 Do not fix a long sentence by splitting it into short ones. Breaking a draft
 into 10- to 14-word sentences is a different failure, not an improvement.
